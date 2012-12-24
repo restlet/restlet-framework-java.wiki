@@ -50,6 +50,8 @@ Press "OK" to close the preferences dialog.
 
 While developing new code for Restlet, you should also ensure that your class members are always sorted. Eclipse is of great help here with its code sorting feature. You can access this feature via the menu "Source / Sort Members". In the dialog, make sure that the "Sort all members" option is selected.
 
+Finally, you should go to the "General/Text Editors" preference panel and check the "Insert space for tabs".
+
 # Setting-up Ant [optional]
 
 As you may have seen in the guide "How-To Build", we rely on Ant to build the whole project. Eclipse has a nice support for Ant that you can leverage. Select "Window / Show View / Ant". Press the "Add Buildfiles" button in the Ant view (button with an ant and a plus sign) and select "org.restlet.build/build.xml". Now you can expand the "Restlet" node in the Ant view and select the targets that you want to execute.
