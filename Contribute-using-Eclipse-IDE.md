@@ -4,7 +4,7 @@ The Restlet Framework project has been mainly developed using the popular Eclips
 
 If you don't have a recent version of Eclipse SDK (4.2 was the best choice at the time of writing), then consider installing a fresh copy from [the Eclipse site](http://www.eclipse.org/downloads/).
 
-Note also that it is recommended to have Java 5 and Java 6 installed as they are required for respectively Restlet Framework 2.1 and 2.22. You should configure Eclipse to declare your Java installations. For this, go into "Window/Preferences/Java/Installed JREs".
+Note also that it is recommended to have Java 5 and Java 6 installed as they are required for respectively Restlet Framework 2.1 and 2.2. You should configure Eclipse to declare your Java installations. For this, go into "Window/Preferences/Java/Installed JREs".
 
 # Select a workspace
 
