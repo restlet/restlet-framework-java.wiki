@@ -22,7 +22,7 @@ Otherwise,  In the "Git Repositories" tab, click on the Git button with a blue a
 
 # Import the Restlet projects
 
-Go into the "Java" perspective. Select "File / Import..." in the main menu. In the "Import" wizard, select the "General / Existing Projects into Workspace" tree node and press "Next >". Now you can press "Browse..." to select the root directory. Point the file dialog to the root directory of your Restlet Git working copy (%RESTLET_HOME% in our case) and press "Ok".
+Go into the "Java" perspective. Select "File / Import..." in the main menu. In the "Import" wizard, select the "General / Existing Projects into Workspace" tree node and press "Next >". Make sure the option 'Search for nested projects' is selected. Now you can press "Browse..." to select the root directory. Point the file dialog to the root directory of your Restlet Git working copy (%RESTLET_HOME% in our case) and press "Ok".
 
 Eclipse will recursively inspect the folder and propose to import all the Restlet projects (modules, libraries and build). You can now press "Finish" to complete the import. Let Eclipse refresh the workspace until all imported project show an Git overlay icon. As you can see the list of projects is quite long!
 
