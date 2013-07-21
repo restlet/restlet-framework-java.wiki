@@ -50,7 +50,7 @@ Press "OK" to close the preferences dialog.
 
 While developing new code for Restlet, you should also ensure that your class members are always sorted. Eclipse is of great help here with its code sorting feature. You can access this feature via the menu "Source / Sort Members". In the dialog, make sure that the "Sort all members" option is selected.
 
-Finally, you should go to the "General/Text Editors" preference panel and check the "Insert space for tabs".
+Finally, you should go to the "General / Editors / Text Editors" preference panel and check the "Insert spaces for tabs".
 
 # Setting-up Ant [optional]
 
