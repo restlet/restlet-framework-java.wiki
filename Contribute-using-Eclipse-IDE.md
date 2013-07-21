@@ -22,7 +22,7 @@ Otherwise,  In the "Git Repositories" tab, click on the Git button with a blue a
 
 # Import the Restlet projects
 
-Go into the "Java" perspective. Select "File / Import..." in the main menu. In the "Import" wizard, select the "General / Existing Projects into Workspace" tree node and press "Next >". Make sure the option 'Search for nested projects' is selected. Now you can press "Browse..." to select the root directory. Point the file dialog to the root directory of your Restlet Git working copy (%RESTLET_HOME% in our case) and press "Ok".
+Go into the "Java" perspective. Select "File / Import..." in the main menu. In the "Import" wizard, select the "General / Existing Projects into Workspace" tree node and press "Next >". Make sure the option "Search for nested projects" is selected. Now you can press "Browse..." to select the root directory. Point the file dialog to the root directory of your Restlet Git working copy (%RESTLET_HOME% in our case) and press "Ok".
 
 Eclipse will recursively inspect the folder and propose to import all the Restlet projects (modules, libraries and build). You can now press "Finish" to complete the import. Let Eclipse refresh the workspace until all imported project show an Git overlay icon. As you can see the list of projects is quite long!
 
@@ -40,11 +40,11 @@ Back in the "Select Working Set", press the "Select All" button then "Ok". Now, 
 
 When collaborating on an open source project, you generally want to use a common code style to facilitate comparison between multiple revisions of a source file and speed-up SVN commits. Go into the "Window / Preferences..." menu.
 
-First, we want to make sure that all developers use the same code clean ups. Select the "Java / Code Style / Clean Up" tree node, click on the "Import..." button and finally select the "%RESTLET_HOME%/build/tmpl/eclipse/codeCleanUp.xml" file.
+First, we want to make sure that all developers use the same code clean ups. Select the "Java / Code Style / Clean Up" tree node, click on the "Import..." button and finally select the "%RESTLET_HOME%/build/tmpl/eclipse/cleanUp.xml" file.
 
 Now, we want to make sure that all developers use the same code templates for new artifacts. Select the "Java / Code Style / Code Templates" tree node, click on the "Import..." button and finally select the "%RESTLET_HOME%/build/tmpl/eclipse/codeTemplates.xml" file.
 
-Then, we need to ensure a consistent formatting of the source code. For this, select the "Java / Code Style / Formatter" tree node, click on the "Import..." button and finally select the "%RESTLET_HOME%/build/tmpl/eclipse/codeFormatter.xml" file.
+Then, we need to ensure a consistent formatting of the source code. For this, select the "Java / Code Style / Formatter" tree node, click on the "Import..." button and finally select the "%RESTLET_HOME%/build/tmpl/eclipse/formatter.xml" file.
 
 Press "OK" to close the preferences dialog.
 
