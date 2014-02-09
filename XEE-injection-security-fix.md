@@ -1,11 +1,15 @@
-Identified hot spots:
-Representations that are used to parse XML stream: XMLRepresentation and its sub classes, plus others such as JacksonRepresentation, XStreamRepresentation, etc
+Identified hot spots
+====================
+
+* Representations that are used to parse XML stream: XMLRepresentation and its sub classes, plus others such as JacksonRepresentation, XStreamRepresentation, etc
 Allow the user to parse safely or not the XML Stream at the representation level. Add attributes and their accessers, and probably constructors (in case the parsing happens directly when the Representation is instantiated)
- Automatic converters based on external libraries
+* Automatic converters based on external libraries
 Allow the user to set up safe or unsafe parsing for these converters. Safe parsing by default.
 internal parsing code: make sure it it safe and can’t break down any application.
 
 Introduction of a new server side (and perhaps client side) Filter
+------------------------------------------------------------------
+
 Add a new filter and its associated configuration service, at Application or Component level that allows to make some checks on the incoming entity.
 could work on the entire entity which implies the filter consumes it, and is able to “restore” it for the next Restlet (a socket stream can only be read once)
 could act as a proxy that transparently reads the incoming stream chunk by chunk and let other consumer read the representation’s stream.
@@ -16,6 +20,8 @@ One crucial key is the manipulation of the incoming representation and the abili
 Could be easily integrated to a current application, may also be applied to a client code.
 
 Restlet user’s code integration
+===============================
+
 Is it possible to propose a solution that prevents the users of Restlet framework of updating their code?
 Two versions of the Restlet framework are maintained at this time:
 2.1 (stable)
@@ -30,7 +36,9 @@ Technically speaking, we can update the representations and converters in order 
 We can also provide by default the proposed filter. This could apply for both maintained versions, even if it changes the behavior of a stable release.
 
 We can also recall the users of older versions to migrate to the stable one.
+
 Actions to be taken
+===================
 Client and server sides : complete representations that parse XML streams with
 three attributes (validatingDtd, expandingEntityRefs, secureProcessing) and their accessors
 provide constructors in case the representation consumes directly the repsentation when it is instantiated
