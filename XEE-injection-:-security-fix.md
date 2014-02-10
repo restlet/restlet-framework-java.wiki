@@ -1,11 +1,12 @@
-Identified hot spots
-====================
+Identified vulnerabilities
+==========================
 
-* Representations that are used to parse XML stream: XMLRepresentation and its sub classes, plus others such as JacksonRepresentation, XStreamRepresentation, etc
-Allow the user to parse safely or not the XML Stream at the representation level. Add attributes and their accessers, and probably constructors (in case the parsing happens directly when the Representation is instantiated)
-* Automatic converters based on external libraries
-Allow the user to set up safe or unsafe parsing for these converters. Safe parsing by default.
-internal parsing code: make sure it it safe and can’t break down any application.
+* The Representations that are used to parse XML streams : XMLRepresentation and its sub classes, but also  JacksonRepresentation, XStreamRepresentation, etc
+
+The security fix ensures you can parse incoming XML safely : at the representation level, we've added specific attributes, accessors and constructors (in case the parsing happens as the Representation is instantiated)
+
+* Automatic converters based on external libraries. In the later case, we provide safe parsing by default.
+Moreover, we've ensured Restlet's internal parsing code is safe.
 
 Introduction of a new server side (and perhaps client side) Filter
 ------------------------------------------------------------------
