@@ -13,7 +13,7 @@ Moreover, we've ensured Restlet's internal parsing code is safe.
 This concerns the following extensions:
 * "xml"
 * "atom", "javamail", "lucene", "odata", "openid", "rdf", "wadl", "xdb" that directly depends on the "xml" extension.
-* "jackson", "jaxb", "jibx", "xstream" that provides automatic converters.
+* "jackson", "jaxb", "jibx", "xstream", "rome" that provides automatic converters.
 
 Introduction of a new server side (and perhaps client side) Filter
 ------------------------------------------------------------------
@@ -61,5 +61,8 @@ By default the class attributes are set:
 * to false: "XML_EXPANDING_ENTITY_REFS", "XML_VALIDATING_DTD"
 * to true: XML_SECURE_PROCESSING.
 
-Taken actions
-=============
+Note
+====
+* The Rome extension seems safe. It relies on the JDOM library.
+* The XStream library provides a secure XML decoder, nothing has been done.
+* Nothing has been done also for the Jibx, Emf extensions, I've not seen a way to configure the xml parser. Further efforts could be provided later.
