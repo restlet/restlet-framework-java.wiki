@@ -22,24 +22,30 @@ Could be easily integrated to a current application, may also be applied to a cl
 
 Restlet user’s code integration
 ===============================
-
+Restlet framework scope
+-----------------------
 Is it possible to propose a solution that prevents the users of Restlet framework of updating their code?
 Two versions of the Restlet framework are maintained at this time:
-2.1 (stable)
-future 2.2 (milestones, for the moment, API not fully stabilized, and can change)
+* 2.1 (stable)
+* future 2.2 (milestones, for the moment, API not fully stabilized, and can change)
 
-The all other versions are not maintained
-1.0.*
-1.1.*
-2.0.*
+The all other versions are not maintained: 1.0.*, 1.1.*, 2.0.*
 
 Technically speaking, we can update the representations and converters in order to cope by default with safe parsing (ie no DTD, no external entities, secure processing option activated). This could apply for both maintained versions, even if it changes the behavior of a stable release.
 We can also provide by default the proposed filter. This could apply for both maintained versions, even if it changes the behavior of a stable release.
 
 We can also recall the users of older versions to migrate to the stable one.
 
-Actions to be taken
-===================
+Taken actions
+=============
+Representations
+---------------
+All subclasses of the XmlRepresentation class declare:
+* "expandingEntityRefs": boolean instance attribute that specifies that the parser will expand entity reference nodes.
+* "validatingDtd": boolean instance attribute that indicates the desire for validating this type of XML representations against a DTD. 
+* XML_EXPANDING_ENTITY_REFS: boolean class attribute that provides the default value for the "expandingEntityRefs" attribute. Its default value is provided by the "org.restlet.ext.xml.expandingEntityRefs" system property.
+* XML_VALIDATING_DTD: boolean class attribute that provides the default value for the "expandingEntityRefs" attribute. Its default value is provided by the "org.restlet.ext.xml.validatingDtd" system property
+
 Client and server sides : complete representations that parse XML streams with
 three attributes (validatingDtd, expandingEntityRefs, secureProcessing) and their accessors
 provide constructors in case the representation consumes directly the repsentation when it is instantiated
