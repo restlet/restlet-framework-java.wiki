@@ -1,6 +1,8 @@
 Identified vulnerabilities
 ==========================
 
+For a description of the issue reported in the CVE's database: http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-1868
+
 * The Representations that are used to parse XML streams : XMLRepresentation and its sub classes, but also representations that help handling serialization/deserializations from clas instances to XML streams JacksonRepresentation, etc.
 
 The security fix ensures you can parse incoming XML safely : at the representation level, we've added specific attributes, accessors and constructors (in case the parsing happens as the Representation is instantiated)
