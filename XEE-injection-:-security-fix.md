@@ -46,10 +46,7 @@ All subclasses of the XmlRepresentation class declare:
 * XML_EXPANDING_ENTITY_REFS: boolean class attribute that provides the default value for the "expandingEntityRefs" attribute. Its default value is provided by the "org.restlet.ext.xml.expandingEntityRefs" system property.
 * XML_VALIDATING_DTD: boolean class attribute that provides the default value for the "expandingEntityRefs" attribute. Its default value is provided by the "org.restlet.ext.xml.validatingDtd" system property
 
-Client and server sides : complete representations that parse XML streams with
-three attributes (validatingDtd, expandingEntityRefs, secureProcessing) and their accessors
-provide constructors in case the representation consumes directly the repsentation when it is instantiated
-Client and server sides : provide system properties (such as org.restlet.representation.ObjectRepresentation.VARIANT_OBJECT_BINARY_SUPPORTED) in order to set up these values for all instances of such Representation classes
-Server side : add a new filter and configuration service (activated by default).
-review the parsing code, and add some test cases.
-automatic converters: rely on settings via system variables (nb: users can still provide their own converters to the Engine). add some test cases.
+All subclasses of the SaxRepresentation class declare:
+* "secureProcessing": boolean instance attribute that indicates to limit XML overflow attacks
+* XML_SECURE_PROCESSING boolean class attribute that provides the default value for the "secureProcessing" attribute. Its default value is provided by the "org.restlet.ext.xml.secureProcessing" system property.
+
