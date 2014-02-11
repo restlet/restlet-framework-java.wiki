@@ -8,6 +8,11 @@ The security fix ensures you can parse incoming XML safely : at the representati
 * Automatic converters based on external libraries. In the later case, we provide safe parsing by default.
 Moreover, we've ensured Restlet's internal parsing code is safe.
 
+This concerns the following extensions:
+* "xml"
+* "atom", "javamail", "lucene", "odata", "openid", "rdf", "wadl", "xdb" that directly depends on the "xml" extension.
+* "jackson", "jaxb", "jibx", "xstream" that provides automatic converters.
+
 Introduction of a new server side (and perhaps client side) Filter
 ------------------------------------------------------------------
 
@@ -36,10 +41,10 @@ We can also provide by default the proposed filter. This could apply for both ma
 
 We can also recall the users of older versions to migrate to the stable one.
 
+
+
 Taken actions
 =============
-Representations
----------------
 All subclasses of the XmlRepresentation and JacksonRepresentation class declare:
 * "expandingEntityRefs": boolean instance attribute that specifies that the parser will expand entity reference nodes.
 * "validatingDtd": boolean instance attribute that indicates the desire for validating this type of XML representations against a DTD. 
@@ -50,3 +55,9 @@ All subclasses of the SaxRepresentation class declare:
 * "secureProcessing": boolean instance attribute that indicates to limit XML overflow attacks
 * XML_SECURE_PROCESSING boolean class attribute that provides the default value for the "secureProcessing" attribute. Its default value is provided by the "org.restlet.ext.xml.secureProcessing" system property.
 
+By default the class attributes are set:
+* to false: "XML_EXPANDING_ENTITY_REFS", "XML_VALIDATING_DTD"
+* to true: XML_SECURE_PROCESSING.
+
+Taken actions
+=============
