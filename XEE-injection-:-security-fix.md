@@ -40,7 +40,7 @@ Taken actions
 =============
 Representations
 ---------------
-All subclasses of the XmlRepresentation class declare:
+All subclasses of the XmlRepresentation and JacksonRepresentation class declare:
 * "expandingEntityRefs": boolean instance attribute that specifies that the parser will expand entity reference nodes.
 * "validatingDtd": boolean instance attribute that indicates the desire for validating this type of XML representations against a DTD. 
 * XML_EXPANDING_ENTITY_REFS: boolean class attribute that provides the default value for the "expandingEntityRefs" attribute. Its default value is provided by the "org.restlet.ext.xml.expandingEntityRefs" system property.
