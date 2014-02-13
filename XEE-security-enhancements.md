@@ -1,10 +1,10 @@
 ## Summary
 
-For details regarding XEE (XML ENTITY EXPANSION), see http://en.wikipedia.org/wiki/Billion_laughs.
+Restlet Framework XEE vulnerability is referenced as [CVE-2014-1868](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-1868). 
 
-Restlet Framework XEE vulnerability is referenced as [CVE-2014-1868](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-1868)
+Versions 2.1.7 and 2.2 RC1 introduced enhancements and default behaviors to circumvent this vulnerability,
 
-Thanks to Alvaro Munoz from HP Fortify for reporting the issue and his assistance with the CVE process.
+For details regarding XEE (XML ENTITY EXPANSION), see http://en.wikipedia.org/wiki/Billion_laughs. Thanks to Alvaro Munoz from HP Fortify for reporting the issue and his assistance with the CVE process.
 
 ## Identified vulnerabilities
 
@@ -29,7 +29,7 @@ The XmlRepresentation (and inherited DOMRepresentation and SaxRepresentation), J
 * "expandingEntityRefs": instance attribute which specifies if the parser should expand entity referenced nodes, default value : false (inherited from XML_EXPANDING_ENTITY_REFS),
 * "validatingDtd": instance attribute to enforce XML stream validation against a DTD, default value : false (inherited from XML_VALIDATING_DTD).
 
-Starting with Restlet Framework versions 2.1.7 and 2.2 RC1, you need to override these attributes to true if you need Entity Expansion or DTD validation. In these cases, you 'll be subject to XEE vulnerability.
+You may override the default value of these attributes if you need Entity Expansion or DTD validation. In these cases, you 'll be subject to XEE vulnerability.
 
 Moreover, the SaxRepresentation and its subclasses declare a third new attribute :
 * "secureProcessing": instance attribute which activates the Sax internal secure processing feature (to avoid XML overflow attacks), default value : true (inherited from XML_SECURE_PROCESSING).
