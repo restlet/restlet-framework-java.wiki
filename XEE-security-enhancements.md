@@ -45,7 +45,7 @@ The security fix enlarges the control you now have regarding the XML parsing.
 
 * XML_VALIDATING_DTD: class attribute that provides the default value for the "expandingEntityRefs" attribute. Default value is false (inherited from the "org.restlet.ext.xml.validatingDtd" system property).
 
-* XML_SECURE_PROCESSING class attribute that provides the default value for the "secureProcessing" attribute. Default value is true (inherited from the "org.restlet.ext.xml.secureProcessing" system property).
+* XML_SECURE_PROCESSING class attribute that provides the default value for the "secureProcessing" attribute. Default value is true (overrided by the "org.restlet.ext.xml.secureProcessing" system property).
 
 
 ### Other XML Parsers
