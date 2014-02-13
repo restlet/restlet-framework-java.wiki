@@ -28,7 +28,7 @@ Read after for more details.
 
 The XmlRepresentation (and inherited DOMRepresentation and SaxRepresentation), JacksonRepresentation classes and subclasses now declare two new attributes :
 * "expandingEntityRefs": instance attribute that specifies that the parser will expand entity referenced nodes, default value : false (inherited from XML_EXPANDING_ENTITY_REFS),
-* "validatingDtd": instance attribute to ask for validation pf the XML Stream against a DTD, default value : false (inherited from XML_VALIDATING_DTD).
+* "validatingDtd": instance attribute to ask for validation of the XML Stream against a DTD, default value : false (inherited from XML_VALIDATING_DTD).
 
 Starting with Restlet framework versions 2.1.7 and 2.2 RC1, you will set any of these attributes to true if you need Entity Expansion or DTD validation. In these cases, you 'll be subject to XEE vulnerability.
 
