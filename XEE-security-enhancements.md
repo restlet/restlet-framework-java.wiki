@@ -54,6 +54,6 @@ The enhancements described above concern the Jackson and Jaxb parsers.
 
 The Rome extension relies on JDOM. Our XEE internal tests did not reveal XEE vulnerability.
 
-The XStream extension relies on SAX, and is explicitely configured to be XEE sage. Our XEE internal tests confirmed no XEE vulnerability.
+The XStream extension relies on SAX, and is explicitely configured to be XEE safe. Our XEE internal tests confirmed no XEE vulnerability.
 
 Concerning the Jibx and Emf extensions, our XEE internal tests did not reveal XEE vulnerability. Yet, we welcome your feedbacks on these later extensions.
