@@ -1,4 +1,4 @@
-### High priority
+### Higher priority
 * **Web API documentation**
   * integration with online APISpark platform
   * integration with embedded Swagger
@@ -34,7 +34,7 @@
   * support exceptions conversion
   * add ServerProxy interface equivalent to ClientProxy
 
-### Low priority
+### Lower priority
 * **Continuous integration**
   * Travis integration with GitHub to test commits
   * Jenkins service to produce daily snapshots
