@@ -1,5 +1,16 @@
 Welcome to the restlet-framework-java wiki! This is aimed at developers contributing or considering contributing to the project in term of code.
 
 * "Building the source":wiki/Building-the-source
-* "Continuous builds":https://travis-ci.org/restlet/restlet-framework-java
 * "Contribution with Eclipse":wiki/Contribute-using-Eclipse-IDE
+* "Continuous builds with Travis":https://travis-ci.org/restlet/restlet-framework-java
+* "Road map of version 2.3 (draft)":wiki/Road-map-of-version-2.3-(draft)
+* "Road map of version 3.0 (draft)":wiki/Road-map-of-version-3.0-(draft)
+
+### Specifications
+* "OpenID Connect extension":wiki/Specs---OpenID-Connect-extension
+
+### Security notes
+
+* "XEE security enhancements":wiki/XEE-security-enhancements
+* "XStream security enhancements":wiki/XStream-security-enhancements
+
