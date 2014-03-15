@@ -35,6 +35,7 @@
   * support exceptions conversion
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
+  * support variables in query parameters
 
 ### Lower priority
 * **Continuous integration**
