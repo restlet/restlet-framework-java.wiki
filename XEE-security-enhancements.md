@@ -2,7 +2,7 @@
 
 Restlet Framework XEE vulnerability is referenced as [CVE-2014-1868](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-1868). 
 
-Versions 2.1.7 and 2.2 RC1 introduced enhancements and default behaviors to circumvent this vulnerability,
+**Note: versions 2.1.7 and 2.2 RC1 introduced enhancements and default behaviors to circumvent this vulnerability. Newer versions also include the fix.**
 
 For details regarding XEE (XML ENTITY EXPANSION), see http://en.wikipedia.org/wiki/Billion_laughs. Thanks to Alvaro Munoz from HP Fortify for reporting the issue and his assistance with the CVE process.
 
