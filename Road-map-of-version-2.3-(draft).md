@@ -33,6 +33,7 @@
   * new CacheService for client calls optimization
   * support exceptions conversion
   * add ServerProxy interface equivalent to ClientProxy
+    * support annotated Java methods with get(), put(), etc. names
 
 ### Lower priority
 * **Continuous integration**
