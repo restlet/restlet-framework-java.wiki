@@ -13,6 +13,7 @@
   * direct connectors configuration
   * direct access to raw HTTP headers
   * replace string constants by enums
+  * remove 'public' qualifier from interface methods
 * **Revamp documentation**
   * new tutorial
   * better user guide
