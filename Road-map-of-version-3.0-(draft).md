@@ -1,13 +1,4 @@
 ### Higher priority
-* **Integration with various API description languages**
-  * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
-* **Introspection of various web API for Java**
-  * Restlet API, JAX-RS API, Spring REST API, Google Endpoints API, etc.
-* **Tooling to generate client SDKs & server skeletons**
-  * integrated with APISpark online service
-  * available as Ant tasks and Maven plugins
-
-### Medium priority
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
 * **Restlet API refactoring**
