@@ -1,4 +1,5 @@
-### Higher priority
+### New features and enhancements
+
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
 * **Restlet API refactoring**
@@ -6,8 +7,6 @@
   * aligned with HTTP 2.0 semantics
 * **Eclipse plugins**
   * reusing APISpark tooling
-
-### Lower priority
 * **Unified bean converter**
 * **Unified thread pool**
 
