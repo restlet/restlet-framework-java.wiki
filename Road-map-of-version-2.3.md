@@ -17,7 +17,7 @@
 * **JAX-RS 2.0 support**
   * server-side and client-side
   * embedding JBoss RESTEasy core
-* **Web API documentation**
+* **Web API documentation and management**
   * integration with online APISpark platform
   * integration with embedded Swagger
 * **Integration with various API description languages**
