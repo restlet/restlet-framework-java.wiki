@@ -2,9 +2,9 @@
 
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
-* **Restlet API refactoring**
-  * fully asynchronous (Server-Side Events)
-  * aligned with HTTP 2.0 semantics
+* **Fully asynchronous API
+  * Server-Side Events support
+* HTTP 2.0 semantics
 * **Eclipse plugins**
   * reusing APISpark tooling
 * **Unified bean converter**
