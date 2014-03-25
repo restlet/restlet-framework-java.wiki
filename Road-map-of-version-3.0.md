@@ -3,6 +3,7 @@
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
 * **HTTP 2.0 semantics**
+  * support via Jetty and Netty
 * **Full asynchronicity**
   * Server-Side Events support
 * **Unified bean converter**
