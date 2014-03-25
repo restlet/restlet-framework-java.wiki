@@ -6,6 +6,8 @@
 * **Full asynchronicity**
   * Server-Side Events support
 * **Unified bean converter**
+  * multi-media type
+  * asynchronous parsing and formatting
 * **Unified IO**
   * same thread pool
   * same network controller
