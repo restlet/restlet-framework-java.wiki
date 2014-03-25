@@ -2,7 +2,7 @@
 
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
-* **Fully asynchronous API
+* **Fully asynchronous API**
   * Server-Side Events support
 * **HTTP 2.0 semantics**
 * **Eclipse plugins**
