@@ -45,9 +45,11 @@
 ### Project management
 
 * **Continuous integration**
-  * Jenkins service to produce daily snapshots
+  * daily Jenkins service
+  * produce testing snapshots
+  * produce web site updates
 * **Revamp documentation**
-  * new tutorial
+  * new PetStore like tutorial
   * better user guide
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
