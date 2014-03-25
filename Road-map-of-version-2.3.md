@@ -44,8 +44,8 @@
 
 ### Project management
 
-* **Continuous integration**
-  * daily Jenkins service
+* **Continuous integration enhancements**
+  * daily Jenkins service execution
   * produce testing snapshots
   * produce web site updates
 * **Revamp documentation**
