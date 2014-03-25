@@ -2,13 +2,15 @@
 
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
-* **Fully asynchronous API**
-  * Server-Side Events support
 * **HTTP 2.0 semantics**
+* **Full asynchronicity**
+  * Server-Side Events support
+* **Unified bean converter**
+* **Unified IO**
+  * same thread pool
+  * same network controller
 * **Eclipse plugins**
   * reusing APISpark tooling
-* **Unified bean converter**
-* **Unified thread pool**
 
 ### Send feed-back
 
