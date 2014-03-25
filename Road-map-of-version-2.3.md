@@ -22,7 +22,7 @@
   * integration with embedded Swagger
 * **Integration with various API description languages**
   * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
-* **Introspection of various web API for Java**
+* **Introspection of various Java APIs for REST**
   * Restlet API, JAX-RS API, Spring REST API, Google Endpoints API, etc.
 * **Tooling to generate client SDKs & server skeletons**
   * integrated with APISpark online service
