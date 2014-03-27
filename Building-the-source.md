@@ -18,10 +18,8 @@ In order to build the Java source code, generate the Javadocs and package the pr
 
 After the installation, open a shell and enter "ant -version". If this commands fails, you need to ensure that ant's executable is declared in your path environment variable. If it succeeds, you should get something like:
 
-```
-ant -version
-Apache Ant(TM) version 1.8.2 compiled on December 20 2010
-```
+    ant -version
+    Apache Ant(TM) version 1.8.2 compiled on December 20 2010
 
 Note that if you use a lower version of Ant, you need to follow some extra steps to install the optional JUnit task for Ant. See this page for details.
 
@@ -29,28 +27,26 @@ Note that if you use a lower version of Ant, you need to follow some extra steps
 
 In the shell, change the current dir to "%RESTLET_HOME%". Enter "ant -p" to display the list of main Ant targets available for the Restlet project. At the time of this writing, here was the result:
 
-```
->ant -p
-Buildfile: build.xml
-
-Main targets:
- build                         Regenerate the source code and build the editions.
- build-current                 Build the editions with the current source code.
- clean                         Clean the staging area.
- clean-dist                    Clean distributions files.
- clean-temp                    Clean temporary build files.
- copy-eclipse                  Copy the generated artifacts to the project
- generate                      Regenerate the source code.
- generate-artifacts            Generates artifacts for the unique source code
- generate-libraries-manifests  Generates the manifest.mf files for the unique source code
- generate-manifests            Generates the manifest.mf files for the unique source code
- generate-misc                 Generates miscellaneous files.
- generate-modules-manifests    Generates the manifest.mf files for the unique source code
- generate-poms                 Generates the pom files for the unique source code
- prepare-stage-maven           Prepare the generation of the maven distributions.
- rebuild                       Clean the temp files, regenerate the source code and build the editions.
- regenerate                    Clean and regenerate the source code.
-Default target: build
-```
+    >ant -p
+    Buildfile: build.xml
+    
+    Main targets:
+     build                         Regenerate the source code and build the editions.
+     build-current                 Build the editions with the current source code.
+     clean                         Clean the staging area.
+     clean-dist                    Clean distributions files.
+     clean-temp                    Clean temporary build files.
+     copy-eclipse                  Copy the generated artifacts to the project
+     generate                      Regenerate the source code.
+     generate-artifacts            Generates artifacts for the unique source code
+     generate-libraries-manifests  Generates the manifest.mf files for the unique source code
+     generate-manifests            Generates the manifest.mf files for the unique source code
+     generate-misc                 Generates miscellaneous files.
+     generate-modules-manifests    Generates the manifest.mf files for the unique source code
+     generate-poms                 Generates the pom files for the unique source code
+     prepare-stage-maven           Prepare the generation of the maven distributions.
+     rebuild                       Clean the temp files, regenerate the source code and build the editions.
+     regenerate                    Clean and regenerate the source code.
+    Default target: build
 
 The build uses configuration variables located in 'build.properties'. This file contains the default value and shouldn't be locally modified as it is save in the Git repository. If you need to customize it, you should create a 'custom.properties' file following the same format that will be detected by the build and will override the default values.
