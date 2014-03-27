@@ -54,6 +54,13 @@
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
 
+### To reconsider based on feed-back
+
+* **WebSocket support**
+  * expose as an extra protocol, in a REST-compatible way
+  * let developer reuse existing server resources
+  * similar to W3C Server-Sent Events approach
+
 ### Send feed-back
 
 Please contact us in the [mailing list](http://restlet.org/participate/) or [by email](mailto:contact@restlet.com?subject=Restlet Framework road map)
