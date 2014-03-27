@@ -1,20 +1,20 @@
-h1. Introduction
+## Introduction
 
 Ant is used to build the Restlet Framework, combined with a code pre-processor capable of customizing the master code branch for each edition and each distribution channel.
 
-h1. Downloading the source code
+## Downloading the source code
 
-The Restlet Framework stores all its source code in this GitHub repository. You can get detailled instructions on how to setup a Git client like TortoiseGit on this page.
+The Restlet Framework stores all its source code in this GitHub repository. You can get detailled instructions on how to setup a Git client like [TortoiseGit on this page](https://code.google.com/p/tortoisegit/).
 
 Note that you can download several versions of the source code. The most common one lives under the "master" branch. It contains the latest code developed and may be broken from time to time and even contain critical bugs: it's the bleeding edge
 
-Also, each released version lives in a dedicated branch such as "2.0" or "2.1". A branch is used to maintain a publicly released version while working in parallel on a newer version (for example Restlet 1.2) in the trunk.
+Also, each released version lives in a dedicated branch such as "2.1" or "2.2". A branch is used to maintain a publicly released version while working in parallel on a newer version (for example Restlet 2.3) in the trunk.
 
 From now on, we will use "%RESTLET_HOME%" as a shortcut for the location of the downloaded the source code on your computer.
 
-h1. Installing Ant
+## Installing Ant
 
-In order to build the Java source code, generate the Javadocs and package the project for distribution, we rely on the popular Apache Ant tool. You need to install a recent version on your computer, ideally version 1.7 for the best experience. If you need assistance for this step, please follow the installation instructions provided by Ant.
+In order to build the Java source code, generate the Javadocs and package the project for distribution, we rely on the popular Apache Ant tool. You need to install a recent version on your computer, ideally version 1.8 for the best experience. If you need assistance for this step, please follow the installation instructions provided by Ant.
 
 After the installation, open a shell and enter "ant -version". If this commands fails, you need to ensure that ant's executable is declared in your path environment variable. If it succeeds, you should get something like:
 
@@ -25,7 +25,7 @@ Apache Ant(TM) version 1.8.2 compiled on December 20 2010
 
 Note that if you use a lower version of Ant, you need to follow some extra steps to install the optional JUnit task for Ant. See this page for details.
 
-h1. Building the source code
+## Building the source code
 
 In the shell, change the current dir to "%RESTLET_HOME%". Enter "ant -p" to display the list of main Ant targets available for the Restlet project. At the time of this writing, here was the result:
 
