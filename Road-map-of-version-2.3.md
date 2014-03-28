@@ -31,6 +31,7 @@
   * complete implementation and tests
   * proper documentation
 * **Restlet API enhancements**
+  * support generics as representation root
   * CORS (Cross-Origin Resource Sharing) headers support
   * transparent HTTP PATCH support (JSON and XML patch/diff)
   * new ValidationService for representation beans
