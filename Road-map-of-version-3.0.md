@@ -4,16 +4,19 @@
   * HTTPS virtual hosting via Server Name Interface (SNI)
 * **HTTP 2.0 semantics**
   * support via Jetty and Netty
-* **Full asynchronicity**
+* **Asynchronous call processing**
+  * WebSocket and HTTP 2.0 support
   * Server-Side Events support
-* **Unified converter**
-  * multi-media type
-  * asynchronous parsing and formatting
+* **Asynchronous converters**
+  * multi-media type (via Jackson)
+  * streaming parsing and formatting
 * **Unified IO**
   * same thread pool
   * same network controller
-* **Eclipse plugins**
-  * reusing APISpark tooling
+* **IDE tooling**
+  * Eclipse plugin
+  * Intelli/J plugin
+  * consider web IDE plugins (CodeEnvy, etc.)
 
 ### Send feed-back
 
