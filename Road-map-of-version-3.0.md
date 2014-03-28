@@ -8,8 +8,8 @@
   * WebSocket and HTTP 2.0 support
   * Server-Side Events support
 * **Asynchronous converters**
-  * multi-media type (via Jackson)
-  * streaming parsing and formatting
+  * multi-media type via Jackson
+  * streaming and non-blocking parsing and formatting
 * **Unified IO**
   * same thread pool
   * same network controller
