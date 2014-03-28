@@ -43,6 +43,7 @@
 * **Distribute client-side profiles of JARs**
   * reduce footprint, especially for Android edition
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+  * consider support for [Android Syncadapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 
 ### Project management
 
