@@ -42,6 +42,7 @@
   * support variables in query parameters
 * **Distribute client-side profiles of JARs**
   * reduce footprint, especially for Android edition
+  * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
 
 ### Project management
 
