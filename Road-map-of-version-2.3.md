@@ -1,10 +1,10 @@
 ### Features and enhancements
 
-* **Java 7 requirement**
+* **Java 7 requirement** : DONE
   * [better performance, security, network](http://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)
   * modern Javadoc style
 * **Jetty 9.1 upgrade**
-  * client connector
+  * client connector : DONE
   * SPDY protocol
 * **Netty 5.0 integration**
   * target best performance in TechEmpower benchmark
