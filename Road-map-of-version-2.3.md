@@ -12,9 +12,9 @@
 * **Netty 5.0 integration**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
-* [Vert.X](http://vertx.io/) edition
+* **[Vert.X](http://vertx.io/) edition**
   * consider [RxJava](https://github.com/Netflix/RxJava/wiki) support
-  * support W3C Server-Sent Events use case
+  * support W3C Server-Sent Events use case  
 * **WebSocket support**
   * expose as an extra protocol, in a REST-compatible way
   * let developer reuse existing server resources
