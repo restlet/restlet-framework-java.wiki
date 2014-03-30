@@ -6,6 +6,13 @@
 * **Web API documentation and management**
   * integration with online APISpark platform
   * integration with embedded Swagger : STARTED
+  * integration with various API description languages
+    * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
+  * introspection of various Java APIs for REST
+    * Restlet API, JAX-RS API, Spring REST API, Google Endpoints API, etc.
+  * tooling to generate client SDKs & server skeletons
+    * integrated with APISpark online service
+    * available as Ant tasks and Maven plugins
 * **Jetty 9.1 upgrade**
   * client connector : DONE
   * SPDY protocol : STARTED
@@ -26,13 +33,6 @@
 * **JAX-RS 2.0 support**
   * server-side and client-side
   * embedding JBoss RESTEasy core
-* **Integration with various API description languages**
-  * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
-* **Introspection of various Java APIs for REST**
-  * Restlet API, JAX-RS API, Spring REST API, Google Endpoints API, etc.
-* **Tooling to generate client SDKs & server skeletons**
-  * integrated with APISpark online service
-  * available as Ant tasks and Maven plugins
 * **OAuth 2.0 support**
   * complete implementation and tests
   * proper documentation
