@@ -7,8 +7,9 @@
 * **Asynchronous call processing**
   * WebSocket and HTTP 2.0 support
   * Server-Side Events support
+  * consider support for [Vert.X](http://vertx.io/) and [RxJava](https://github.com/Netflix/RxJava/wiki)
 * **Asynchronous converters**
-  * multi-media type via Jackson
+  * multi-media type (via Jackson)
   * streaming and non-blocking parsing and formatting
 * **Unified IO**
   * same thread pool
