@@ -3,17 +3,10 @@
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
 * **HTTP 2.0 semantics**
-  * support via Jetty and Netty
-* **Asynchronous call processing**
-  * WebSocket and HTTP 2.0 support
-  * Server-Side Events support
-  * consider support for [Vert.X](http://vertx.io/) and [RxJava](https://github.com/Netflix/RxJava/wiki)
-* **Asynchronous converters**
-  * multi-media type (via Jackson)
-  * streaming and non-blocking parsing and formatting
-* **Unified IO**
-  * same thread pool
-  * same network controller
+* **Hybrid asynchronicity**
+  * IO controller level (Netty)
+  * call processing (Vert.X and RxJava)
+  * streaming and non-blocking parsing and formatting (Jackson)
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
