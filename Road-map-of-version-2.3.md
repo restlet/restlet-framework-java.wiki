@@ -3,12 +3,21 @@
 * **Java 7 requirement** : DONE
   * [better performance, security, network](http://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)
   * modern Javadoc style
+* **Web API documentation and management**
+  * integration with online APISpark platform
+  * integration with embedded Swagger : STARTED
 * **Jetty 9.1 upgrade**
   * client connector : DONE
-  * SPDY protocol
+  * SPDY protocol : STARTED
 * **Netty 5.0 integration**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
+* [Vert.X](http://vertx.io/) edition
+  * consider [RxJava](https://github.com/Netflix/RxJava/wiki) support
+  * support W3C Server-Sent Events use case
+* **WebSocket support**
+  * expose as an extra protocol, in a REST-compatible way
+  * let developer reuse existing server resources
 * **Restlet API refactoring**
   * direct converters and connector configuration
   * direct access to raw HTTP headers
@@ -17,9 +26,6 @@
 * **JAX-RS 2.0 support**
   * server-side and client-side
   * embedding JBoss RESTEasy core
-* **Web API documentation and management**
-  * integration with online APISpark platform
-  * integration with embedded Swagger
 * **Integration with various API description languages**
   * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
 * **Introspection of various Java APIs for REST**
@@ -56,13 +62,6 @@
   * better user guide
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
-
-### To reconsider based on feed-back
-
-* **WebSocket support**
-  * expose as an extra protocol, in a REST-compatible way
-  * let developer reuse existing server resources
-  * similar to W3C Server-Sent Events approach
 
 ### Send feed-back
 
