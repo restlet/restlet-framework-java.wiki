@@ -3,6 +3,7 @@
 * **Java 7 requirement** : DONE
   * [better performance, security, network](http://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)
   * modern Javadoc style
+  * ensure core can still compile with Java 6 (Android and GWT compatibility)
 * **Web API documentation and management**
   * integration with online APISpark platform
   * integration with embedded Swagger : STARTED
