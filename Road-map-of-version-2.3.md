@@ -47,6 +47,9 @@
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
+* **Mustache template extension**
+  * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
+  * interesting alternative to FreeMarker, Velocity and Thymeleaf
 * **Distribute client-side profiles of JARs**
   * reduce footprint, especially for Android edition
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
