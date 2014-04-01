@@ -3,6 +3,7 @@
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
 * **HTTP 2.0 semantics**
+  * extend Restlet API accordingly
 * **Hybrid asynchronicity**
   * IO controller level (Netty)
   * call processing (Vert.X and RxJava)
