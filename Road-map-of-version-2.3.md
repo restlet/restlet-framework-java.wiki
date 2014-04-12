@@ -42,7 +42,7 @@
   * support generics as representation root
   * CORS (Cross-Origin Resource Sharing) headers support
   * transparent HTTP PATCH support (JSON and XML patch/diff)
-  * new ValidationService for representation beans
+  * new ValidationService for representation beans (support [Bean Validation API](http://beanvalidation.org/)
   * new CacheService for client calls optimization
   * support exceptions conversion
   * add ServerProxy interface equivalent to ClientProxy
