@@ -42,7 +42,7 @@
   * support generics as representation root
   * CORS (Cross-Origin Resource Sharing) headers support
   * transparent HTTP PATCH support (JSON and XML patch/diff)
-  * new ValidationService for representation beans (support [Bean Validation API](http://beanvalidation.org/)
+  * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/ValidatorService-specifications))
   * new CacheService for client calls optimization
   * support exceptions conversion
   * add ServerProxy interface equivalent to ClientProxy
