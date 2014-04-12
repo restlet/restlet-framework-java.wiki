@@ -3,6 +3,7 @@
 - Support validation of inbound representations
 - Support validation of outbound representations
 - Complement the ConverterService
+- Support validation of message parameters (query, path, etc.)
 
 # Analysis
 
