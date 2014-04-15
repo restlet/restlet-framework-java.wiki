@@ -7,6 +7,7 @@ Welcome to the restlet-framework-java wiki! This is aimed at developers contribu
 * [Road map of version 3.0](wiki/Road-map-of-version-3.0)
 
 ### Specifications
+* [Validator Service](wiki/ValidatorService-specifications)
 * [OpenID Connect extension](wiki/Specs---OpenID-Connect-extension)
 
 ### Security notes
