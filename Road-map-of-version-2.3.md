@@ -67,6 +67,7 @@
   * better user guide
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
+  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
 
 ### Send feed-back
 
