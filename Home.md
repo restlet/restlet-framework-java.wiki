@@ -7,9 +7,10 @@ Welcome to the restlet-framework-java wiki! This is aimed at developers contribu
 * [Road map of version 3.0](wiki/Road-map-of-version-3.0)
 
 ### Specifications
-* [ConverterService](wiki/ConverterService-specifications)
-* [ValidatorService](wiki/ValidatorService-specifications)
-* [OpenID Connect extension](wiki/Specs---OpenID-Connect-extension)
+* [APISpark extension](wiki/Specifications-of-APISpark-extension)
+* [OpenID Connect extension](wiki/Specifications-of-OpenID-Connect-extension)
+* [ConverterService](wiki/Specifications-of-ConverterService)
+* [ValidatorService](wiki/Specifications-of-ValidatorService)
 
 ### Security notes
 
