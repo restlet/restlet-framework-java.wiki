@@ -31,23 +31,6 @@ The aim of the extension is to integrate Restlet Framework with APISpark and hel
 
 # Analysis
 
-For a user to be able to consume the web API (and generate client kits), we need to display a certain level of information. 
-
-Current models in APISpark
-APISpark currently has three different levels in its model:
-* Web API contract: its most reusable part
-* Web API implementation: either local or remote (RF based in our case)
-* Web API runtime: includes endpoints aspects. 
-
-
-
-The web API contract still lacks four pieces of information to reach the level required for a complete documentation.
-
-* Endpoint
-* Authentication
-* Authorization
-* License
-
 ## References
 
 - TBD
