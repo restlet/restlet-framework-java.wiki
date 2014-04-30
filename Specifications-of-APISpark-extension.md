@@ -5,20 +5,20 @@ The aim of the extension is to integrate Restlet Framework with APISpark and hel
 ## High priority
 
 * Document an existing RF-based web API within APISpark
-* don’t overwhelm the code with documentation info
+ * don’t overwhelm the code with documentation info
 * Introspect Restlet API based web API definitions and push them to APISpark
 * Programmatically invoke the APISpark meta API from RF
 
 ## Medium priority
 
 * Synchronize web API changes initiated from both RF and AS sides
-* do not overwrite manual descriptions on update
+ * do not overwrite manual descriptions on update
 * Introspect JAX-RS API based web API definitions and push them to APISpark
 * Introspect Swagger API based web API definitions and push them to APISpark
 * Client SDK and server skeleton generation (Ant + API)
 * Manage RF based web APIs from APISpark in proxy mode and indirect mode
-* support pushing API access log data back to AS
-* support users provisioning from AS
+ * support pushing API access log data back to AS
+ * support users provisioning from AS
 
 ## Low priority
 
