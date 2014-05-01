@@ -4,19 +4,19 @@
   * [better performance, security, network](http://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
-* **Web API documentation and management**
-  * integration with online APISpark platform
-  * integration with embedded Swagger : STARTED
+* **Web API documentation and management** : IN PROGRESS
+  * integration with online APISpark platform : IN PROGRESS
+  * integration with embedded Swagger : IN PROGRESS
   * integration with various API description languages
     * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
-  * introspection of various Java APIs for REST
+  * introspection of various Java APIs for REST : IN PROGRESS
     * Restlet API, JAX-RS API, Spring REST API, Google Endpoints API, etc.
   * tooling to generate client SDKs & server skeletons
     * integrated with APISpark online service
     * available as Ant tasks and Maven plugins
-* **Jetty 9.1 upgrade**
+* **Jetty 9.1 upgrade** : IN PROGRESS
   * client connector : DONE
-  * SPDY protocol : STARTED
+  * SPDY protocol : IN PROGRESS
 * **Netty 5.0 integration**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
@@ -35,7 +35,7 @@
 * **JAX-RS 2.0 support**
   * server-side and client-side
   * embedding JBoss RESTEasy core
-* **OAuth 2.0 support**
+* **OAuth 2.0 support** : IN PROGRESS
   * complete implementation and tests
   * proper documentation
 * **Restlet API enhancements**
@@ -62,7 +62,7 @@
   * daily Jenkins service execution
   * produce testing snapshots
   * produce web site updates
-* **Revamp documentation**
+* **Revamp documentation** : IN PROGRESS
   * new PetStore like tutorial
   * better user guide
 * **Mailing lists migration to Google Groups**
