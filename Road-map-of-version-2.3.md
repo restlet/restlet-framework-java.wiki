@@ -24,6 +24,8 @@
   * consider specific edition
   * consider [RxJava](https://github.com/Netflix/RxJava/wiki) support
   * support W3C Server-Sent Events use case  
+* **[Quaser](http://www.paralleluniverse.co/quasar/) integration**
+  * promising lightweight threads for Java
 * **WebSocket support**
   * expose as an extra protocol, in a REST-compatible way
   * let developer reuse existing server resources
