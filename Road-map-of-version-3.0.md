@@ -2,6 +2,7 @@
 
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
+  * rename "org.restlet" package into just "restlet"
 * **HTTP 2.0 semantics**
   * extend Restlet API accordingly
 * **Hybrid asynchronicity**
