@@ -14,7 +14,7 @@
   * tooling to generate client SDKs & server skeletons
     * integrated with APISpark online service
     * available as Ant tasks and Maven plugins
-* **Jetty 9.1 upgrade** : IN PROGRESS
+* **Jetty 9.2 upgrade** : IN PROGRESS
   * client connector : DONE
   * SPDY protocol : IN PROGRESS
 * **Netty 5.0 integration**
