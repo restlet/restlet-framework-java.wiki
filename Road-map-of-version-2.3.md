@@ -46,7 +46,7 @@
   * transparent HTTP PATCH support (JSON and XML patch/diff)
   * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/ValidatorService-specifications))
   * new CacheService for client calls optimization
-  * support exceptions conversion
+  * support exceptions conversion : IN PROGRESS
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
