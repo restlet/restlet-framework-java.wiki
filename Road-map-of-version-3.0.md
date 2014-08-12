@@ -13,6 +13,21 @@
   * Eclipse plugin
   * Intelli/J plugin
   * consider web IDE plugins (CodeEnvy, etc.)
+* **Netty 5.0 integration**
+  * target best performance in TechEmpower benchmark
+  * revamp old 2.0 extension
+* **[Vert.X](http://vertx.io/) integration**
+  * consider specific edition
+  * consider [RxJava](https://github.com/Netflix/RxJava/wiki) support
+  * support W3C Server-Sent Events use case  
+* **[Quaser](http://www.paralleluniverse.co/quasar/) integration**
+  * promising lightweight threads for Java
+* **WebSocket support**
+  * expose as an extra protocol, in a REST-compatible way
+  * let developer reuse existing server resources
+* **Mustache template extension**
+  * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
+  * interesting alternative to FreeMarker, Velocity and Thymeleaf
 
 ### Send feed-back
 
