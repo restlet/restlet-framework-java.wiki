@@ -17,6 +17,11 @@
 * **Jetty 9.2 upgrade** : IN PROGRESS
   * client connector : DONE
   * SPDY protocol : IN PROGRESS
+* **OData 3.0 upgrade** : IN PROGRESS
+  * Protocol V3 : DONE
+  * Batch requests : DONE
+  * Complex properties: DONE
+  * User guide : TO DO
 * **Restlet API refactoring**
   * direct converters and connector configuration
   * direct access to raw HTTP headers
