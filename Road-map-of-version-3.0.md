@@ -36,6 +36,12 @@
 * **Mustache template extension**
   * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
+* **Restlet API refactoring**
+  * direct converters and connector configuration
+  * replace string constants by enums
+* **JAX-RS 2.0 support**
+  * server-side and client-side
+  * embedding JBoss RESTEasy core
 
 ### Send feed-back
 
