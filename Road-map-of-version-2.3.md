@@ -18,13 +18,8 @@
   * client connector : DONE
   * SPDY protocol : IN PROGRESS
 * **Restlet API refactoring**
-  * direct converters and connector configuration
-  * direct access to raw HTTP headers
-  * replace string constants by enums
+  * direct access to raw HTTP headers: DONE
   * remove 'public' qualifier from interface methods
-* **JAX-RS 2.0 support**
-  * server-side and client-side
-  * embedding JBoss RESTEasy core
 * **Restlet API enhancements**
   * support generics as representation root
   * CORS (Cross-Origin Resource Sharing) headers support
