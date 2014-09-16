@@ -1,6 +1,6 @@
 ### Features and enhancements
 
-* **Java 7 requirement** : DONE
+* **~~Java 7 requirement~~** : DONE
   * [better performance, security, network](http://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
@@ -15,11 +15,11 @@
     * integrated with APISpark online service
     * available as Ant tasks and Maven plugins
 * **Jetty 9.2 upgrade** : IN PROGRESS
-  * client connector : DONE
+  * ~~client connector~~ : DONE
   * SPDY protocol : IN PROGRESS
 * **Restlet API refactoring**
-  * direct access to raw HTTP headers: DONE
-  * remove 'public' qualifier from interface methods
+  * ~~direct access to raw HTTP headers~~: DONE
+  * ~~remove 'public' qualifier from interface methods~~: DONE
 * **Restlet API enhancements**
   * support generics as representation root
   * CORS (Cross-Origin Resource Sharing) headers support
