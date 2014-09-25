@@ -9,11 +9,6 @@
   * IO controller level (Netty)
   * call processing (Vert.X and RxJava)
   * streaming and non-blocking parsing and formatting (Jackson)
-* **OData 3.0 upgrade** : IN PROGRESS
-  * Protocol V3 : DONE
-  * Batch requests : DONE
-  * Complex properties: DONE
-  * User guide : TO DO
 * **OAuth 2.0 support** : IN PROGRESS
   * complete implementation and tests
   * proper documentation
