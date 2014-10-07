@@ -25,16 +25,6 @@
 * **Restlet API refactoring**
   * ~~direct access to raw HTTP headers~~: DONE
   * ~~remove 'public' qualifier from interface methods~~: DONE
-* **Restlet API enhancements**
-  * support generics as representation root
-  * CORS (Cross-Origin Resource Sharing) headers support
-  * transparent HTTP PATCH support (JSON and XML patch/diff)
-  * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
-  * new CacheService for client calls optimization
-  * support exceptions conversion : IN PROGRESS
-  * add ServerProxy interface equivalent to ClientProxy
-    * support annotated Java methods with get(), put(), etc. names
-  * support variables in query parameters
 
 ### Project management
 
