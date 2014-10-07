@@ -34,12 +34,21 @@
 * **Restlet API refactoring**
   * direct converters and connector configuration
   * replace string constants by enums
-  * reduce size of org.restlet even more (Directory)
+  * support generics as representation root
+  * CORS (Cross-Origin Resource Sharing) headers support
+  * transparent HTTP PATCH support (JSON and XML patch/diff)
+  * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
+  * new CacheService for client calls optimization
+  * support exceptions conversion : IN PROGRESS
+  * add ServerProxy interface equivalent to ClientProxy
+    * support annotated Java methods with get(), put(), etc. names
+  * support variables in query parameters
 * **JAX-RS 2.0 support**
   * server-side and client-side
   * embedding JBoss RESTEasy core
 * **Improve packaging**
   * reduce size of the standalone Zip
+  * consider moving Directory out of core
   * consider splitting it or downloading dependencies as a second step
   * distribute client-side profiles of JARs
     * reduce footprint, especially for Android edition
