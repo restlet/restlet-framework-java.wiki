@@ -35,10 +35,6 @@
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
-* **Distribute client-side profiles of JARs**
-  * reduce footprint, especially for Android edition
-  * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
-  * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 
 ### Project management
 
