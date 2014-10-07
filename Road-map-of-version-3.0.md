@@ -2,7 +2,7 @@
 
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
-  * rename "org.restlet" package into just "restlet"
+  * rename "org.restlet.*" package into just "restlet.*"
 * **HTTP 2.0 semantics**
   * extend Restlet API accordingly
 * **Hybrid asynchronicity**
@@ -34,9 +34,13 @@
 * **Restlet API refactoring**
   * direct converters and connector configuration
   * replace string constants by enums
+  * reduce size of org.restlet even more (Directory)
 * **JAX-RS 2.0 support**
   * server-side and client-side
   * embedding JBoss RESTEasy core
+* **Improve packaging**
+  * reduce size of the standalone Zip
+  * consider splitting it or downloading dependencies as a second step
 
 ### Send feed-back
 
