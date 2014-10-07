@@ -41,6 +41,10 @@
 * **Improve packaging**
   * reduce size of the standalone Zip
   * consider splitting it or downloading dependencies as a second step
+  * distribute client-side profiles of JARs
+    * reduce footprint, especially for Android edition
+    * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+    * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 
 ### Send feed-back
 
