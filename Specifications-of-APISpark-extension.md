@@ -40,3 +40,50 @@ The aim of the extension is to integrate Restlet Framework with APISpark and hel
 # Implementation
 
 # Testing
+
+# FAQ
+### Restlet Framework: 
+#### How can I add information to the auto-generated Swagger definition ?
+
+We will support Swagger annotations and implement tooling to add information on the introspected Swagger definition in the next version of Restlet Framework, in the meantime, you can use this workaround:
+
+1. Extend the class SwaggerSpecificationRestlet and override either the method __getApiDeclaration__ or __getResourceListing__ (or both), depending on what information you want to customize. Example below on the ApiDeclaration's basePath:
+```
+public class CustomSwaggerSpecificationRestlet extends
+        SwaggerSpecificationRestlet {
+
+    public CustomSwaggerSpecificationRestlet(Context context) {
+        super(context);
+    }
+
+    @Override
+    public Representation getApiDeclaration(String category) {
+        try {
+            ApiDeclaration apiDeclaration = new JacksonRepresentation<ApiDeclaration>(
+                    super.getApiDeclaration(category), ApiDeclaration.class)
+                    .getObject();
+            // manipulate the API declaration object as you wish
+            apiDeclaration.setBasePath("MyBasePath");
+            return new JacksonRepresentation<ApiDeclaration>(apiDeclaration);
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+    }
+}
+```
+
+2. Then in your Restlet Application, attach your custom Restlet instead of the default one to your base router:
+
+```
+@Override
+    public Restlet createInboundRoot() {
+
+        Router baseRouter = new Router(getContext());
+        CustomSwaggerSpecificationRestlet customRestlet = new CustomSwaggerSpecificationRestlet(
+                getContext());
+        customRestlet.setApiInboundRoot(this);
+        attachSwaggerDocumentationRestlets(baseRouter, "/api-docs",
+                customRestlet, "/api-docs/{resource}", customRestlet);
+        return baseRouter;
+}
+```
