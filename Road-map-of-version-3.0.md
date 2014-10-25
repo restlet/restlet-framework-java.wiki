@@ -19,14 +19,19 @@
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
 
-### Standards
+### Project management
 
-* **OAuth 2.0 support**: IN PROGRESS
-  * complete implementation and tests
-  * proper documentation
-* **WebSocket support**
-  * expose as an extra protocol, in a REST-compatible way
-  * let developer reuse existing server resources
+* **Mailing lists migration to Google Groups**
+  * complete migration out of Tigris.org
+  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
+* **Improve packaging**
+  * reduce size of the standalone Zip
+  * consider moving Directory out of core
+  * consider splitting it or downloading dependencies as a second step
+  * distribute client-side profiles of JARs
+    * reduce footprint, especially for Android edition
+    * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+    * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 
 ### Integrations
 
@@ -50,19 +55,14 @@
 * **[Quaser](http://www.paralleluniverse.co/quasar/) integration**
   * promising lightweight threads for Java
 
-### Project management
+### Standards
 
-* **Mailing lists migration to Google Groups**
-  * complete migration out of Tigris.org
-  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
-* **Improve packaging**
-  * reduce size of the standalone Zip
-  * consider moving Directory out of core
-  * consider splitting it or downloading dependencies as a second step
-  * distribute client-side profiles of JARs
-    * reduce footprint, especially for Android edition
-    * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
-    * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
+* **OAuth 2.0 support**: IN PROGRESS
+  * complete implementation and tests
+  * proper documentation
+* **WebSocket support**
+  * expose as an extra protocol, in a REST-compatible way
+  * let developer reuse existing server resources
 
 ### Send feed-back
 
