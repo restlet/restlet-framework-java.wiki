@@ -2,13 +2,16 @@
 
 ## Standards support
 
-* **HTTP 2.0 semantics**
+* **HTTP 2.0**
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
-* **WebSocket support**
+* **Server-Sent Events**
+  * support long running representations
+  * make it easy to fuel those representation via RxJava
+* **WebSocket**
   * expose as an extra protocol, in a REST-compatible way
   * let developer reuse existing server resources
-* **OAuth 2.0 support**: IN PROGRESS
+* **OAuth 2.0**: IN PROGRESS
   * complete implementation and tests
   * proper documentation
 
@@ -25,32 +28,37 @@
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
-* **Support for Java 8**
+* **Java 7 & 8**
   * don't make mandatory until is is more widespread, such as on AWS AMIs
   * enables HTTPS virtual hosting via Server Name Interface (SNI)
+* **Multi-versionned extensions**
+  * support multiple versions of main extensions (Jackson, etc.)
+  * important when deploying to JavaEE servers which existing library dependencies
 
 ## Integrations
 
-* **JAX-RS 2.0 support**
+* **JAX-RS 2.0**
   * server-side and client-side
   * embedding JBoss RESTEasy core
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
   * consider web IDE plugins (CodeEnvy, etc.)
-* **Mustache template extension**
+* **Mustache templates**
   * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
-* **Netty 5.0 integration**
+* **[Netty](http://netty.io/) 5.0**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
-* **[Vert.X](http://vertx.io/) integration**
+* **[Vert.X](http://vertx.io/)**
+  * extremely scalable, non-blocking, single threaded
   * consider specific edition
-  * consider [RxJava](https://github.com/Netflix/RxJava/wiki) support
-  * support W3C Server-Sent Events use case  
-* **[Quasar](http://www.paralleluniverse.co/quasar/) integration**
+* **[RxJava](https://github.com/Netflix/RxJava/wiki)**
+  * support [reactive programming](http://reactivex.io/intro.html)
+  * server push use cases
+* **[Quasar](http://www.paralleluniverse.co/quasar/)**
   * combine with Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
-  * promising lightweight threads for Java
+  * provide lightweight threads for Java
 
 # Project management
 
