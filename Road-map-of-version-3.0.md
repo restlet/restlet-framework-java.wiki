@@ -1,7 +1,8 @@
 ### New features and enhancements
 
-* **Java 8 requirement**
-  * HTTPS virtual hosting via Server Name Interface (SNI)
+* **Migration to Java 8**
+  * later in 2015 once its is more widespread, such as on AWS AMIs
+  * enables HTTPS virtual hosting via Server Name Interface (SNI)
 * **HTTP 2.0 semantics**
   * extend Restlet API accordingly
 * **Hybrid asynchronicity**
