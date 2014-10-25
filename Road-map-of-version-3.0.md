@@ -28,6 +28,7 @@
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
+  * use Objects#equals and #hashCode and #toString
 * **Java 7 & 8**
   * don't make mandatory until is is more widespread, such as on AWS AMIs
   * enables HTTPS virtual hosting via Server Name Interface (SNI)
@@ -40,6 +41,8 @@
 * **JAX-RS 2.0**
   * server-side and client-side
   * embedding JBoss RESTEasy core
+  * integrate Restlet converters, connectors and routing/filtering
+  * support Restlet Application as container
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
