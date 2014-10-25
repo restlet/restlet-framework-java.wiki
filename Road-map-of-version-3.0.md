@@ -50,7 +50,7 @@
 * **Mustache templates**
   * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
-* **[Netty](http://netty.io/) 5.0**
+* **[Netty](http://netty.io/)**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
 * **[Vert.X](http://vertx.io/)**
