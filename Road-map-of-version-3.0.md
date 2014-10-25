@@ -2,20 +2,44 @@
 
 * **Java 8 requirement**
   * HTTPS virtual hosting via Server Name Interface (SNI)
-  * rename "org.restlet.*" package into just "restlet.*"
 * **HTTP 2.0 semantics**
   * extend Restlet API accordingly
 * **Hybrid asynchronicity**
-  * IO controller level (Netty)
-  * call processing (Vert.X and RxJava)
-  * streaming and non-blocking parsing and formatting (Jackson)
-* **OAuth 2.0 support** : IN PROGRESS
+  * in addition synchronicity mode
+  * all levels: IO controller, call processing, parsing and formatting
+* **Restlet API refactoring**
+  * rename "org.restlet.*" package into just "restlet.*"
+  * direct converters and connector configuration in Java
+  * replace string constants by Java enums
+  * support generics as representation root
+  * transparent HTTP PATCH support (JSON and XML patch/diff)
+  * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
+  * new CacheService for client calls optimization
+  * add ServerProxy interface equivalent to ClientProxy
+    * support annotated Java methods with get(), put(), etc. names
+  * support variables in query parameters
+
+### Standards
+
+* **OAuth 2.0 support**: IN PROGRESS
   * complete implementation and tests
   * proper documentation
+* **WebSocket support**
+  * expose as an extra protocol, in a REST-compatible way
+  * let developer reuse existing server resources
+
+### Integrations
+
+* **JAX-RS 2.0 support**
+  * server-side and client-side
+  * embedding JBoss RESTEasy core
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
   * consider web IDE plugins (CodeEnvy, etc.)
+* **Mustache template extension**
+  * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
+  * interesting alternative to FreeMarker, Velocity and Thymeleaf
 * **Netty 5.0 integration**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
@@ -25,27 +49,12 @@
   * support W3C Server-Sent Events use case  
 * **[Quaser](http://www.paralleluniverse.co/quasar/) integration**
   * promising lightweight threads for Java
-* **WebSocket support**
-  * expose as an extra protocol, in a REST-compatible way
-  * let developer reuse existing server resources
-* **Mustache template extension**
-  * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
-  * interesting alternative to FreeMarker, Velocity and Thymeleaf
-* **Restlet API refactoring**
-  * direct converters and connector configuration
-  * replace string constants by enums
-  * support generics as representation root
-  * CORS (Cross-Origin Resource Sharing) headers support
-  * transparent HTTP PATCH support (JSON and XML patch/diff)
-  * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
-  * new CacheService for client calls optimization
-  * support exceptions conversion : IN PROGRESS
-  * add ServerProxy interface equivalent to ClientProxy
-    * support annotated Java methods with get(), put(), etc. names
-  * support variables in query parameters
-* **JAX-RS 2.0 support**
-  * server-side and client-side
-  * embedding JBoss RESTEasy core
+
+### Project management
+
+* **Mailing lists migration to Google Groups**
+  * complete migration out of Tigris.org
+  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
 * **Improve packaging**
   * reduce size of the standalone Zip
   * consider moving Directory out of core
