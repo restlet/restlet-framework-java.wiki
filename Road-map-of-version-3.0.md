@@ -1,12 +1,21 @@
-### New features and enhancements
+# New features and enhancements
+
+## Standards support
 
 * **HTTP 2.0 semantics**
   * extend Restlet API accordingly
-* **Hybrid asynchronicity**
-  * in addition synchronicity mode
-  * all levels: IO controller, call processing, parsing and formatting
-* **Restlet API refactoring**
-  * rename "org.restlet.*" package into just "restlet.*"
+  * support via Netty and Jetty connectors
+* **WebSocket support**
+  * expose as an extra protocol, in a REST-compatible way
+  * let developer reuse existing server resources
+* **OAuth 2.0 support**: IN PROGRESS
+  * complete implementation and tests
+  * proper documentation
+
+## Restlet API
+
+* **Refactorings**
+  * rename "org.restlet" package into just "restlet"
   * direct converters and connector configuration in Java
   * replace string constants by Java enums
   * support generics as representation root
@@ -20,21 +29,7 @@
   * don't make mandatory until is is more widespread, such as on AWS AMIs
   * enables HTTPS virtual hosting via Server Name Interface (SNI)
 
-### Project management
-
-* **Mailing lists migration to Google Groups**
-  * complete migration out of Tigris.org
-  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
-* **Improve packaging**
-  * reduce size of the standalone Zip
-  * consider moving Directory out of core
-  * consider splitting it or downloading dependencies as a second step
-  * distribute client-side profiles of JARs
-    * reduce footprint, especially for Android edition
-    * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
-    * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
-
-### Integrations
+## Integrations
 
 * **JAX-RS 2.0 support**
   * server-side and client-side
@@ -53,18 +48,28 @@
   * consider specific edition
   * consider [RxJava](https://github.com/Netflix/RxJava/wiki) support
   * support W3C Server-Sent Events use case  
-* **[Quaser](http://www.paralleluniverse.co/quasar/) integration**
+* **[Quasar](http://www.paralleluniverse.co/quasar/) integration**
+  * combine with Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
   * promising lightweight threads for Java
 
-### Standards
+# Project management
 
-* **OAuth 2.0 support**: IN PROGRESS
-  * complete implementation and tests
-  * proper documentation
-* **WebSocket support**
-  * expose as an extra protocol, in a REST-compatible way
-  * let developer reuse existing server resources
+* **Mailing lists migration to Google Groups**
+  * complete migration out of Tigris.org
+  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
+* **Use GitHub for release management**
+  * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
+  * make sure closed issues are properly referenced
+  * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
+* **Improve packaging**
+  * reduce size of the standalone Zip
+  * consider moving Directory out of core
+  * consider splitting it or downloading dependencies as a second step
+  * distribute client-side profiles of JARs
+    * reduce footprint, especially for Android edition
+    * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+    * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 
-### Send feed-back
+# Send feed-back
 
 Please contact us in the [mailing list](http://restlet.org/participate/) or [by email](mailto:contact@restlet.com?subject=Restlet Framework road map)
