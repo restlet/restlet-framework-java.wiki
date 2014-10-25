@@ -1,8 +1,5 @@
 ### New features and enhancements
 
-* **Migration to Java 8**
-  * later in 2015 once its is more widespread, such as on AWS AMIs
-  * enables HTTPS virtual hosting via Server Name Interface (SNI)
 * **HTTP 2.0 semantics**
   * extend Restlet API accordingly
 * **Hybrid asynchronicity**
@@ -19,6 +16,9 @@
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
+* **Support for Java 8**
+  * don't make mandatory until is is more widespread, such as on AWS AMIs
+  * enables HTTPS virtual hosting via Server Name Interface (SNI)
 
 ### Project management
 
