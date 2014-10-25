@@ -23,8 +23,10 @@
   * ~~client connector~~ : DONE
   * SPDY protocol : IN PROGRESS
 * **Restlet API refactoring**
+  * support exceptions conversion : IN PROGRESS
   * ~~direct access to raw HTTP headers~~: DONE
   * ~~remove 'public' qualifier from interface methods~~: DONE
+  * ~~CORS (Cross-Origin Resource Sharing) headers support~~: IN PROGRESS
 
 ### Project management
 
@@ -35,9 +37,6 @@
 * **Revamp documentation** : IN PROGRESS
   * new PetStore like tutorial
   * better user guide
-* **Mailing lists migration to Google Groups**
-  * complete migration out of Tigris.org
-  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
 
 ### Send feed-back
 
