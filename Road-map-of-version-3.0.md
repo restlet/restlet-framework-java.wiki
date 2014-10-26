@@ -14,8 +14,8 @@
   * complete implementation and tests
   * proper documentation
 * **Java 8**
-  * don't make it mandatory until is is more widespread, such as on AWS AMIs
-  * when available, enable HTTPS virtual hosting via Server Name Interface (SNI)
+  * not mandatory until more widespread, such as on AWS AMIs
+  * enables HTTPS virtual hosting via Server Name Interface (SNI)
 
 # Restlet API
 
