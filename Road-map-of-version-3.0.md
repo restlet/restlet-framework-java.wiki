@@ -1,40 +1,41 @@
-# New features and enhancements
+# Improvements
 
-## Standards support
+## Standards
 
-* **HTTP 2.0**
+* **HTTP 2**
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
-* **Server-Sent Events**
-  * support long running representations
-  * make it easy to fuel those representation via RxJava
-* **WebSocket**
-  * expose as an extra protocol, in a REST-compatible way
-  * let developer reuse existing server resources
-* **OAuth 2.0**: IN PROGRESS
+* **HTML 5**
+  * Server-Sent Events representations (long running, via RxJava)
+  * WebSocket protocol, REST-compatible way by reusing ServerResource
+* **Android 4**
+  * distribute lighter client-only JARs
+  * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+  * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
+* **OAuth 2**: IN PROGRESS
   * complete implementation and tests
   * proper documentation
+* **Java 8**
+  * don't it mandatory until is is more widespread, such as on AWS AMIs
+  * when available, enable HTTPS virtual hosting via Server Name Interface (SNI)
 
 ## Restlet API
 
 * **Refactorings**
   * rename "org.restlet" package into just "restlet"
   * direct converters and connector configuration in Java
+  * converters chaining
   * replace string constants by Java enums
   * support generics as representation root
+  * enhance Directory with better folder listing (table UI) and move to HTML extension
   * transparent HTTP PATCH support (JSON and XML patch/diff)
   * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
   * new CacheService for client calls optimization
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
+  * attempt to reduce call stack depth to simplify traces and reduce memory used
   * use Objects#equals and #hashCode and #toString
-* **Java 7 & 8**
-  * don't make mandatory until is is more widespread, such as on AWS AMIs
-  * enables HTTPS virtual hosting via Server Name Interface (SNI)
-* **Multi-versionned extensions**
-  * support multiple versions of main extensions (Jackson, etc.)
-  * important when deploying to JavaEE servers which existing library dependencies
 
 ## Integrations
 
@@ -43,28 +44,42 @@
   * embedding JBoss RESTEasy core
   * integrate Restlet converters, connectors and routing/filtering
   * support Restlet Application as container
+* **APISpark**
+  * support API-first and Code-first approaches
+  * enhance Introspector (JAXB and Bean Validation annotations, GAE Endpoints API, Spring REST API)
+  * import & export API Blueprint, Google API Discovery and POSTMAN languages
+  * offline API documentation, similar to Javadocs
+  * embedded client SDK for APISpark's public API
+  * sync descriptors, connectors & wrappers in APISpark
+  * deployment and hosting of full stack APIs
+  * enhance remote agent to support multiple APIs
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
-  * consider web IDE plugins (CodeEnvy, etc.)
+  * Maven plugin
+  * Codenvy plugin
 * **Mustache templates**
   * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
 * **[Netty](http://netty.io/)**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
-* **[Vert.X](http://vertx.io/)**
-  * extremely scalable, non-blocking, single threaded
-  * consider specific edition
 * **[RxJava](https://github.com/Netflix/RxJava/wiki)**
   * support [reactive programming](http://reactivex.io/intro.html)
   * server push use cases
 * **[Quasar](http://www.paralleluniverse.co/quasar/)**
   * combine with Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
   * provide lightweight threads for Java
+* **[Vert.X](http://vertx.io/)**
+  * extremely scalable, non-blocking, single threaded
+  * consider specific edition
 
 # Project management
 
+* **Revise UX**
+  * dev/test/prod modes, impacting error handling
+  * more useful error messages with content negotiation
+  * revisit tour, tutorial, user guide, javadocs
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
   * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
@@ -72,14 +87,22 @@
   * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
   * make sure closed issues are properly referenced
   * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
-* **Improve packaging**
+* **Shell**
+  * scaffolding based on domain model (schema evolution, persistence code, API export)
+  * API generation services (client SDK, server skeletons, documentation)
+* **Distribution**
   * reduce size of the standalone Zip
-  * consider moving Directory out of core
   * consider splitting it or downloading dependencies as a second step
-  * distribute client-side profiles of JARs
-    * reduce footprint, especially for Android edition
-    * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
-    * consider support for [Android Sync Adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
+  * consider migrating to [Gradle](http://www.gradle.org/)
+  * merge EMF and e4 extensions into an Eclipse extension
+* **Multi-versionned extensions**
+  * support multiple versions of main extensions (Jackson, etc.)
+  * important when deploying to JavaEE servers which existing library dependencies (consider specific editions)
+* **Removals**
+  * Windows installers
+  * GWT edition and extension
+  * lesser used or unmaintained extensions (JDBC, JavaMail, JiBX, jSSLUtils, JSON, ROME, SDC, SIP, XDB, XStream, WADL)
+  * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
 
 # Send feed-back
 
