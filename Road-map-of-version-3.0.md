@@ -6,6 +6,7 @@
 * **HTML 5**
   * Server-Sent Events representations (long running, via RxJava)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
+  * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
 * **Android 4**
   * distribute lighter client-only JARs
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
@@ -58,16 +59,13 @@
   * revamp old 2.0 extension
 * **[RxJava](https://github.com/Netflix/RxJava/wiki)**
   * support [reactive programming](http://reactivex.io/intro.html)
-  * server push use cases
+  * server push use cases with async/streaming representations
 * **[JMustache](https://github.com/spullara/mustache.java)**
   * popular template language
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
 * **[Quasar](http://www.paralleluniverse.co/quasar/)**
   * combine Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
   * provide lightweight threads for Java
-* **[Vert.X](http://vertx.io/)**
-  * extremely scalable, non-blocking, single threaded
-  * consider specific edition
 
 # Project management
 
