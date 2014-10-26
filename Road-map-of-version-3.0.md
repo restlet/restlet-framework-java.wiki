@@ -1,6 +1,4 @@
-# Improvements
-
-## Standards
+# Standards
 
 * **HTTP 2**
   * extend Restlet API accordingly
@@ -19,34 +17,32 @@
   * don't it mandatory until is is more widespread, such as on AWS AMIs
   * when available, enable HTTPS virtual hosting via Server Name Interface (SNI)
 
-## Restlet API
+# Restlet API
 
+* **New features**
+  * transparent HTTP PATCH support (JSON and XML patch/diff)
+  * ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
+    * support Bean Validation annotations
+  * CacheService for client calls optimization
+    * support browser-like cache (HTTP 1.1 revalidation, in memory, local, ETag)
+  * ServerProxy interface equivalent to ClientProxy
+    * support annotated Java methods with get(), put(), etc. names
+* **Enhancements**
+  * converters chaining
+  * support generics as representation root
+  * Directory listings with HTML tables
+  * support variables in query parameters
 * **Refactorings**
   * rename "org.restlet" package into just "restlet"
+  * move Directory to HTML extension
   * direct converters and connector configuration in Java
-  * converters chaining
   * replace string constants by Java enums
-  * support generics as representation root
-  * enhance Directory with better folder listing (table UI) and move to HTML extension
-  * transparent HTTP PATCH support (JSON and XML patch/diff)
-  * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
-    * support Bean Validation annotations
-  * new CacheService for client calls optimization
-    * support browser-like cache (HTTP 1.1 revalidation, in memory, local, ETag)
-  * add ServerProxy interface equivalent to ClientProxy
-    * support annotated Java methods with get(), put(), etc. names
-  * support variables in query parameters
   * attempt to reduce call stack depth to simplify traces and reduce memory used
   * use Objects#equals and #hashCode and #toString
 
-## Integrations
+# Integrations
 
-* **JAX-RS 2.0**
-  * server-side and client-side
-  * embedding JBoss RESTEasy core
-  * integrate Restlet converters, connectors and routing/filtering
-  * support Restlet Application as container
-* **APISpark**
+* **[APISpark](https://apispark.com)**
   * support API-first and Code-first approaches
   * enhance Introspector (JAXB and Bean Validation annotations, GAE Endpoints API, Spring REST API)
   * import & export API Blueprint, Google API Discovery and POSTMAN languages
@@ -55,20 +51,20 @@
   * sync descriptors, connectors & wrappers in APISpark
   * deployment and hosting of full stack APIs
   * enhance remote agent to support multiple APIs
-* **IDE tooling**
-  * Eclipse plugin
-  * Intelli/J plugin
-  * Maven plugin
-  * Codenvy plugin
-* **Mustache templates**
-  * popular JS template language, with [port in Java](https://github.com/spullara/mustache.java)
-  * interesting alternative to FreeMarker, Velocity and Thymeleaf
+* **[RESTEasy](http://resteasy.jboss.org/)**
+  * server-side and client-side JAX-RS 2.0
+  * embedding JBoss RESTEasy core
+  * integrate Restlet converters, connectors and routing/filtering
+  * support Restlet Application as container
 * **[Netty](http://netty.io/)**
   * target best performance in TechEmpower benchmark
   * revamp old 2.0 extension
 * **[RxJava](https://github.com/Netflix/RxJava/wiki)**
   * support [reactive programming](http://reactivex.io/intro.html)
   * server push use cases
+* **[JMustache](https://github.com/spullara/mustache.java)**
+  * popular template language
+  * interesting alternative to FreeMarker, Velocity and Thymeleaf
 * **[Quasar](http://www.paralleluniverse.co/quasar/)**
   * combine Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
   * provide lightweight threads for Java
@@ -78,6 +74,11 @@
 
 # Project management
 
+* **IDE tooling**
+  * Eclipse plugin
+  * Intelli/J plugin
+  * Maven plugin
+  * Codenvy plugin
 * **Revise UX**
   * dev/test/prod modes, impacting error handling
   * more useful error messages with content negotiation
