@@ -22,7 +22,7 @@
 * **New features**
   * transparent HTTP PATCH support (JSON and XML patch/diff)
   * ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
-  * client-side CacheService (HTTP 1.1 revalidation, in memory, local, ETag)
+  * client CacheService (HTTP 1.1 revalidation, in memory, local, ETag)
   * ServerProxy equivalent to ClientProxy (support Java methods with get(), put() names)
 * **Enhancements**
   * converters chaining
