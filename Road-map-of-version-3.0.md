@@ -17,6 +17,10 @@
 * **Java 8**
   * not mandatory until more widespread, such as on AWS AMIs
   * enable HTTPS virtual hosting via Server Name Interface (SNI)
+* **OData 4**
+  * integration contribution for V3 upgrade
+  * upgrade to protocol V4
+  * support batch requests, complex properties
 
 # Restlet API
 
