@@ -7,16 +7,16 @@
   * Server-Sent Events representations (long running, via RxJava)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
   * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
+* **OAuth 2**: IN PROGRESS
+  * complete implementation and tests
+  * proper documentation
 * **Android 4**
   * distribute lighter client-only JARs
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
   * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
-* **OAuth 2**: IN PROGRESS
-  * complete implementation and tests
-  * proper documentation
 * **Java 8**
   * not mandatory until more widespread, such as on AWS AMIs
-  * enables HTTPS virtual hosting via Server Name Interface (SNI)
+  * enable HTTPS virtual hosting via Server Name Interface (SNI)
 
 # Restlet API
 
