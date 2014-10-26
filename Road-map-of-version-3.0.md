@@ -30,7 +30,9 @@
   * enhance Directory with better folder listing (table UI) and move to HTML extension
   * transparent HTTP PATCH support (JSON and XML patch/diff)
   * new ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
+    * support Bean Validation annotations
   * new CacheService for client calls optimization
+    * support browser-like cache (HTTP 1.1 revalidation, in memory, local, ETag)
   * add ServerProxy interface equivalent to ClientProxy
     * support annotated Java methods with get(), put(), etc. names
   * support variables in query parameters
@@ -68,7 +70,7 @@
   * support [reactive programming](http://reactivex.io/intro.html)
   * server push use cases
 * **[Quasar](http://www.paralleluniverse.co/quasar/)**
-  * combine with Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
+  * combine Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
   * provide lightweight threads for Java
 * **[Vert.X](http://vertx.io/)**
   * extremely scalable, non-blocking, single threaded
