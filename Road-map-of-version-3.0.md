@@ -6,13 +6,13 @@
 * **HTML 5**
   * Server-Sent Events representations (long running, via RxJava)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
-* **OAuth 2**: IN PROGRESS
-  * complete implementation and tests
-  * proper documentation
 * **Android 4**
   * distribute lighter client-only JARs
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
   * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
+* **OAuth 2**: IN PROGRESS
+  * complete implementation and tests
+  * proper documentation
 * **Java 8**
   * don't make it mandatory until is is more widespread, such as on AWS AMIs
   * when available, enable HTTPS virtual hosting via Server Name Interface (SNI)
