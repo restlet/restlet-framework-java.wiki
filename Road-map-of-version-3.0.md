@@ -54,7 +54,7 @@
   * integrate Restlet converters, connectors and routing/filtering
   * support Restlet Application as container
 * **[Netty](http://netty.io/)**
-  * target best performance in TechEmpower benchmark
+  * target top performance in [TechEmpower benchmark](http://www.techempower.com/benchmarks/)
   * revamp old 2.0 extension
 * **[RxJava](https://github.com/Netflix/RxJava/wiki)**
   * support [reactive programming](http://reactivex.io/intro.html)
