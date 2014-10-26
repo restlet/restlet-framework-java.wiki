@@ -14,11 +14,6 @@
   * tooling to generate client SDKs & server skeletons
     * integrated with APISpark online service
     * available as Ant tasks and Maven plugins
-* **OData 3.0 upgrade** : IN PROGRESS
-  * Protocol V3 : DONE
-  * Batch requests : DONE
-  * Complex properties: DONE
-  * User guide : TO DO
 * **Jetty 9.2 upgrade** : IN PROGRESS
   * ~~client connector~~ : DONE
   * SPDY protocol : IN PROGRESS
@@ -27,6 +22,9 @@
   * ~~direct access to raw HTTP headers~~: DONE
   * ~~remove 'public' qualifier from interface methods~~: DONE
   * ~~CORS (Cross-Origin Resource Sharing) headers support~~: IN PROGRESS
+* Deprecations
+  * deprecate extensions planned for removal in V3.0
+  * deprecate classes planned for moving in V3.0 (Directory, etc.)
 
 ### Project management
 
