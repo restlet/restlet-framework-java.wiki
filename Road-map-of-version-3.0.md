@@ -14,7 +14,7 @@
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
   * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 * **Java 8**
-  * don't it mandatory until is is more widespread, such as on AWS AMIs
+  * don't make it mandatory until is is more widespread, such as on AWS AMIs
   * when available, enable HTTPS virtual hosting via Server Name Interface (SNI)
 
 # Restlet API
@@ -74,6 +74,9 @@
 
 # Project management
 
+* **Shell**
+  * scaffolding based on domain model (schema evolution, persistence code, API export)
+  * API generation services (client SDK, server skeletons, documentation)
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
@@ -90,14 +93,13 @@
   * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
   * make sure closed issues are properly referenced
   * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
-* **Shell**
-  * scaffolding based on domain model (schema evolution, persistence code, API export)
-  * API generation services (client SDK, server skeletons, documentation)
 * **Distribution**
   * reduce size of the standalone Zip
+  * restrict p2 distribution to the OSGi edition only
   * consider splitting it or downloading dependencies as a second step
   * consider migrating to [Gradle](http://www.gradle.org/)
   * merge EMF and e4 extensions into an Eclipse extension
+  * publication of stable and testing artifacts to Maven central
 * **Multi-versionned extensions**
   * support multiple versions of main extensions (Jackson, etc.)
   * important when deploying to JavaEE servers which existing library dependencies (consider specific editions)
@@ -106,6 +108,12 @@
   * GWT edition and extension
   * lesser used or unmaintained extensions (JDBC, JavaMail, JiBX, jSSLUtils, JSON, ROME, SDC, SIP, XDB, XStream, WADL)
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
+  * older examples and related dependencies (db4o, etc.)
+* **Easier contributions**
+  * facilitate usage of other IDEs than Eclipse
+  * consider splitting the repository into smaller ones
+  * consider removing the dependencies from the repository itself
+  * reduce overall size of the Git repository (use GC, pruning, etc.)
 
 # Send feed-back
 
