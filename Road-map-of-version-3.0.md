@@ -34,7 +34,7 @@
   * move Directory to HTML extension
   * direct converters and connector configuration in Java
   * replace string constants by Java enums
-  * attempt to reduce call stack depth to simplify traces and reduce memory used
+  * reduce call stack depth to simplify traces and reduce memory used
   * use Objects#equals and #hashCode and #toString
 
 # Integrations
