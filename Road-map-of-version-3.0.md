@@ -22,8 +22,8 @@
 * **New features**
   * transparent HTTP PATCH support (JSON and XML patch/diff)
   * ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
-  * CacheService for client calls optimization (HTTP 1.1 revalidation, in memory, local, ETag)
-  * ServerProxy interface equivalent to ClientProxy (support Java methods with get(), put(), etc. names)
+  * CacheService for client-side (HTTP 1.1 revalidation, in memory, local, ETag)
+  * ServerProxy equivalent to ClientProxy (support Java methods with get(), put() names)
 * **Enhancements**
   * converters chaining
   * support generics as representation root
@@ -92,9 +92,8 @@
   * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
 * **Distribution**
   * reduce size of the standalone Zip
-  * restrict p2 distribution to the OSGi edition only
   * consider splitting it or downloading dependencies as a second step
-  * consider migrating to [Gradle](http://www.gradle.org/)
+  * restrict p2 distribution to the OSGi edition only
   * merge EMF and e4 extensions into an Eclipse extension
   * publication of stable and testing artifacts to Maven central
 * **Multi-versionned extensions**
@@ -103,13 +102,14 @@
 * **Removals**
   * Windows installers
   * GWT edition and extension
-  * lesser used or unmaintained extensions (JDBC, JavaMail, JiBX, jSSLUtils, JSON, ROME, SDC, SIP, XDB, XStream, WADL)
+  * lesser used/maintained extensions (JDBC, JavaMail, JiBX, jSSLUtils, JSON, ROME, SDC, SIP, XDB, XStream, WADL)
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
   * older examples and related dependencies (db4o, etc.)
 * **Easier contributions**
   * facilitate usage of other IDEs than Eclipse
+  * consider migrating to [Gradle](http://www.gradle.org/)
   * consider splitting the repository into smaller ones
-  * consider removing the dependencies from the repository itself
+  * try removing the dependencies from the repository itself
   * reduce overall size of the Git repository (use GC, pruning, etc.)
 
 # Send feed-back
