@@ -1,9 +1,10 @@
 # Requirements
 
-- Support validation of inbound representations
-- Support validation of outbound representations
-- Complement the ConverterService
-- Support validation of message parameters (query, path, etc.)
+- validation of inbound representations
+- validation of outbound representations
+- complement the ConverterService
+- validation of message parameters (query, path, etc.)
+- use Bean Validation annotations
 
 # Analysis
 
