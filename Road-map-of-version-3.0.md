@@ -71,16 +71,20 @@
   * combine Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
   * provide lightweight threads for Java
 
-# Project management
+# Tooling
 
-* **Shell**
-  * scaffolding based on domain model (schema evolution, persistence code, API export)
+* **Command line**
+  * Restlet Shell
   * API generation services (client SDK, server skeletons, documentation)
+  * scaffolding based on domain model (schema evolution, persistence code, API export)
 * **IDE tooling**
   * Eclipse plugin
   * Intelli/J plugin
   * Maven plugin
   * Codenvy plugin
+
+# Project management
+
 * **Revise UX**
   * dev/test/prod modes, impacting error handling
   * more useful error messages with content negotiation
