@@ -17,18 +17,18 @@
   * ~~direct access to raw HTTP headers~~: DONE
   * ~~remove 'public' qualifier from interface methods~~: DONE
   * ~~CORS (Cross-Origin Resource Sharing) headers support~~: IN PROGRESS
-* **Deprecations**
-  * deprecate extensions planned for removal in V3.0
-  * deprecate classes planned for moving in V3.0 (Directory, etc.)
 
 ### Project management
 
+* **Deprecations**
+  * deprecate extensions planned for removal in V3.0
+  * deprecate classes planned for moving in V3.0 (Directory, etc.)
 * **Continuous integration enhancements**
   * daily Jenkins service execution
   * produce testing snapshots
   * produce web site updates
 * **Revamp documentation** : IN PROGRESS
-  * new PetStore like tutorial
+  * release notes with migration instructions from RF 2.2
   * better user guide
 
 ### Send feed-back
