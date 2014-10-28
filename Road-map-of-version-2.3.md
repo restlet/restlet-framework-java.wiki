@@ -5,10 +5,10 @@
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
 * **Web API documentation and management** : IN PROGRESS
-  * integration with online APISpark platform
-  * integration with embedded Swagger
-  * integration with API description languages (Swagger, RAML)
-  * introspection of various Java APIs for REST (Restlet API, JAX-RS API)
+  * ~~integration with online APISpark platform~~
+  * integration with embedded Swagger UI
+  * ~~integration with API description languages (Swagger, RAML)~~
+  * ~~introspection of various Java APIs for REST (Restlet API, JAX-RS API)~~
 * **Jetty 9.2 upgrade** : IN PROGRESS
   * ~~client connector~~ : DONE
   * SPDY protocol : IN PROGRESS
@@ -17,7 +17,7 @@
   * ~~direct access to raw HTTP headers~~: DONE
   * ~~remove 'public' qualifier from interface methods~~: DONE
   * ~~CORS (Cross-Origin Resource Sharing) headers support~~: IN PROGRESS
-* Deprecations
+* **Deprecations**
   * deprecate extensions planned for removal in V3.0
   * deprecate classes planned for moving in V3.0 (Directory, etc.)
 
