@@ -10,13 +10,13 @@
   * ~~integration with API description languages (Swagger, RAML)~~
   * ~~introspection of various Java APIs for REST (Restlet API, JAX-RS API)~~
 * **Jetty 9.2 upgrade** : IN PROGRESS
-  * ~~client connector~~ : DONE
+  * ~~client connector~~
   * SPDY protocol : IN PROGRESS
 * **Restlet API refactoring**
   * support exceptions conversion : IN PROGRESS
-  * ~~direct access to raw HTTP headers~~: DONE
-  * ~~remove 'public' qualifier from interface methods~~: DONE
-  * ~~CORS (Cross-Origin Resource Sharing) headers support~~: IN PROGRESS
+  * ~~direct access to raw HTTP headers~~
+  * ~~remove 'public' qualifier from interface methods~~
+  * ~~CORS (Cross-Origin Resource Sharing) headers support~~
 
 ### Project management
 
