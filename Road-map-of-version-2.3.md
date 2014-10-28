@@ -5,15 +5,10 @@
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
 * **Web API documentation and management** : IN PROGRESS
-  * integration with online APISpark platform : IN PROGRESS
-  * integration with embedded Swagger : IN PROGRESS
-  * integration with various API description languages
-    * WADL, Google Discovery, Swagger, RAML, API Blueprint, etc.
-  * introspection of various Java APIs for REST : IN PROGRESS
-    * Restlet API, JAX-RS API, Spring REST API, Google Endpoints API, etc.
-  * tooling to generate client SDKs & server skeletons
-    * integrated with APISpark online service
-    * available as Ant tasks and Maven plugins
+  * integration with online APISpark platform
+  * integration with embedded Swagger
+  * integration with API description languages (Swagger, RAML)
+  * introspection of various Java APIs for REST (Restlet API, JAX-RS API)
 * **Jetty 9.2 upgrade** : IN PROGRESS
   * ~~client connector~~ : DONE
   * SPDY protocol : IN PROGRESS
