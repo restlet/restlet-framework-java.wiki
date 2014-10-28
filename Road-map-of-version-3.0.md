@@ -46,7 +46,7 @@
 
 * **[APISpark](https://apispark.com)**
   * support API-first and Code-first approaches
-  * enhance Introspector (JAXB and Bean Validation annotations, GAE Endpoints API, Spring REST API)
+  * enhance Introspector (JAXB and Bean Validation annotations, GAE Endpoints, Spring MVC, Grails, Play 2)
   * import & export API Blueprint, Google API Discovery and POSTMAN
   * offline API documentation, similar to Javadocs
   * embedded client SDK for APISpark's public API
