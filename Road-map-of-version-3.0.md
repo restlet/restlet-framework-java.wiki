@@ -50,6 +50,7 @@
   * import & export API Blueprint, Google API Discovery and POSTMAN
   * offline API documentation, similar to Javadocs
   * embedded client SDK for APISpark's public API
+  * generate client SDKs & server skeletons via APISpark API
   * sync descriptors, connectors & wrappers in APISpark
   * deployment and hosting of full stack APIs
   * enhance remote agent to support multiple APIs
