@@ -28,15 +28,3 @@ The aim of the extension is to integrate Restlet Framework with APISpark and hel
 * Introspect Spring REST API based web API definitions and push them to APISpark
 * Introspect Google Cloud Endpoints API based web API definitions and push them to APISpark
 * Host RF based web API in APISpark with proper containerization
-
-# Analysis
-
-## References
-
-- TBD
-
-# Design
-
-# Implementation
-
-# Testing
