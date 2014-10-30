@@ -35,6 +35,7 @@
   * support generics as representation root
   * Directory listings with HTML tables
   * support variables in query parameters
+  * ConverterService support generic collections at root of representations
 * **Refactorings**
   * rename "org.restlet" package into just "restlet"
   * move Directory to HTML extension
