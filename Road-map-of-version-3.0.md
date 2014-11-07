@@ -111,7 +111,8 @@
 * **Removals**
   * Windows installers
   * GWT edition and extension
-  * lesser used/maintained extensions (JDBC, JavaMail, JiBX, jSSLUtils, JSON, ROME, SIP, XDB, XStream, WADL)
+  * CDDL and LGPL licensing options (only keep Apache and EPL)
+  * lesser used/maintained extensions (JDBC, JiBX, jSSLUtils, ROME, SIP, XDB, XStream, WADL)
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
   * older examples and related dependencies (db4o, etc.)
 * **Easier contributions**
