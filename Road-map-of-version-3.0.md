@@ -110,6 +110,8 @@
   * important when deploying to JavaEE servers which existing library dependencies (consider specific editions)
 * **Removals**
   * Windows installers
+  * Tanuki Service Wrapper configuration and files
+  * Restlet XML configuration
   * GWT edition and extension
   * CDDL and LGPL licensing options (only keep Apache and EPL)
   * lesser used/maintained extensions (JDBC, JiBX, jSSLUtils, ROME, SIP, XDB, XStream, WADL)
