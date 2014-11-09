@@ -4,6 +4,7 @@
   * [better performance, security, network](http://www.oracle.com/technetwork/java/javase/jdk7-relnotes-418459.html)
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
+  * support for GWT 2.7
 * **Web API documentation and management** : IN PROGRESS
   * ~~integration with online APISpark platform~~
   * integration with embedded Swagger UI
