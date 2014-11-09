@@ -9,9 +9,9 @@
   * integration with embedded Swagger UI
   * ~~integration with API description languages (Swagger, RAML)~~
   * ~~introspection of various Java APIs for REST (Restlet API, JAX-RS API)~~
-* **Jetty 9.2 upgrade** : DONE
-  * ~~client connector~~
-  * ~~SPDY protocol~~
+* **~~Jetty 9.2 upgrade~~** : DONE
+  * client connector
+  * SPDY protocol
 * **Restlet API refactoring**
   * support exceptions conversion : IN PROGRESS
   * ~~direct access to raw HTTP headers~~
