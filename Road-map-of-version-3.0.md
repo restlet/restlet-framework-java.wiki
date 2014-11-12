@@ -3,6 +3,7 @@
 * **HTTP 2**
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
+  * automated PATCH support with JSON diff
 * **HTML 5**
   * Server-Sent Events representations (long running, via RxJava)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
