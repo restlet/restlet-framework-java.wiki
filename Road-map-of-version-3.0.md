@@ -125,6 +125,7 @@
   * older examples and related dependencies (db4o, etc.)
 * **Easier contributions**
   * facilitate usage of other IDEs than Eclipse
+  * new code formatter (larger lines, etc.)
   * consider migrating to [Gradle](http://www.gradle.org/)
   * consider splitting the repository into smaller ones
   * try removing the dependencies from the repository itself
