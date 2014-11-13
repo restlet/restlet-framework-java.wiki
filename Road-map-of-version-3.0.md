@@ -31,6 +31,7 @@
   * ValidationService for representation beans ([see spec](https://github.com/restlet/restlet-framework-java/wiki/Specifications-of-ValidatorService))
   * client CacheService (HTTP 1.1 revalidation, in memory, local, ETag)
   * ServerProxy interface (support Java methods with get(), put() names)
+  * Sections support
 * **Enhancements**
   * converters chaining
   * support generics as representation root
