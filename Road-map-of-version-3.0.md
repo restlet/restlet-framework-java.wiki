@@ -32,6 +32,7 @@
   * client CacheService (HTTP 1.1 revalidation, in memory, local, ETag)
   * ServerProxy interface (support Java methods with get(), put() names)
   * Sections support
+  * fluent builder pattern
 * **Enhancements**
   * converters chaining
   * support generics as representation root
