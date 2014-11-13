@@ -90,7 +90,7 @@
 
 # Project management
 
-* ** Documentation**
+* **Documentation**
   * user guide rework
   * new tutorial with complete example
 * **Revise UX**
