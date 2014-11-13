@@ -90,6 +90,9 @@
 
 # Project management
 
+* ** Documentation**
+  * user guide rework
+  * new tutorial with complete example
 * **Revise UX**
   * dev/test/prod modes, impacting error handling
   * more useful error messages with content negotiation
