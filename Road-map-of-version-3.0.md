@@ -39,6 +39,7 @@
   * Directory listings with HTML tables
   * support variables in query parameters
   * ConverterService support generic collections at root of representations
+  * dev/test/prod modes, impacting error handling
 * **Refactorings**
   * rename "org.restlet" package into just "restlet"
   * move Directory to HTML extension
@@ -88,15 +89,14 @@
 
 # Project management
 
-* **Revise UX**
+* **Revise documentation**
   * revisit tour, user guide, javadocs
   * new tutorial with complete example
-  * dev/test/prod modes, impacting error handling
   * more useful error messages with content negotiation
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
   * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
-* **Use GitHub for release management**
+* **GitHub for release management**
   * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
   * make sure closed issues are properly referenced
   * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
