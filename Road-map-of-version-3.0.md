@@ -93,7 +93,7 @@
   * revisit tour, user guide, javadocs
   * new tutorial with complete example
   * more useful error messages with content negotiation
-  * **GitHub for release management**
+  * GitHub for release management
     * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
     * make sure closed issues are properly referenced
     * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
