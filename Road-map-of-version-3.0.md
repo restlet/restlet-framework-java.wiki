@@ -73,9 +73,6 @@
 * **[JMustache](https://github.com/spullara/mustache.java)**
   * popular template language
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
-* **[Quasar](http://www.paralleluniverse.co/quasar/)**
-  * combine Restlet API synchronicity with asynchronous IO (see [blog post](http://blog.paralleluniverse.co/2014/05/29/cascading-failures/))
-  * provide lightweight threads for Java
 
 # Tooling
 
