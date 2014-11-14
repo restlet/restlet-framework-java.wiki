@@ -97,9 +97,6 @@
     * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
     * make sure closed issues are properly referenced
     * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
-* **Mailing lists migration to Google Groups**
-  * complete migration out of Tigris.org
-  * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
 * **Distribution**
   * reduce size of the standalone Zip
   * consider splitting it or downloading dependencies as a second step
@@ -117,6 +114,9 @@
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
   * older examples and related dependencies (db4o, etc.)
 * **Easier contributions**
+  * migration to Google Groups
+    * stop usage of Tigris.org
+    * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
   * facilitate usage of other IDEs than Eclipse
   * new code formatter (larger lines, etc.)
   * consider migrating to [Gradle](http://www.gradle.org/)
