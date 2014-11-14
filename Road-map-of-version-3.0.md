@@ -107,7 +107,7 @@
   * consider splitting it or downloading dependencies as a second step
   * restrict p2 distribution to the OSGi edition only
   * merge EMF and e4 extensions into an Eclipse extension
-  * publication of stable and testing artifacts to Maven central
+  * consider publication of stable and testing artifacts to Maven central
 * **Multi-versionned extensions**
   * support multiple versions of main extensions (Jackson, etc.)
   * important when deploying to JavaEE servers which existing library dependencies (consider specific editions)
