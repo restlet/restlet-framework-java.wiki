@@ -88,13 +88,11 @@
 
 # Project management
 
-* **Documentation**
-  * user guide rework
-  * new tutorial with complete example
 * **Revise UX**
+  * revisit tour, user guide, javadocs
+  * new tutorial with complete example
   * dev/test/prod modes, impacting error handling
   * more useful error messages with content negotiation
-  * revisit tour, tutorial, user guide, javadocs
 * **Mailing lists migration to Google Groups**
   * complete migration out of Tigris.org
   * [see example of TortoiseSVN](https://groups.google.com/forum/#!forum/tortoisesvn)
@@ -108,7 +106,6 @@
   * restrict p2 distribution to the OSGi edition only
   * merge EMF and e4 extensions into an Eclipse extension
   * consider publication of stable and testing artifacts to Maven central
-* **Multi-versionned extensions**
   * support multiple versions of main extensions (Jackson, etc.)
   * important when deploying to JavaEE servers which existing library dependencies (consider specific editions)
 * **Removals**
