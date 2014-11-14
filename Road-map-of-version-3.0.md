@@ -1,28 +1,28 @@
 # Standards
 
-* **HTTP 2**
-  * extend Restlet API accordingly
-  * support via Netty and Jetty connectors
-  * automated PATCH support with JSON diff
 * **HTML 5**
   * Server-Sent Events representations (long running, via RxJava)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
   * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
-* **OAuth 2**: IN PROGRESS
-  * complete implementation and tests
-  * proper documentation
 * **Android 4**
   * distribute lighter client-only JARs
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
   * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
-* **Java 8**
-  * not mandatory until more widespread, such as on AWS AMIs
-  * enable HTTPS virtual hosting via Server Name Interface (SNI)
-  * reuse Base 64 class
+* **OAuth 2**: IN PROGRESS
+  * complete implementation and tests
+  * proper documentation
 * **OData 4**
   * integration contribution for V3 upgrade
   * upgrade to protocol V4
   * support batch requests, complex properties
+* **HTTP 2**
+  * extend Restlet API accordingly
+  * support via Netty and Jetty connectors
+  * automated PATCH support with JSON diff
+* **Java 8**
+  * not mandatory until more widespread, such as on AWS AMIs
+  * enable HTTPS virtual hosting via Server Name Interface (SNI)
+  * reuse Base 64 class
 
 # Restlet API
 
