@@ -76,15 +76,15 @@
 
 # Tooling
 
-* **Command line**
-  * Restlet Shell
-  * API generation services (client SDK, server skeletons, documentation)
-  * scaffolding based on domain model (schema evolution, persistence code, API export)
-* **IDE tooling**
+* **IDE plug-ins**
   * Eclipse plugin
   * Intelli/J plugin
-  * Maven plugin
   * Codenvy plugin
+* **CI plug-ins**
+  * Ant tasks
+  * Maven plug-in
+  * Gradle plug-in
+  * Jenkins plug-in
 
 # Project management
 
