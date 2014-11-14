@@ -5,11 +5,10 @@
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
   * support for GWT 2.7
-* **Web API documentation and management** : IN PROGRESS
-  * ~~integration with online APISpark platform~~
-  * integration with embedded Swagger UI
-  * ~~integration with API description languages (Swagger, RAML)~~
-  * ~~introspection of various Java APIs for REST (Restlet API, JAX-RS API)~~
+* **~~Web API documentation and management~~** : IN PROGRESS
+  * integration with online APISpark platform
+  * integration with API description languages (Swagger, RAML)
+  * introspection of various Java APIs for REST (Restlet API, JAX-RS API)
 * **~~Jetty 9.2 upgrade~~** : DONE
   * client connector
   * SPDY protocol
