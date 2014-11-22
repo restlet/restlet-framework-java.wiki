@@ -101,10 +101,9 @@
   * reduce size of the standalone Zip
   * consider splitting it or downloading dependencies as a second step
   * restrict p2 distribution to the OSGi edition only
-  * merge EMF and e4 extensions into an Eclipse extension
   * consider publication of stable and testing artifacts to Maven central
   * support multiple versions of main extensions (Jackson, etc.)
-  * important when deploying to JavaEE servers which existing library dependencies (consider specific editions)
+  * important when deploying to Java EE servers which existing library dependencies (consider specific editions)
 * **Removals**
   * Windows installers
   * Tanuki Service Wrapper configuration and files
