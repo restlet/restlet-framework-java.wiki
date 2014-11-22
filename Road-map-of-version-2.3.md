@@ -5,7 +5,7 @@
   * modern Javadoc style
   * ensure core can still compile with Java 6 (Android and GWT compatibility)
   * support for GWT 2.7
-* **~~Web API documentation and management~~** : IN PROGRESS
+* **~~Web API documentation and management~~** : DONE
   * integration with online APISpark platform
   * integration with API description languages (Swagger, RAML)
   * introspection of various Java APIs for REST (Restlet API, JAX-RS API)
