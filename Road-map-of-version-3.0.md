@@ -1,7 +1,7 @@
 # Standards
 
 * **HTML 5**
-  * Server-Sent Events representations (long running, via RxJava)
+  * Server-Sent Events representations (long running, SSE media type)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
   * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
 * **Android 4**
