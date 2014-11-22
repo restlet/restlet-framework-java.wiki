@@ -12,11 +12,11 @@
 * **~~Jetty 9.2 upgrade~~** : DONE
   * client connector
   * SPDY protocol
-* **Restlet API refactoring**
-  * support exceptions conversion : IN PROGRESS
-  * ~~direct access to raw HTTP headers~~
-  * ~~remove 'public' qualifier from interface methods~~
-  * ~~CORS (Cross-Origin Resource Sharing) headers support~~
+* **~~Restlet API refactoring~~** : DONE
+  * support exceptions conversion
+  * direct access to raw HTTP headers
+  * remove 'public' qualifier from interface methods
+  * CORS (Cross-Origin Resource Sharing) headers support
 
 ### Project management
 
