@@ -110,7 +110,7 @@
   * Tanuki Service Wrapper configuration and files
   * Restlet XML configuration
   * CDDL and LGPL licensing options (only keep Apache and EPL)
-  * lesser used/maintained extensions (e4, JDBC, JiBX, jSSLUtils, ROME, SIP, XDB, XStream)
+  * lesser used/maintained extensions (e4, JDBC, JiBX, jSSLUtils, ROME, SIP, WebDAV, XDB, XStream)
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
   * older examples and related dependencies (db4o, etc.)
 * **Easier contributions**
