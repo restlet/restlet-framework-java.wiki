@@ -20,15 +20,11 @@
 
 ### Project management
 
-* **Removals**
+* **~~Removals~~** : DONE
   * Windows installers
   * Tanuki Service Wrapper configuration and files
   * CDDL and LGPL licensing options (kept Apache and EPL)
   * deprecate extensions planned for removal in V3.0 (e4, JDBC, JiBX, jSSLUtils, ROME, SIP, WebDAV, XDB, XStream)
-* **Revamp documentation** : IN PROGRESS
+* **~~Revamp documentation~~** : DONE
   * release notes with migration instructions from RF 2.2
   * better user guide
-
-### Send feed-back
-
-Please contact us in the [mailing list](http://restlet.org/participate/) or [by email](mailto:contact@restlet.com?subject=Restlet Framework road map)
