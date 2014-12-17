@@ -24,7 +24,7 @@
   * Windows installers
   * Tanuki Service Wrapper configuration and files
   * CDDL and LGPL licensing options (kept Apache and EPL)
-  * deprecate extensions planned for removal in V3.0
+  * deprecate extensions planned for removal in V3.0 (e4, JDBC, JiBX, jSSLUtils, ROME, SIP, WebDAV, XDB, XStream)
 * **Revamp documentation** : IN PROGRESS
   * release notes with migration instructions from RF 2.2
   * better user guide
