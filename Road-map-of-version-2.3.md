@@ -20,9 +20,11 @@
 
 ### Project management
 
-* **Deprecations**
+* **Removals**
+  * Windows installers
+  * Tanuki Service Wrapper configuration and files
+  * CDDL and LGPL licensing options (kept Apache and EPL)
   * deprecate extensions planned for removal in V3.0
-  * deprecate classes planned for moving in V3.0 (Directory, etc.)
 * **Revamp documentation** : IN PROGRESS
   * release notes with migration instructions from RF 2.2
   * better user guide
