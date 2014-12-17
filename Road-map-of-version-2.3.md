@@ -23,10 +23,6 @@
 * **Deprecations**
   * deprecate extensions planned for removal in V3.0
   * deprecate classes planned for moving in V3.0 (Directory, etc.)
-* **Continuous integration enhancements**
-  * daily Jenkins service execution
-  * produce testing snapshots
-  * produce web site updates
 * **Revamp documentation** : IN PROGRESS
   * release notes with migration instructions from RF 2.2
   * better user guide
