@@ -60,6 +60,7 @@
   * sync descriptors, connectors & wrappers in APISpark
   * deployment and hosting of full stack APIs
   * enhance remote agent to support multiple APIs
+  * provide local server-side caching
 * **[RESTEasy](http://resteasy.jboss.org/)**
   * server-side and client-side JAX-RS 2.0
   * embedding JBoss RESTEasy core
