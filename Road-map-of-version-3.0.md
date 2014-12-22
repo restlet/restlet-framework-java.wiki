@@ -110,7 +110,7 @@
   * support multiple versions of main extensions (Jackson, etc.)
   * important when deploying to Java EE servers which existing library dependencies (consider specific editions)
 * **Removals**
-  * Restlet XML configuration
+  * Restlet XML configuration (replace by a better Spring XML configuration support)
   * lesser used/maintained extensions (e4, JDBC, JiBX, jSSLUtils, ROME, SIP, WebDAV, XDB, XStream)
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
   * older examples and related dependencies (db4o, etc.)
