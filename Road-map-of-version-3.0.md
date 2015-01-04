@@ -40,7 +40,8 @@
   * Directory listings with HTML tables
   * support variables in query parameters
 * **Refactorings**
-  * rename "org.restlet" package into just "restlet"
+  * rename "org.restlet.*" package into just "restlet.*"
+  * rename "org.restlet.ext.*" package into just "restletx.*"
   * move Directory to HTML extension
   * direct converters and connector configuration in Java
   * replace string constants by Java enums
@@ -94,7 +95,8 @@
   * produce testing snapshots
   * produce web site updates
 * **Revise documentation**
-  * revisit tour, user guide, javadocs
+  * revisit tour, user guide
+  * revisit javadocs (consistent navigation bar with product logo)
   * new tutorial with complete example
   * more useful error messages with content negotiation
   * GitHub for release management
@@ -102,7 +104,7 @@
     * make sure closed issues are properly referenced
     * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
 * **Distribution**
-  * reduce size of the standalone Zip
+  * reduce size of the standalone Zip (remove Javadocs, etc.)
   * consider splitting it or downloading dependencies as a second step
   * restrict p2 distribution to the OSGi edition only
   * consider publication of stable and testing artifacts to Maven central
