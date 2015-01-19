@@ -9,6 +9,14 @@
  - automagical discover still available using the Application#discoverConverters method
  - registering of default convertor using Application#registerDefaultConverters
 
+Sample code 
+```java
+    public MyApplication() {
+        super();
+        getRegisteredConverters().add(new JacksonConverter());
+    }
+```
+
 In case of using ConverterService all alone, ConverterService defines also its own list of converters.
 
 [Handling of authenticators]
