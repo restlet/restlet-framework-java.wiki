@@ -1,3 +1,17 @@
 
 [enhance the HTML extension](https://github.com/restlet/restlet-framework-java/issues/1005)
  - add the HTML extension to the classpath of the application in order to take benefit of conversion of errors status to HTML. 
+
+[Handling of converters]
+ - control has been transferred to the application
+ - use Application#getRegisteredConverters to add your own list of converter
+ - automagical discover still available using the Application#discoverConverters method
+ - registering of default convertor using Application#registerDefaultConverters
+
+In case of using ConverterService all alone, ConverterService defines also its own list of converters.
+
+[Handling of authenticators]
+ - control has been transferred to the application
+ - use Application#getRegisteredAuthenticators to add your own list of converter
+ - automagical discover still available using the Application#discoverAuthenticators method
+ - registering of default autenticators using Application#registerDefaultAuthenticators
