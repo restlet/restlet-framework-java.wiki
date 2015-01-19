@@ -4,6 +4,7 @@
 
 [Handling of converters]
  - control has been transferred to the application
+ - it helps to give a right precedence fotr converters
  - use Application#getRegisteredConverters to add your own list of converter
  - automagical discover still available using the Application#discoverConverters method
  - registering of default convertor using Application#registerDefaultConverters
