@@ -15,6 +15,7 @@
   * integration contribution for V3 upgrade
   * upgrade to protocol V4
   * support batch requests, complex properties
+  * consider Apache Olingo integration
 * **HTTP 2**
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
