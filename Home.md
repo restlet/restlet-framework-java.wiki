@@ -1,6 +1,7 @@
 Welcome to the restlet-framework-java wiki! This is aimed at developers contributing or considering contributing to the project in term of code.
 
 * [Building the source](wiki/Building-the-source)
+* [Contribute (JCA)](wiki/Contribute)
 * [Contribution with Eclipse](wiki/Contribute-using-Eclipse-IDE)
 * [Continuous builds with Travis](https://travis-ci.org/restlet/restlet-framework-java)
 * [Road map of version 2.3](wiki/Road-map-of-version-2.3)
