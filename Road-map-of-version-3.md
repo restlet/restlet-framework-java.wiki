@@ -20,10 +20,11 @@
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
   * automated PATCH support with JSON diff
-* **Java 8**
+* **Java SE 8**
   * not mandatory until more widespread, such as on AWS AMIs
   * enable HTTPS virtual hosting via Server Name Interface (SNI)
   * reuse Base 64 class
+  * support JMX for easier monitoring and debugging in production
 
 # Restlet API
 
@@ -48,6 +49,7 @@
   * replace string constants by Java enums
   * reduce call stack depth to simplify traces and reduce memory used
   * use Objects#equals and #hashCode and #toString
+  * expose FileResource in the public API based on DirectoryServerResource
 
 # Integrations
 
@@ -104,6 +106,9 @@
     * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
     * make sure closed issues are properly referenced
     * see [Quasar releases](https://github.com/puniverse/quasar/releases) for an example
+  * document use cases and life cycle phases
+    * craft, implement, deploy, etc.
+    * explain how to put into production, document, debug, etc.
 * **Distribution**
   * reduce size of the standalone Zip (remove Javadocs, etc.)
   * consider splitting it or downloading dependencies as a second step
