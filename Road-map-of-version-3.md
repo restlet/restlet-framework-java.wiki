@@ -25,6 +25,9 @@
   * enable HTTPS virtual hosting via Server Name Interface (SNI)
   * reuse Base 64 class
   * support JMX for easier monitoring and debugging in production
+* **MQTT**
+  * protocol gaining importance in the IoT/M2M space
+  * consider a mapping to Restlet API and a Netty based connector
 
 # Restlet API
 
