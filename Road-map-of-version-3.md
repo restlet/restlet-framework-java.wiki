@@ -101,10 +101,9 @@
   * produce testing snapshots
   * produce web site updates
 * **Revise documentation**
-  * revisit introduction (tour features, hello world)
+  * revisit introduction (hello world, guided features tour)
   * rework user guide (move reference content to Javadocs, replace with tutorial/best practice/cookbook content)
   * improve javadocs (deeper content, consistent navigation bar with product logo, fix links)
-  * new tutorial with complete example
   * more useful error messages with content negotiation
   * GitHub for release management
     * see [user guide page](https://help.github.com/articles/editing-and-deleting-releases/) for this feature
