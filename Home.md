@@ -5,7 +5,7 @@ Welcome to the restlet-framework-java wiki! This is aimed at developers contribu
 * [Contribution with Eclipse](wiki/Contribute-using-Eclipse-IDE)
 * [Continuous builds with Travis](https://travis-ci.org/restlet/restlet-framework-java)
 * [Road map of version 2.3](wiki/Road-map-of-version-2.3)
-* [Road map of version 3.0](wiki/Road-map-of-version-3.0)
+* [Road map of version 3](wiki/Road-map-of-version-3)
 
 ### Specifications
 * [APISpark extension](wiki/Specifications-of-APISpark-extension)
