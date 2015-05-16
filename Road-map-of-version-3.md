@@ -102,7 +102,7 @@
   * produce web site updates
 * **Revise documentation**
   * revisit tour, user guide
-  * revisit javadocs (consistent navigation bar with product logo)
+  * improve javadocs (deeper content, consistent navigation bar with product logo)
   * new tutorial with complete example
   * more useful error messages with content negotiation
   * GitHub for release management
