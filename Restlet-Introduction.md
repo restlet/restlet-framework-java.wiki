@@ -1,0 +1,46 @@
+# Restlet Introduction
+
+## A bit of history
+
+The Web and Java have a long history in common already. Since its creation in 1994, Java includes the [java.net package](http://docs.oracle.com/javase/8/docs/api/java/net/package-summary.html) and in particular a HTTP client via the [HttpURLConnection](http://docs.oracle.com/javase/8/docs/api/java/net/HttpURLConnection.html) class. At that time, Applets were a popular technology running in Web browsers that needed a way to call back their origin Web server. Using a HTTP client was a good way to do this, limiting the security issues with firewalls.
+
+Later, around 1998, the [Servlet API](http://docs.oracle.com/javaee/7/api/javax/servlet/package-summary.html) was introduced as a way to generate dynamic content on HTTP servers. It basically tries to represent a HTTP request/response cycle in an object-oriented model. Along with [Java Server Pages (JSP)](http://docs.oracle.com/javaee/7/api/javax/servlet/jsp/package-summary.html), its sister specification, it became part of a large effort to bring Java technologies inside the enterprise. In those applications, developers adopt the common object-oriented MVC (Model-View-Controller) design pattern, also known as the ["Model 2"](http://en.wikipedia.org/wiki/JSP_model_2_architecture) approach. In this model, Servlets are acting as controllers, JSP pages as views and JavaBeans objects as models.
+
+At the same period, the [XML](http://en.wikipedia.org/wiki/XML) standard emerged from a W3C working group. Along with related XSLT, XSL-FO and XPath specifications, it provided a new way to generate dynamic pages competing with Servlets and JSP pages. The reaction was to embrace XML all over the Java platform and JSP evolved to be able to generate XML documents. Another path was followed by [Stefano Mazzocchi](http://www.betaversion.org/~stefano/) who started [Apache Cocoon](http://cocoon.apache.org/), an XML publishing framework built around the concepts of separation of concerns and component-oriented design.
+
+In 2000, the [Struts](http://struts.apache.org/) project defined standard controllers, called Actions, following the existing Model2/MVC pattern. Application state is exchanged between the model and the view using ActionForms. It quickly became successful as it provided a higher level of abstraction than pure Servlets, especially for forms handling. Later, numerous other frameworks appeared to address similar problems. The most notable is [Spring](http://spring.io/) which is a more comprehensive Java/J2EE application framework than Struts, also implementing the [MVC approach](http://docs.spring.io/spring/docs/2.0.x/reference/mvc.html).
+
+The same year, [Roy T. Fielding](http://roy.gbiv.com/), who co-authored the [HTTP](http://www.ietf.org/rfc/rfc2616.txt) &amp; [URI](http://www.ietf.org/rfc/rfc3986.txt) specifications and was a core contributor the [Apache HTTP server](http://httpd.apache.org/ABOUT_APACHE.html), wrote a [dissertation on software architectures](http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm). In the [chapter 5](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm) he formally defined the architecture style supporting the Web and called it [REST](http://en.wikipedia.org/wiki/Representational_state_transfer), for REpresentational State Transfer. It defines a new paradigm that could be called resource-orientation, in comparison to object-orientation, where resources represent identifiable concepts of your domain (comparable to objects). The resources are referenced using the standard URIs (URLs or URNs) and manipulated by components (browsers, servers, proxies, gateways, etc.) through a uniform interface. This interface has a limited list of verbs, essentially the [HTTP methods](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html#sec9). Also, resources are never exchanged directly, only representations of their state are. Connectors are the architecture elements that enable the communication of representations between components, implementing for example the client-side of the HTTP protocol.
+
+## Servlet limitations
+
+At the end of 2003, <a href="http://www.linkedin.com/in/gregwilkins">Greg Wilkins</a>, the author of the <a href="http://www.eclipse.org/jetty/">Eclipse Jetty</a> and contributor to the [Servlet specifications](https://www.jcp.org/en/jsr/detail?id=154), [blogged](https://webtide.com/servlets-must-die-slowly/) about some issues with Servlets:
+* No clear separation between the protocol concerns and the application concerns.
+* Unable to take full advantage of the non-blocking NIO due to blocking IO assumptions.
+* Full Servlet Web containers are overkill for many applications.
+
+He proposed to specify a new API that would be truly protocol-independent and define contentlets to expose content and its metadata. These ideas were both thought-provoking and inspiring for the creation of the Restlet project. In a [later post](https://webtide.com/nio-and-the-servlet-api/), Greg Wilkins explains with detailed arguments why the current Servlet API, without a concept like contentlets, limits the efficient usage of the non-blocking NIO API. This traditionally imposes the use of a separate thread for each HTTP requests to handle. He goes even further in [this post](https://webtide.com/next-generation-jetty-and-servlets/), specifying the next generation of Servlets.
+
+Another major issue is that the API encourages application developers to store session state directly in memory, at the application or user session level. Even though it looks like a nice feature, it became a major issue for the scalability and high-availability of Servlet containers. To compensate, complex load-balancing, session replication and persistence mechanisms must be implemented. But in the end, scalability inevitably suffers.
+
+## Restlet inception
+
+As I started the development of a new Web site, I wanted to comply with the REST architectural style as much as technically possible. After many researches, I noted the lack of a REST framework in Java. The only project that came close to it was [1060 NetKernel](http://www.1060research.com/products/#netkernel) developed by [1060 Research](http://www.1060research.com/) but it had too many features for my needs and I found that the mapping of REST concepts was not as direct as I was expecting.
+
+This led me to develop my own REST framework on top of the Servlet API. This worked well up to a point were the Servlet API was completely hidden. I remembered about Greg Wilkins's propositions and decided to completely bypass the Servlet API. Fortunately, Jetty has a nice separation between its HTTP protocol implementation and its support for the Servlet API. In the end, I was able to develop the first Restlet connector, a HTTP server connector, directly issuing REST uniform calls.
+
+Also, I wanted to get rid of the unnatural separation between the client-side and server-side view of the Web in Java, following the sound advice of Benjamin Carlyle in this [blog post](http://soundadvice.id.au/blog/2005/11/12/#httpAPI). In today's networked environment, we shouldn't have to make such differences; anybody should be able to act, at the same time, as a Web client and as a Web server. In REST, every component can have as many client and server connectors as needed, so I simply developed a client HTTP connector based on the HttpURLConnection class mentioned above. Of course, other implementations could be provided, like the one based on the [Jakarta Commons HTTP Client](http://hc.apache.org/httpclient-3.x/) that was recently added.
+
+After several iterations, it became clear that it would be beneficial for developers to separate the Restlet project into two parts. The first part is a generic set of classes, called the Restlet API, including a few helper classes and a mechanism to register a Restlet implementation. The second part is a reference implementation, called the Restlet Engine, including several server and client connectors (HTTP, JDBC, SMTP, etc.), a set of representations (based on strings, files, XML documents, templates, streams, etc.) and a Directory able to serve static files from a tree of directories with automatic content negotiation based on file extensions. Since the first public release in November 2005, the project keeps maturing thanks to the help of an active community of users and developers.
+
+## Conclusion
+
+While powerful for complex centralized models, the object-oriented paradigm isn't always the best suited for Web development. Java developers need realize this and start thinking more RESTfully when developing new Web servers or new AJAX-based Web clients. The Restlet project is providing a simple yet solid foundation that can get you started right away on the Web 2.0.
+
+J&eacute;r&ocirc;me Louvel, Restlet founder
+
+### Notes
+
+* For an eye-opening view on the Web 2.0, read [Piggy Bank, Cocoon and the Future of the Web](http://www.betaversion.org/~stefano/linotype/news/94/) by Stefano Mazzocchi.
+* Thanks to [Jean-Paul Figer](http://www.figer.com/publications/REST.htm) for the insightful discussions on REST.
+* Thanks to Thierry and Fabrice Boileau for the useful initial feed-back.
