@@ -21,7 +21,7 @@
   * support via Netty and Jetty connectors
   * automated PATCH support with JSON diff
 * **Java SE 8**
-  * not mandatory until more widespread, such as on AWS AMIs
+  * mandatory as it is now more widespread (AWS AMI since Sept 2014)
   * enable HTTPS virtual hosting via Server Name Interface (SNI)
   * reuse Base 64 class
   * support JMX for easier monitoring and debugging in production
