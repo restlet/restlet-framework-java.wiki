@@ -81,6 +81,8 @@
 * **[JMustache](https://github.com/spullara/mustache.java)**
   * popular template language
   * interesting alternative to FreeMarker, Velocity and Thymeleaf
+* Spring MVC and Swagger Annotations
+  * add support in Introspector and at runtime on top of Restlet API/Engine
 
 # Tooling
 
