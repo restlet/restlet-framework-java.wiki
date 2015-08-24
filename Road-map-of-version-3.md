@@ -1,21 +1,5 @@
 # Standards
 
-* **HTML 5**
-  * Server-Sent Events representations (long running, SSE media type)
-  * WebSocket protocol, REST-compatible way by reusing ServerResource
-  * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
-* **Android 4**
-  * distribute lighter client-only JARs
-  * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
-  * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
-* **OAuth 2**: IN PROGRESS
-  * complete implementation and tests
-  * proper documentation
-* **OData 4**
-  * integration contribution for V3 upgrade
-  * upgrade to protocol V4
-  * support batch requests, complex properties
-  * consider Apache Olingo integration
 * **HTTP 2**
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
@@ -25,6 +9,22 @@
   * enable HTTPS virtual hosting via Server Name Interface (SNI)
   * reuse Base 64 class
   * support JMX for easier monitoring and debugging in production
+* **Android 4**
+  * distribute lighter client-only JARs
+  * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+  * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
+* **OAuth 2**: IN PROGRESS
+  * complete implementation and tests
+  * proper documentation
+* **HTML 5**
+  * Server-Sent Events representations (long running, SSE media type)
+  * WebSocket protocol, REST-compatible way by reusing ServerResource
+  * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
+* **OData 4**
+  * integration contribution for V3 upgrade
+  * upgrade to protocol V4
+  * support batch requests, complex properties
+  * consider Apache Olingo integration
 * **MQTT 3**
   * protocol gaining importance in the IoT/M2M space
   * consider a mapping to Restlet API and a Netty based connector
@@ -56,6 +56,14 @@
 
 # Integrations
 
+* **[Netty](http://netty.io/)**
+  * target top performance in [TechEmpower benchmark](http://www.techempower.com/benchmarks/)
+  * revamp old 2.0 extension
+* **[RESTEasy](http://resteasy.jboss.org/)**
+  * server-side and client-side JAX-RS 2.0
+  * embedding JBoss RESTEasy core
+  * integrate Restlet converters, connectors and routing/filtering
+  * support Restlet Application as container
 * **[APISpark](https://apispark.com)**
   * support API-first and Code-first approaches
   * enhance Introspector (Jackson, JAXB and Bean Validation annotations, GAE Endpoints, Spring MVC, Grails, Play 2 APIs)
@@ -67,14 +75,6 @@
   * deployment and hosting of full stack APIs
   * enhance remote agent to support multiple APIs
   * provide local server-side caching
-* **[RESTEasy](http://resteasy.jboss.org/)**
-  * server-side and client-side JAX-RS 2.0
-  * embedding JBoss RESTEasy core
-  * integrate Restlet converters, connectors and routing/filtering
-  * support Restlet Application as container
-* **[Netty](http://netty.io/)**
-  * target top performance in [TechEmpower benchmark](http://www.techempower.com/benchmarks/)
-  * revamp old 2.0 extension
 * **[RxJava](https://github.com/Netflix/RxJava/wiki)**
   * support [reactive programming](http://reactivex.io/intro.html)
   * server push use cases with async/streaming representations
