@@ -12,6 +12,7 @@
 * **Android 4**
   * distribute lighter client-only JARs
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
+  * [i-Jetty](https://github.com/jetty-project/i-jetty) connector for embedded HTTP servers
   * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
 * **OAuth 2**: IN PROGRESS
   * complete implementation and tests
