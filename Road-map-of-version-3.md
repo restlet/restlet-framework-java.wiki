@@ -26,9 +26,6 @@
   * upgrade to protocol V4
   * support batch requests, complex properties
   * consider Apache Olingo integration
-* **MQTT 3**
-  * protocol gaining importance in the IoT/M2M space
-  * consider a mapping to Restlet API and a Netty based connector
 
 # Restlet API
 
