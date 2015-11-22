@@ -64,13 +64,8 @@
   * support Restlet Application as container
 * **[APISpark](https://apispark.com)**
   * support API-first and Code-first approaches
-  * enhance Introspector (Jackson, JAXB and Bean Validation annotations, GAE Endpoints, Spring MVC, Grails, Play 2 APIs)
-  * import & export API Blueprint, Google API Discovery and POSTMAN
-  * offline API documentation, similar to Javadocs
-  * embedded client SDK for APISpark's public API
-  * generate client SDKs & server skeletons via APISpark API
+  * enhance Introspector (Jackson, JAXB and Bean Validation annotations)
   * sync descriptors, connectors & wrappers in APISpark
-  * deployment and hosting of full stack APIs
   * enhance remote agent to support multiple APIs
   * provide local server-side caching
 * **[RxJava](https://github.com/Netflix/RxJava/wiki)**
