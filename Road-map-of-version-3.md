@@ -21,6 +21,7 @@
   * Server-Sent Events representations (long running, SSE media type)
   * WebSocket protocol, REST-compatible way by reusing ServerResource
   * compatible with [SockJS](https://github.com/sockjs/sockjs-client) and [Socket.io](http://socket.io/) clients
+  * support external configuration of static files serving by Directory
 * **OData 4**
   * integration contribution for V3 upgrade
   * upgrade to protocol V4
