@@ -4,7 +4,7 @@
   * extend Restlet API accordingly
   * support via Netty and Jetty connectors
   * automated PATCH support with JSON diff
-* **Java SE 8**
+* **Java 8**
   * mandatory as it is now more widespread (AWS AMI since Sept 2014)
   * enable HTTPS virtual hosting via Server Name Interface (SNI)
   * reuse Base 64 class
@@ -106,11 +106,9 @@
 * **Distribution**
   * reduce size of the standalone Zip (remove Javadocs, etc.)
   * consider splitting it or downloading dependencies as a second step
-  * restrict p2 distribution to the OSGi edition only
-  * consider publication of stable and testing artifacts to Maven central
-  * support multiple versions of main extensions (Jackson, etc.)
-  * important when deploying to Java EE servers which existing library dependencies (consider specific editions)
+  * publish stable and testing artifacts to Maven central
 * **Removals**
+  * Java EE and GAE editions to focus on lightweight DevOps & Microservices deployment environments
   * Restlet XML configuration (replace by a better Spring XML configuration support)
   * lesser used/maintained extensions (e4, JDBC, JiBX, jSSLUtils, ROME, SIP, WebDAV, XDB, XStream)
   * Apache HTTP Client, Simple Server extensions to favor lower-level Jetty and Netty based IO connectors
