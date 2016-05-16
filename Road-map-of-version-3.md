@@ -46,8 +46,6 @@
   * Directory listings with HTML tables
   * support variables in query parameters
 * **Refactorings**
-  * rename "org.restlet.*" package into just "restlet.*"
-  * rename "org.restlet.ext.*" package into just "restletx.*"
   * move Directory to HTML extension
   * direct converters and connector configuration in Java
   * replace string constants by Java enums
