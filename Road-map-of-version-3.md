@@ -12,11 +12,11 @@
 * **Android 4**
   * distribute lighter client-only JARs
   * bundle [Jackson jr](https://github.com/FasterXML/jackson-jr) as a lighter JSON converter
-  * [i-Jetty](https://github.com/jetty-project/i-jetty) connector for embedded HTTP servers
+  * Netty 4.1 officially supports Android
   * consider support for [Android Sync adapters](http://developer.android.com/training/sync-adapters/creating-sync-adapter.html)
-* **GWT 3**
+* **GWT 2.8**
   * alternative to GWT-RPC that will likely be removed
-* **OAuth 2**: IN PROGRESS
+* **OAuth 2**: REDO
   * complete implementation and tests
   * proper documentation
 * **HTML 5**
@@ -60,11 +60,6 @@
 * **[Netty](http://netty.io/)**
   * target top performance in [TechEmpower benchmark](http://www.techempower.com/benchmarks/)
   * revamp old 2.0 extension
-* **[RESTEasy](http://resteasy.jboss.org/)**
-  * server-side and client-side JAX-RS 2.0
-  * embedding JBoss RESTEasy core
-  * integrate Restlet converters, connectors and routing/filtering
-  * support Restlet Application as container
 * **[APISpark](https://apispark.com)**
   * support API-first and Code-first approaches
   * enhance Introspector (Jackson, JAXB and Bean Validation annotations)
