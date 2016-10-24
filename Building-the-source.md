@@ -32,19 +32,19 @@ In the shell, change the current dir to "%RESTLET_HOME%". Enter "ant -p" to disp
     
 Main targets:
 
- build              Build the editions without generating the source code.
- clean              Clean the staging area.
- clean-editions     Clean the editions root directory
- clean-full         Clean the working area
- generate           Regenerate the source code.
- generate-javadocs  Regenerate the javadocs of the editions.
- generate-misc      Generates miscellaneous files.
- rebuild            Clean the temp files, regenerate the source code and build the editions.
- regenerate         Clean and regenerate the source code.
- verify             Verify editions.
- verify-checkstyle  Verify editions.
- verify-findbugs    Verify editions.
- verify-tests       Verify editions.
+- `build`:              Build the editions without generating the source code.
+- `clean`:              Clean the staging area.
+- `clean-editions`:     Clean the editions root directory
+- `clean-full`:         Clean the working area
+- `generate`:           Regenerate the source code.
+- `generate-javadocs`:  Regenerate the javadocs of the editions.
+- `generate-misc`:      Generates miscellaneous files.
+- `rebuild`:            Clean the temp files, regenerate the source code and build the editions.
+- `regenerate`:         Clean and regenerate the source code.
+- `verify`:             Verify editions.
+- `verify-checkstyle`:  Verify editions.
+- `verify-findbugs`:    Verify editions.
+- `verify-tests`:       Verify editions.
 Default target: rebuild
 
 
