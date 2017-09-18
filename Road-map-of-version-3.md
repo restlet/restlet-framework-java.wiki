@@ -2,7 +2,7 @@
 
 * **HTTP 2**
   * extend Restlet API accordingly
-  * support via Netty and Jetty connectors
+  * support via Netty connector
   * automated PATCH support with JSON diff
 * **Java 8**
   * mandatory as it is now more widespread (AWS AMI since Sept 2014)
@@ -38,7 +38,7 @@
   * client CacheService (HTTP 1.1 revalidation, in memory, local, ETag)
   * ServerProxy interface (support Java methods with get(), put() names)
   * Sections support
-  * server-side annotations for API implementation configuration (@Endpoint, @Resource)
+  * server-side annotations for API implementation configuration
   * fluent builder pattern
 * **Enhancements**
   * converters chaining
