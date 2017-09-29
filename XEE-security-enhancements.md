@@ -18,6 +18,10 @@ Are subject to XEE vulnerability, user codes that rely on the "Jax-rs" Restlet F
 
 The security fix ensures incoming XML streams are parsed safely in order to block expansion of entities.
 
+##### Technical details 
+
+The issue was introduced by external library `simple-xml`. At the time of writing, this library has been forked in order to provide a fix quickly. The maintenance team has been contacted, and we wait for their answer.
+
 ## Vulnerability CVE-2014-1868
 
 Restlet Framework XEE vulnerability is referenced as [CVE-2014-1868](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-1868). 
