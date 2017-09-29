@@ -70,7 +70,7 @@ Thanks to Man Yue Mo of [Semmle Inc.](https://semmle.com/) and [lgtm.com](lgtm.c
 
 ### Identified vulnerabilities
 
-Are subject to XEE vulnerability, user codes that rely on the "Jax-rs" Restlet Framework extensions :
+Are subject to XEE vulnerability, user codes that rely on the "Jax-rs" Restlet Framework extension.
 
 ### Security enhancements
 
