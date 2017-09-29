@@ -8,7 +8,7 @@ Restlet Framework XEE vulnerability is referenced as [CVE-2017-14868](http://cve
 
 **Note:** Version 2.3.11 introduced enhancement to to circumvent this vulnerability, as well as newer versions also include the fix.
 
-Thanks to Man Yue Mo of [Semmle Inc.](https://semmle.com/) and [lgtm.com](lgtm.com) for reporting us this issue and providing assistance while fixing it.
+Thanks to Man Yue Mo of [Semmle Inc.](https://semmle.com/) and [lgtm.com](https://lgtm.com) for reporting us this issue and providing assistance while fixing it.
 
 ### Identified vulnerabilities
 
