@@ -17,6 +17,7 @@ Are subject to XEE vulnerability, user codes that rely on the "XML" Restlet Fram
 
 ### Security enhancements
 
+The XmlRepresentation (and inherited DOMRepresentation and SaxRepresentation), JacksonRepresentation classes and subclasses leverage one attribute called "expandingEntityRefs". This attribute has been introduced when handling vulnerability `CVE-2014-1868`. Unfortunately, setting this attribute to `false` did not prevent properly to expand external entities.
 The security fix ensures incoming XML streams are parsed safely in order to block expansion of entities.
 
 ## Vulnerability CVE-2017-14868
