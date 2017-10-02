@@ -2,6 +2,23 @@
 
 Here are listed the several security issues reported and the related enhancements. 
 
+
+## Vulnerability CVE-2017-14949
+
+Restlet Framework XEE vulnerability is referenced as [CVE-2017-14949](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-14949). 
+
+**Note:** Version 2.3.12 introduced enhancement to to circumvent this vulnerability, as well as newer versions also include the fix.
+
+Thanks to Man Yue Mo of [Semmle Inc.](https://semmle.com/) and [lgtm.com](https://lgtm.com) for reporting us this issue and providing assistance while fixing it.
+
+### Identified vulnerabilities
+
+Are subject to XEE vulnerability, user codes that rely on the "XML" Restlet Framework extension.
+
+### Security enhancements
+
+The security fix ensures incoming XML streams are parsed safely in order to block expansion of entities.
+
 ## Vulnerability CVE-2017-14868
 
 Restlet Framework XEE vulnerability is referenced as [CVE-2017-14868](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-14868). 
