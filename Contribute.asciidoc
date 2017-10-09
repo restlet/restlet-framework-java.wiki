@@ -1,3 +1,8 @@
+# Ask questions
+In case you simply ask for help or enlightment and because your quesiton my be of interest for any member of the community, don't hesitate to send it to the dedicated Google group.
+
+Here is the Google group: https://groups.google.com/a/restlet.org/forum/#!forum/framework-discuss
+
 # Github repository
 
 Restlet Framework is hosted here on Github, and you're currently browsing a page of the Github wiki of the project.
