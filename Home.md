@@ -8,12 +8,9 @@ Welcome to the restlet-framework-java wiki! This is aimed at developers contribu
 * [Road map of version 3](wiki/Road-map-of-version-3)
 
 ### Specifications
-* [APISpark extension](wiki/Specifications-of-APISpark-extension)
-* [OpenID Connect extension](wiki/Specifications-of-OpenID-Connect-extension)
 * [ConverterService](wiki/Specifications-of-ConverterService)
 * [ValidatorService](wiki/Specifications-of-ValidatorService)
 
 ### Security notes
 
 * [XEE security enhancements](wiki/XEE-security-enhancements)
-* [XStream security enhancements](wiki/XStream-security-enhancements)
