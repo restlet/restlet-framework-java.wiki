@@ -8,7 +8,6 @@ Welcome to the restlet-framework-java wiki! This is aimed at developers contribu
 * [Road map of version 3](wiki/Road-map-of-version-3)
 
 ### Specifications
-* [ConverterService](wiki/Specifications-of-ConverterService)
 * [ValidatorService](wiki/Specifications-of-ValidatorService)
 
 ### Security notes
