@@ -31,7 +31,7 @@ If you found a bug and fixed it locally, or if you developed an enhancement that
 * Verify that your local Git repository builds and passes all the unit tests (use the Ant script)
 * Consider writing additional unit tests covering your contribution
 * Create a pull request on GitHub based on http://help.github.com/send-pull-requests/[those instructions]
-* Once your patch is accepted, a signed https://github.com/restlet/restlet-sites/blob/master/modules/com.restlet/participate/Joint%20Copyright%20Assignment%20-%20General.pdf?raw=true[Joint Copyright Assignment (JCA)] will be required
+* Once your patch is accepted, a signed https://restlet.talend.com/assets/contributions/Restlet-Joint_Copyright_Assignment-General.pdf[Joint Copyright Assignment (JCA)] will be required
 
 
 NOTE
