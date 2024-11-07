@@ -43,7 +43,7 @@
 * Upgrade to [FileUpload](https://commons.apache.org/proper/commons-fileupload/commons-fileupload2-jakarta-servlet6/) 2.0.0 M2 (Jakarta Servlet)
 * Upgrade to GWT 2.12 (Jakarta Servlet)
 * Port changes on Qlik’s internal branch back to the OSS code base
-* Remove deprecated NIO and WebDAV support
+* Remove deprecated NIO, WebDAV, SDC, SIP support
 * Remove deprecated GAE, OSGi and RDF extensions
 * Deprecate code for removal in V3.0
   * GWT edition
