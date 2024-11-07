@@ -1,24 +1,6 @@
-# Ask questions
-In case you simply ask for help or enlightment and because your quesiton my be of interest for any member of the community, don't hesitate to send it to the dedicated Google group.
-
-Here is the Google group: https://groups.google.com/a/restlet.org/forum/#!forum/framework-discuss
-
-# Github repository
-
-Restlet Framework is hosted here on Github, and you're currently browsing a page of the Github wiki of the project.
-Here's the repository: https://github.com/restlet/restlet-framework-java[Restlet Framework]
-
-# Issue tracker
-
-The project is using the Github https://github.com/restlet/restlet-framework-java/issues[issue tracker].
-
-While using the Restlet Framework, you may encounter issues that you want to report to us. Those issues can be of several types including bugs, enhancement or new feature requests.
-
-For general support questions, you might also consider asking your questions under the https://stackoverflow.com/questions/tagged/restlet['Restlet' tag at StackOverflow].
-
 ## Check list
 
-Before entering a new report, you should https://github.com/restlet/restlet-framework-java/issues?sort=created&direction=desc&state=open[query] the current issue database for similar open issues. You might also want to talk about your issue by raising a question on Stackoverflow, as mentioned above. Eventually, make sure that you also consult the https://restlet.talend.com/documentation/user-guide/2.4/[documentation section] of the version of the Restlet Framework you are using.
+Before entering a new report, you should https://github.com/restlet/restlet-framework-java/issues?sort=created&direction=desc&state=open[query] the current issue database for similar open issues. You might also want to talk about your issue by raising a question on Stackoverflow, as mentioned above. Eventually, make sure that you also consult the https://restlet.talend.com/documentation/user-guide/2.5/[documentation section] of the version of the Restlet Framework you are using.
 
 ## Reporting an issue
 
@@ -28,17 +10,15 @@ The Restlet project relies on an issue tracker hosted at GitHub to manage all th
 
 If you found a bug and fixed it locally, or if you developed an enhancement that could benefit to others, you are welcome to submit your code changes. You simply need to follow these steps:
 
-* Verify that your local Git repository builds and passes all the unit tests (use the Ant script)
+* Verify that your local Git repository builds and passes all the JUnit tests
 * Consider writing additional unit tests covering your contribution
 * Create a pull request on GitHub based on http://help.github.com/send-pull-requests/[those instructions]
 * Once your patch is accepted, a signed https://restlet.talend.com/assets/contributions/Restlet-Joint_Copyright_Assignment-General.pdf[Joint Copyright Assignment (JCA)] will be required
 
 
-NOTE
-____
+# Note
 Note that the JCA is necessary in order to maintain a principal copyright holder for the whole code base and allow us to propose several open source licenses in parallel, to upgrade to future versions of those licenses or to choose new ones.
 
 It also allows Restlet to offer restricted commercial licenses to other vendors or organizations wishing to incorporate and redistribute Restlet in their proprietary product without the constraints of our open source licenses or to develop custom versions without wanting to redistribute their changes publicly. In these case, it helps us to fund the ongoing development of our open source project.
 
 For additional background on Contributor License Agreement, see https://julien.ponge.org/blog/in-defense-of-contributor-license-agreements/[this blog post from Julien Ponge].
-____
