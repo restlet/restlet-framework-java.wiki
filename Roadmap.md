@@ -1,15 +1,15 @@
 # Version 2.5
 
 ## Goals
-* Move to Maven build
-* Reduce maintenance burden
 * Facilitate community contributions
-* Facilitate migration away from 2.4
+* Reduce maintenance burden
+* Move to Maven build, GitHub Packages and Maven Central
+* Facilitate migration away from 2.4 and Ant build
 * ETA is November ‘24
 
 ## RC1 (mid-November)
-* Deliver snapshot to GitHub Packages repository
-* Test dynamically adaptation of handling of logs in Java SE vs EE
+* Test dynamic adaptation of handling of logs in Java SE vs EE
+* Test Maven dependencies in regular user application
 * Deliver RC1 to Maven Central repository
 
 ## GA (end of November)
