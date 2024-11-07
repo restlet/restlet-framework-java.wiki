@@ -1,9 +1,8 @@
-Welcome to the restlet-framework-java wiki! This is aimed at developers contributing or considering contributing to the project in term of code.
+Welcome to the Restlet Framework wiki! This is aimed at developers contributing or considering contributing to the project source code.
 
 * [Restlet Introduction (history & inception)](wiki/Restlet-Introduction)
 * [Contribute (JCA)](wiki/Contribute)
 * [Contribution with Eclipse](wiki/Contribute-using-Eclipse-IDE)
-* [Continuous builds with Travis](https://travis-ci.org/restlet/restlet-framework-java)
 
 ### Specifications
 * [ValidatorService](wiki/Specifications-of-ValidatorService)
