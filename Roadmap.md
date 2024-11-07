@@ -1,47 +1,53 @@
 # Version 2.5
 
-## Goals
-* Facilitate community contributions
+## Objectives
+* Migrate community away from 2.4
 * Reduce maintenance burden
-* Move to Maven build, GitHub Packages and Maven Central
-* Facilitate migration away from 2.4 and Ant build
-* ETA is November ‘24
+
+## Key Results
+* Move from Ant to Maven build
+* Publish snapshots to GitHub Packages
+* Publish releases to Maven Central
 
 ## RC1 (mid-November)
-* Test dynamic adaptation of handling of logs in Java SE vs EE
-* Test Maven dependencies in regular user application
-* Deliver RC1 to Maven Central repository
+* [Changes log](https://github.com/restlet/restlet-framework-java/blob/2.5/changes.md)
+* [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
+* [ ] Test Maven dependencies in regular user application
+* [ ] Upgrade documentation
+  * [ ] Fix links in user guide and tutorial
+  * [ ] Prevent redirections to restlet.github,io
+  * [ ] Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
+* [ ] Deliver 2.5 RC1 to Maven Central
 
 ## GA (end of November)
-* Remove deprecated code in GWT edition
-* Remove deprecated Component.statusService 
-* Upgrade documentation
-  * Fix links in user guide and tutorial
-  * In particular, prevent redirections to restlet.github,io
-  * Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
+* [ ] Remove deprecated code in GWT edition
+* [ ] Remove deprecated Component.statusService
+* [ ] Deliver 2.5.0 to Maven Central
 
 # Version 2.6
 
-## Goals
-* Upgrade from Java 8 to Java 17
-* Upgrade from Java EE to Jakarta EE 9
-* Upgrade key dependencies for Long Term Support
-* Further reduce maintenance of heritage scope
-* Remove need for Qlik’s internal branch
+## Objectives
+* Ensure Long Term Support including key dependencies
+* Reduce heritage scope to maintain
+* Facilitate community contributions
+
+## Key Results
+* Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+* Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 1.12
+* Remove NIO, WebDAV, GAE, OSGi, RDF features deprecated in 2.5
 
 ## RC1 (early December)
 * Move from javax.* to jakarta.* packages
-* Upgrade to Jetty 12 (standalone core API, Jakarta Servlet, see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
+* Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
 * Upgrade to Spring 6.1 (Jakarta Servlet)
 * Upgrade to [FileUpload](https://commons.apache.org/proper/commons-fileupload/commons-fileupload2-jakarta-servlet6/) 2.0.0 M2 (Jakarta Servlet)
-* Upgrade to GWT 2.11 (Jakarta Servlet)
+* Upgrade to GWT 2.12 (Jakarta Servlet)
 * Port changes on Qlik’s internal branch back to the OSS code base
-* Remove code deprecated in V2,4
-  * NIO, WebDAV support
-  * GAE, OSGi, RDF extensions
+* Remove deprecated NIO and WebDAV support
+* Remove deprecated GAE, OSGi and RDF extensions
 * Deprecate code for removal in V3.0
-  * Atom, GWT, JAXB, OData, Servlet extensions
   * GWT edition
+  * Atom, GWT, JAXB, OData, Servlet extensions
 
 ## GA (end of December)
 * Upgrade documentation
