@@ -13,7 +13,6 @@
 * Deliver RC1 to Maven Central repository
 
 ## GA (end of November)
-* Remove SaxRepresentation.java.android
 * Remove deprecated code in GWT edition
 * Remove deprecated Component.statusService 
 * Upgrade documentation
