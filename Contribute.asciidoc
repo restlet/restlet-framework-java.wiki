@@ -1,8 +1,8 @@
-## Check list
+# Check list
 
 Before entering a new report, you should https://github.com/restlet/restlet-framework-java/issues?sort=created&direction=desc&state=open[query] the current issue database for similar open issues. You might also want to talk about your issue by raising a question on Stackoverflow, as mentioned above. Eventually, make sure that you also consult the https://restlet.talend.com/documentation/user-guide/2.5/[documentation section] of the version of the Restlet Framework you are using.
 
-## Reporting an issue
+# Reporting an issue
 
 The Restlet project relies on an issue tracker hosted at GitHub to manage all those reports. If you want to create a new report, you should first have a GitHub account. If necessary, you can create a new one by going to the https://github.com/signup/free[signup page]. Then you should go to the https://github.com/restlet/restlet-framework-java/issues/new[Issue Tracker page]. If you don't see the page to enter an issue, make sure that you are correctly logged into GitHub.
 
