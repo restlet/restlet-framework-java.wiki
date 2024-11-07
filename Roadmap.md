@@ -41,8 +41,24 @@
   * NIO, WebDAV support
   * GAE, OSGi, RDF extensions
 * Deprecate code for removal in V3.0
-  * Atom, GWT, OData, Servlet extensions
+  * Atom, GWT, JAXB, OData, Servlet extensions
   * GWT edition
 
 ## GA (end of December)
 * Upgrade documentation
+
+# Version 3.0
+
+## Goals
+* Upgrade from Java 17 to Java 21
+* Focus on cloud native environments
+  * Enable microservices, micro-frontends, service meshes or serverless
+  * Kubernetes,
+* Resume innovation
+  * Virtual threads for improved scalability
+  * GraalVM for reduced startup time
+  * HTTP/2 and HTTP/3, server-side and client-side
+  * HTTPS virtual hosting via SNI
+  * OAS 3.1
+* Brand new web site
+  * Reboot of user documentation
