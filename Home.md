@@ -1,7 +1,7 @@
 Welcome to the Restlet Framework wiki! This is aimed at developers contributing or considering contributing to the project source code.
 
 * [Restlet Introduction (history & inception)](wiki/Restlet-Introduction)
-* [Contribute (JCA)](wiki/Contribute)
+* [Contribute (JCA)](wiki/Contribute-(JCA))
 * [Contribution with Eclipse](wiki/Contribute-using-Eclipse-IDE)
 
 ### Specifications
