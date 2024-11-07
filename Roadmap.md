@@ -53,7 +53,7 @@
 * Upgrade from Java 17 to Java 21
 * Focus on cloud native environments
   * Enable microservices, micro-frontends, service meshes or serverless
-  * Kubernetes,
+  * Kubernetes, Istio, Knative, etc.
 * Resume innovation
   * Virtual threads for improved scalability
   * GraalVM for reduced startup time
