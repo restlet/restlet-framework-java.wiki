@@ -59,8 +59,8 @@
 
 ## Objectives
 * Resume innovation
-* Focus on cloud native environments
-* Brand new web site
+* Cloud native focus
+* Brand new website
 
 ## Key results
 * Upgrade from Java 17 to Java 21
@@ -69,6 +69,9 @@
   * GraalVM for reduced startup time
 * Virtual threads for improved scalability
 * HTTP/2 and HTTP/3, server-side and client-side
+  * Protobuf converter to compete with gRPC
   * HTTPS virtual hosting via SNI
 * OAS 3.1
+  * Dynamic code-first descriptions
+  * Retrofit previous Swagger extension
 * Reboot of user documentation
