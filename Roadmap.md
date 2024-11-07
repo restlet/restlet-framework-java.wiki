@@ -55,17 +55,17 @@
 # Version 3.0
 
 ## Objectives
-* Upgrade from Java 17 to Java 21
-* Focus on cloud native environments
 * Resume innovation
+* Focus on cloud native environments
 * Brand new web site
 
 ## Key results
-  * Enable microservices, micro-frontends, service meshes or serverless
-    * Kubernetes, Istio, Knative, etc.
-    * GraalVM for reduced startup time
-  * Virtual threads for improved scalability
-  * HTTP/2 and HTTP/3, server-side and client-side
-    * HTTPS virtual hosting via SNI
-  * OAS 3.1
-  * Reboot of user documentation
+* Upgrade from Java 17 to Java 21
+* Enable microservices, micro-frontends, service meshes or serverless
+  * Kubernetes, Istio, Knative, etc.
+  * GraalVM for reduced startup time
+* Virtual threads for improved scalability
+* HTTP/2 and HTTP/3, server-side and client-side
+  * HTTPS virtual hosting via SNI
+* OAS 3.1
+* Reboot of user documentation
