@@ -2,7 +2,7 @@ Welcome to the Restlet Framework wiki!
 
 ## General
 
-* [Roadmap (2.5, 2.6 and 3.0)](wiki/Roadmap)
+* [Roadmap](wiki/Roadmap)
 * [Inception](wiki/Inception)
 * [Contribute](wiki/Contribute)
 
