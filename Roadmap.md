@@ -19,7 +19,6 @@
 * [ ] Deliver 2.5 RC1 to Maven Central
 
 ## GA (end of November)
-* [ ] Replace variables in access log "Restlet-Framework/@major-number@.@minor-number@@release-type@@release-number@"
 * [ ] Remove deprecated code in GWT edition
 * [ ] Remove deprecated Component.statusService
 * [ ] Deliver 2.5.0 to Maven Central
