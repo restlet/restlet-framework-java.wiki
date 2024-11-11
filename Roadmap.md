@@ -1,8 +1,8 @@
 # Version 2.5
 
 ## Objectives
-* Migrate community away from 2.4
 * Reduce maintenance burden
+* Transition community away from 2.4
 
 ## Key Results
 * Move from Ant to Maven build
@@ -37,6 +37,7 @@
 * Remove NIO, WebDAV, GAE, OSGi, RDF features deprecated in 2.5
 
 ## RC1 (early December)
+* [ ] Update version numbers in Engine class
 * [ ] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
 * [ ] Upgrade to Spring 6.1 (Jakarta Servlet)
