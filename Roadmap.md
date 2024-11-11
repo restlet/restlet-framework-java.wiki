@@ -12,7 +12,6 @@
 ## RC1 (mid-November)
 * [Changes log](https://github.com/restlet/restlet-framework-java/blob/2.5/changes.md)
 * [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
-* [ ] Test Maven dependencies in regular user application
 * [ ] Upgrade documentation
   * [ ] Fix links in user guide and tutorial
   * [ ] Prevent redirections to restlet.github,io
