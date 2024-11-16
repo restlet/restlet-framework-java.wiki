@@ -9,18 +9,14 @@
 * Publish snapshots to GitHub Packages
 * Publish releases to Maven Central
 
-## RC1 (mid-November)
-* [Changes log](https://github.com/restlet/restlet-framework-java/blob/2.5/changes.md)
-* [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
-* [ ] Upgrade documentation
-  * [ ] Fix links in user guide and tutorial
-  * [ ] Prevent redirections to restlet.github,io
-  * [ ] Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
-* [ ] Deliver 2.5 RC1 to Maven Central
-
 ## GA (end of November)
 * [ ] Remove deprecated code in GWT edition
 * [ ] Remove deprecated Component.statusService
+* [Changes log](https://github.com/restlet/restlet-framework-java/blob/2.5/changes.md)
+* [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
+* [ ] Upgrade documentation
+  * [ ] Fix links in user guide and tutorial to prevent redirections to restlet.github,io
+  * [ ] Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
 * [ ] Deliver 2.5.0 to Maven Central
 
 # Version 2.6
