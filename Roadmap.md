@@ -9,7 +9,7 @@
 * Publish snapshots to GitHub Packages
 * Publish releases to Maven Central
 
-## GA (end of November)
+## GA (early November)
 * [ ] Remove deprecated code in GWT edition
 * [ ] Remove deprecated Component.statusService
 * [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
@@ -30,7 +30,7 @@
 * Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 1.12
 * Remove NIO, WebDAV, GAE, OSGi, RDF features deprecated in 2.5
 
-## RC1 (early December)
+## RC1 (mid-December)
 * [ ] Update version numbers in Engine class
 * [ ] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
@@ -46,7 +46,7 @@
   * [ ] Atom, GWT, JAXB, OData, Servlet extensions
 * [ ] Deliver 2.6 RC1 to Maven Central
 
-## GA (end of December)
+## GA (early January)
 * [ ] Upgrade documentation
 * [ ] Deliver 2.6.0 to Maven Central
 
