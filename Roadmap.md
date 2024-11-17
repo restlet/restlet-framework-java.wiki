@@ -1,6 +1,7 @@
 # Version 2.5
 
 ## Objectives
+* Facilitate user installation
 * Reduce maintenance burden
 * Transition community away from 2.4
 
