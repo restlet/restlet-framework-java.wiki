@@ -11,7 +11,6 @@
 * Publish releases to Maven Central
 
 ## GA (early December)
-* [ ] Remove deprecated code in GWT edition
 * [ ] Remove deprecated Component.statusService
 * [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
 * [ ] Upgrade documentation
