@@ -70,3 +70,4 @@
   * Dynamic code-first descriptions
   * Retrofit previous Swagger extension
 * Reboot of user documentation
+* Remove GWT edition and extension
