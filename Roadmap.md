@@ -15,7 +15,7 @@
 * [ ] Upgrade documentation
   * [ ] Refresh the hosted Javadocs
   * [ ] Fix links in user guide and tutorial to prevent redirections to restlet.github,io
-  * [ ] Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
+  * [x] Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
 * [ ] Deliver 2.5.0 to Maven Central
 
 # Version 2.6
