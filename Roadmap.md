@@ -26,9 +26,11 @@
 * Facilitate community contributions
 
 ## Key Results
-* Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-* Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 1.12
-* Remove NIO, WebDAV, GAE, OSGi, RDF features deprecated in 2.5
+* [ ] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+* [ ] Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 1.12
+* [x] Remove NIO, WebDAV, GAE, OSGi, RDF features deprecated in 2.5
+* [ ] Move examples to dedicated repository easier to clone for users
+* [ ] Refactoring unit tests to follow Maven organization (test in each module)
 
 ## RC1 (mid-December)
 * [ ] Update version numbers in Engine class
