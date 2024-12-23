@@ -57,21 +57,28 @@
 # Version 3.0
 
 ## Objectives
-* Resume innovation
-* Cloud native focus
-* Brand new website
+* Enable [MACH architecture](https://macharchitecture.com/)
+* Use latest innovations
+* Reboot user documentation
 
 ## Key results
-* Upgrade from Java 17 to Java 21
-* Enable microservices, micro-frontends, service meshes or serverless
+* Enable [MACH architecture](https://macharchitecture.com/)
+  * Microservices, API-first, Cloud-native, Headless
   * Kubernetes, Istio, Knative, etc.
+* Use latest Java innovations
+  * Upgrade from Java 17 to Java 21
   * GraalVM for reduced startup time
-* Virtual threads for improved scalability
-* HTTP/2 and HTTP/3, server-side and client-side
-  * Protobuf converter to compete with gRPC
+  * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
-* OAS 3.1
-  * Dynamic code-first descriptions
+* Use latest HTTP innovations
+  * HTTP/2 and HTTP/3 support, server-side and client-side
+  * REST & Protobuf converter as alternative to gRPC
+* Use latest OAS innovations
+  * OAS 3.1 support with dynamic code-first descriptions
   * Retrofit previous Swagger extension
 * Reboot of user documentation
-* Remove GWT edition and extension
+  * Brand new website
+  * Further embrace GitHub for project management
+* Remove features deprecated in 2.6
+  * GWT edition
+  * Extensions Atom, GWT, JAXB, OData and Servlet
