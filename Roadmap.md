@@ -12,7 +12,7 @@
 
 ## GA (early December)
 * [x] Resolve issues with GWT edition
-* [ ] Deprecate Apache HTTP Client and FileUpload extension
+* [ ] Deprecate Apache HTTP Client and FileUpload extensions
   * Indicate their full replacement with Jetty extension in 2.6
 * [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
 * [ ] Upgrade documentation
