@@ -57,26 +57,26 @@
 # Version 3.0
 
 ## Objectives
-* Enable [MACH architecture](https://macharchitecture.com/)
-  * Embrace Microservices, API-first, Cloud-native, Headless
-* Use latest innovations
+* Enable [MACH principles](https://machalliance.org/mach-principles)
+* Embrace latest innovations
 * Reboot user documentation
 
 ## Key results
-* Enable MACH architecture
-  * Kubernetes, Istio, Knative, etc.
-* Use latest Java innovations
+* Enable [MACH architecture](https://macharchitecture.com/)
+  * Embrace Microservices, API-first, Cloud-native, Headless
+  * Support deployments to Kubernetes with Istio and Knative
+* Embrace latest HTTP innovations
+  * HTTP/2 and HTTP/3 support, server-side and client-side
+  * REST & Protobuf converter as alternative to gRPC
+* Embrace latest Java innovations
   * Upgrade from Java 17 to Java 21
   * GraalVM for reduced startup time
   * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
-* Use latest HTTP innovations
-  * HTTP/2 and HTTP/3 support, server-side and client-side
-  * REST & Protobuf converter as alternative to gRPC
-* Use latest OAS innovations
+* Embrace latest OAS innovations
   * OAS 3.1 support with dynamic code-first descriptions
   * Retrofit previous Swagger extension
-* Reboot of user documentation
+* Reboot user documentation
   * Brand new website
   * Further embrace GitHub for project management
 * Remove features deprecated in 2.6
