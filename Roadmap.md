@@ -58,12 +58,12 @@
 
 ## Objectives
 * Enable [MACH architecture](https://macharchitecture.com/)
+  * Embrace Microservices, API-first, Cloud-native, Headless
 * Use latest innovations
 * Reboot user documentation
 
 ## Key results
-* Enable [MACH architecture](https://macharchitecture.com/)
-  * Microservices, API-first, Cloud-native, Headless
+* Enable MACH architecture
   * Kubernetes, Istio, Knative, etc.
 * Use latest Java innovations
   * Upgrade from Java 17 to Java 21
