@@ -11,14 +11,11 @@
 * Publish releases to Maven Central
 
 ## GA (early December)
-* [x] Resolve issues with GWT edition
-* [ ] Deprecate Apache HTTP Client and FileUpload extensions
+* [ ] Deprecate Apache HTTP Client, FileUpload, HTML extensions
   * Indicate their full replacement with Jetty extension in 2.6
 * [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
 * [ ] Upgrade documentation
   * [ ] Refresh the hosted Javadocs (update the web site to point https://javadocs.io)
-  * [x] Fix links in user guide and tutorial to prevent redirections to restlet.github.io
-  * [x] Mention this [CVE](https://github.com/restlet/restlet-framework-java/security/dependabot/5) requiring to upgrade Spring and the JDK (users need to override the version of Spring in their projects)
 * [ ] Deliver 2.5.0 to Maven Central
 
 # Version 2.6
