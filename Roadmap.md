@@ -1,18 +1,3 @@
-# Version 2.5
-
-## Objectives
-* Facilitate user installation
-* Reduce maintenance burden
-* Transition community away from 2.4
-
-## Key Results
-* Move from Ant to Maven build
-* Publish snapshots to GitHub Packages
-* Publish releases to Maven Central
-
-## GA (early December)
-* [ ] Deliver 2.5.0 to Maven Central
-
 # Version 2.6
 
 ## Objectives
