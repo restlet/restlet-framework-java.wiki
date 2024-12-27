@@ -11,11 +11,6 @@
 * Publish releases to Maven Central
 
 ## GA (early December)
-* [ ] Deprecate Apache HTTP Client, FileUpload, HTML extensions
-  * Indicate their full replacement with Jetty extension in 2.6
-* [ ] Test dynamic adaptation of handling of logs in Java SE vs EE
-* [ ] Upgrade documentation
-  * [ ] Refresh the hosted Javadocs (update the web site to point https://javadocs.io)
 * [ ] Deliver 2.5.0 to Maven Central
 
 # Version 2.6
