@@ -26,7 +26,7 @@
   * [ ] Atom, GWT, JAXB, OData, Servlet extensions
 * [ ] Deliver 2.6 RC1 to Maven Central
 
-## GA (mid-January)
+## GA (end of January)
 * [ ] Upgrade documentation
 * [ ] Deliver 2.6.0 to Maven Central
 
