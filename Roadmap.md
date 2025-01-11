@@ -35,15 +35,17 @@
 # Version 2.7
 
 ## Objectives
-* Act as a bridge from version 2.6 to version 3.0
+* Bridge from version 2.6 to version 3.0
 * Embrace latest OAS innovations
 * Simplify user documentation
 
 ## Key results
-* Act as a bridge from version 2.6 to version 3.0
+* Bridge from version 2.6 to version 3.0
   * Remove features deprecated in 2.6
     * Edition GWT
     * Extensions Atom, GWT, JAXB, OData and Servlet
+  * Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * Retrofit as much as possible Restlet API changes from version 3.0
 * Embrace latest OAS innovations
   * OAS 3.1 support with dynamic code-first descriptions
     * Retrofit previous Swagger extension
@@ -65,7 +67,7 @@
   * Support deployments to Kubernetes with Istio and Knative
   * REST & Protobuf converter as alternative to gRPC
 * Embrace latest Java innovations
-  * Upgrade from Java 17 to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
   * GraalVM for reduced startup time
   * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
