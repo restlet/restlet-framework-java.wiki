@@ -13,7 +13,7 @@
 * [ ] Move examples to dedicated repository easier to clone for users
 * [ ] Refactoring unit tests to follow Maven organization (test in each module)
 
-## RC1 (midJanuary)
+## RC1 (mid-January)
 * [ ] Update version numbers in Engine class
 * [ ] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
