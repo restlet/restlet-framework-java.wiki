@@ -30,31 +30,44 @@
 * [ ] Upgrade documentation
 * [ ] Deliver 2.6.0 to Maven Central
 
+# Version 2.7
+
+## Objectives
+* Reboot user documentation
+* Embrace latest HTTP innovations
+* Act as a bridge from versions 2.6 to 3.0
+
+## Key results
+* Embrace latest HTTP innovations
+  * HTTP/2 and HTTP/3 support, server-side and client-side
+* Embrace latest OAS innovations
+  * Retrofit previous Swagger extension
+  * OAS 3.1 support with dynamic code-first descriptions
+  * Integrate with Swagger Cogegen to generate Restlet code
+* Remove features deprecated in 2.6
+  * GWT edition
+  * Extensions Atom, GWT, JAXB, OData and Servlet
+* Simplify user documentation
+  * Remove notion of edition for navigation
+
 # Version 3.0
 
 ## Objectives
 * Enable [MACH principles](https://machalliance.org/mach-principles)
-* Embrace latest innovations
-* Reboot user documentation
+* Embrace latest Java innovations
+* Reboot web site and documentation
 
 ## Key results
 * Enable [MACH architecture](https://macharchitecture.com/)
   * Embrace Microservices, API-first, Cloud-native, Headless
   * Support deployments to Kubernetes with Istio and Knative
-* Embrace latest HTTP innovations
-  * HTTP/2 and HTTP/3 support, server-side and client-side
+* Embrace latest web API innovations
   * REST & Protobuf converter as alternative to gRPC
 * Embrace latest Java innovations
-  * Upgrade from Java 17 to Java 21
+  * Upgrade from Java 17 to Java 25
   * GraalVM for reduced startup time
   * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
-* Embrace latest OAS innovations
-  * OAS 3.1 support with dynamic code-first descriptions
-  * Retrofit previous Swagger extension
 * Reboot user documentation
   * Brand new website
   * Further embrace GitHub for project management
-* Remove features deprecated in 2.6
-  * GWT edition
-  * Extensions Atom, GWT, JAXB, OData and Servlet
