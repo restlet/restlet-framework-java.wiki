@@ -23,7 +23,7 @@
 * [ ] Port changes on Qlik’s internal branch back to the OSS code base
 * [ ] Remove deprecated NIO, WebDAV, SDC, SIP support
 * [ ] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
-* [ ] Deprecate code for removal in V3.0
+* [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
   * [ ] Atom, GWT, JAXB, OData, Servlet extensions
 * [ ] Deliver 2.6 RC1 to Maven Central
