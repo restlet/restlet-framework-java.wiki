@@ -18,12 +18,12 @@
 * [ ] Upgrade to Spring 6.1 (Jakarta Servlet)
 * [ ] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
-* [ ] Port changes on Qlik’s internal branch back to the OSS code base
 * [ ] Remove deprecated NIO, WebDAV, SDC, SIP support
 * [ ] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
 * [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
   * [ ] Atom, GWT, JAXB, OData, Servlet extensions
+* [ ] Offer support for Multipart representations via Jetty
 * [ ] Deliver 2.6 RC1 to Maven Central
 
 ## GA (end of January)
@@ -38,6 +38,7 @@
     * Edition GWT
     * Extensions Atom, GWT, JAXB, OData and Servlet
   * Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * Port changes on Qlik’s internal branch back to the OSS code base
   * Retrofit as much as possible Restlet API changes from version 3.0
 * Embrace latest OAS innovations
   * OAS 3.1 support with dynamic code-first descriptions
