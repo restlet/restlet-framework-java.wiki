@@ -1,17 +1,15 @@
 # Version 2.6
 
-## Objectives
+## Objectives & Key Results
 * Ensure Long Term Support including key dependencies
+  * [ ] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * [ ] Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 2.12
 * Embrace latest HTTP innovations
+  * [ ] Support HTTP/2 and HTTP/3, server-side and client-side, via Jetty
+  * [ ] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
 * Facilitate maintenance and community contributions
-
-## Key Results
-* [ ] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-* [ ] Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 2.12
-* [ ] Support HTTP/2 and HTTP/3, server-side and client-side, via Jetty
-* [ ] Support multipart representations, server-side and client-side, via Jetty
-* [ ] Move examples to dedicated repository easier to clone for users
-* [ ] Refactoring unit tests to follow Maven organization (test in each module)
+  * [ ] Move examples to dedicated repository easier to clone for users
+  * [ ] Refactoring unit tests to follow Maven organization (test in each module)
 
 ## RC1 (mid-January)
 * [ ] Update version numbers in Engine class
@@ -34,12 +32,7 @@
 
 # Version 2.7
 
-## Objectives
-* Bridge from version 2.6 to version 3.0
-* Embrace latest OAS innovations
-* Simplify user documentation
-
-## Key results
+## Objectives & Key Results
 * Bridge from version 2.6 to version 3.0
   * Remove features deprecated in 2.6
     * Edition GWT
@@ -56,12 +49,7 @@
 
 # Version 3.0
 
-## Objectives
-* Enable [MACH principles](https://machalliance.org/mach-principles)
-* Embrace latest Java innovations
-* Reboot web site and documentation
-
-## Key results
+## Objectives & Key Results
 * Enable [MACH architecture](https://macharchitecture.com/)
   * Embrace Microservices, API-first, Cloud-native, Headless
   * Support deployments to Kubernetes with Istio and Knative
