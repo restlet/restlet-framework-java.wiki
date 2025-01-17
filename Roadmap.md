@@ -12,22 +12,25 @@
   * [ ] Move examples to dedicated repository easier to clone for users
   * [ ] Refactoring unit tests to follow Maven organization (test in each module)
 
-## RC1 (mid-January)
+## M11 (mid-January)
 * [ ] Update version numbers in Engine class
 * [x] Move from javax.* to jakarta.* packages
 * [x] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
 * [x] Upgrade to Spring 6.2 (Jakarta Servlet)
-* [x] Move from javax.* to jakarta.* packages
-* [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [x] Remove deprecated NIO, WebDAV, SDC, SIP support
 * [x] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
+* [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
+* [ ] Deliver 2.6 M1 to Maven Central
+
+## RC1 (end-January)
+* [ ] Update version numbers in Engine class
 * [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
   * [ ] Atom, GWT, JAXB, OData, Servlet extensions
 * [ ] Offer support for Multipart representations via Jetty
 * [ ] Deliver 2.6 RC1 to Maven Central
 
-## GA (end of January)
+## GA (February)
 * [ ] Upgrade documentation
 * [ ] Deliver 2.6.0 to Maven Central
 
