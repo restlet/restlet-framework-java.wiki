@@ -2,10 +2,11 @@
 
 ## Objectives & Key Results
 * Ensure Long Term Support including key dependencies
-  * [ ] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-  * [ ] Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.1 and GWT 2.12
+  * [x] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * [x] Upgrade to Jakarta EE 9, Jetty 12 and Spring 6.2
+  * [ ] Upgrade to GWT 2.12
 * Embrace latest HTTP innovations
-  * [ ] Support HTTP/2 and HTTP/3, server-side and client-side, via Jetty
+  * [x] Support HTTP/2 and HTTP/3, server-side and client-side, via Jetty
   * [ ] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
 * Facilitate maintenance and community contributions
   * [ ] Move examples to dedicated repository easier to clone for users
@@ -13,10 +14,10 @@
 
 ## RC1 (mid-January)
 * [ ] Update version numbers in Engine class
-* [ ] Move from javax.* to jakarta.* packages
-* [ ] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
-* [ ] Upgrade to Spring 6.1 (Jakarta Servlet)
-* [ ] Move from javax.* to jakarta.* packages
+* [x] Move from javax.* to jakarta.* packages
+* [x] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
+* [ ] Upgrade to Spring 6.2 (Jakarta Servlet)
+* [x] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [ ] Remove deprecated NIO, WebDAV, SDC, SIP support
 * [ ] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
