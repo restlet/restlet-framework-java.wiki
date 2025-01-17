@@ -12,17 +12,17 @@
   * [ ] Move examples to dedicated repository easier to clone for users
   * [ ] Refactoring unit tests to follow Maven organization (test in each module)
 
-## M1 (mid-January)
-* [ ] Update version numbers in Engine class
+## Milestone 1 (mid-January)
 * [x] Move from javax.* to jakarta.* packages
 * [x] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
 * [x] Upgrade to Spring 6.2 (Jakarta Servlet)
 * [x] Remove deprecated NIO, WebDAV, SDC, SIP support
 * [x] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
+* [ ] Update version numbers in Engine class
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [ ] Deliver 2.6 M1 to Maven Central
 
-## RC1 (end-January)
+## Release Candidate 1 (end-January)
 * [ ] Update version numbers in Engine class
 * [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
@@ -31,6 +31,7 @@
 * [ ] Deliver 2.6 RC1 to Maven Central
 
 ## GA (February)
+* [ ] Update version numbers in Engine class
 * [ ] Upgrade documentation
 * [ ] Deliver 2.6.0 to Maven Central
 
@@ -41,7 +42,8 @@
   * Remove features deprecated in 2.6
     * Edition GWT
     * Extensions Atom, GWT, JAXB, OData and Servlet
-  * Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+    * Consider upgrade to Java 21 if this facilitates the transition to Java 25 planned for RF V3.0
   * Port changes on Qlik’s internal branch back to the OSS code base
   * Retrofit as much as possible Restlet API changes from version 3.0
 * Embrace latest OAS innovations
