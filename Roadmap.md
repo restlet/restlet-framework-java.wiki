@@ -16,7 +16,7 @@
 * [ ] Update version numbers in Engine class
 * [x] Move from javax.* to jakarta.* packages
 * [x] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
-* [ ] Upgrade to Spring 6.2 (Jakarta Servlet)
+* [x] Upgrade to Spring 6.2 (Jakarta Servlet)
 * [x] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [ ] Remove deprecated NIO, WebDAV, SDC, SIP support
