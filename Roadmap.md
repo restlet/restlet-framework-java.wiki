@@ -19,8 +19,8 @@
 * [x] Upgrade to Spring 6.2 (Jakarta Servlet)
 * [x] Move from javax.* to jakarta.* packages
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
-* [ ] Remove deprecated NIO, WebDAV, SDC, SIP support
-* [ ] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
+* [x] Remove deprecated NIO, WebDAV, SDC, SIP support
+* [x] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
 * [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
   * [ ] Atom, GWT, JAXB, OData, Servlet extensions
