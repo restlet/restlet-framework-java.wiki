@@ -26,7 +26,7 @@
 * [ ] Update version numbers in Engine class
 * [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
-  * [ ] Atom, GWT, JAXB, OData, Servlet extensions
+  * [ ] Atom, Guice GWT, JAXB, OData, Servlet extensions
 * [ ] Offer support for Multipart representations via Jetty
 * [ ] Deliver 2.6 RC1 to Maven Central
 
