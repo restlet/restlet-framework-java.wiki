@@ -12,7 +12,7 @@
   * [ ] Move examples to dedicated repository easier to clone for users
   * [ ] Refactoring unit tests to follow Maven organization (test in each module)
 
-## Milestone 1 (mid-January)
+## Milestone 1 (end of January)
 * [x] Move from javax.* to jakarta.* packages
 * [x] Upgrade to Jetty 12 and rely on standalone core API only (see [this issue](https://github.com/restlet/restlet-framework-java/issues/1396))
 * [x] Upgrade to Spring 6.2 (Jakarta Servlet)
@@ -22,7 +22,7 @@
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [ ] Deliver 2.6 M1 to Maven Central
 
-## Release Candidate 1 (end-January)
+## Release Candidate 1 (early February)
 * [ ] Update version numbers in Engine class
 * [ ] Deprecate code for removal in V2.7
   * [ ] GWT edition
@@ -30,7 +30,7 @@
 * [ ] Offer support for Multipart representations via Jetty
 * [ ] Deliver 2.6 RC1 to Maven Central
 
-## GA (February)
+## GA (end of February)
 * [ ] Update version numbers in Engine class
 * [ ] Upgrade documentation
 * [ ] Deliver 2.6.0 to Maven Central
