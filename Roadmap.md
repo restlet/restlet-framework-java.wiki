@@ -18,15 +18,14 @@
 * [x] Upgrade to Spring 6.2 (Jakarta Servlet)
 * [x] Remove deprecated NIO, WebDAV, SDC, SIP support
 * [x] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
+* [x] Deprecate extensions for removal in V2.7/3.0 (Atom, Guice, GWT, JAXB, OData and Servlet)
 * [ ] Update version numbers in Engine class
 * [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [ ] Deliver 2.6 M1 to Maven Central
 
 ## Release Candidate 1 (early February)
+* [ ] Deprecate GWT edition for removal in V2.7/3.0
 * [ ] Update version numbers in Engine class
-* [ ] Deprecate code for removal in V2.7
-  * [ ] GWT edition
-  * [ ] Atom, Guice, GWT, JAXB, OData, Servlet extensions
 * [ ] Offer support for Multipart representations via Jetty
 * [ ] Deliver 2.6 RC1 to Maven Central
 
