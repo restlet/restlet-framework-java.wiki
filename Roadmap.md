@@ -39,8 +39,8 @@
 ## Objectives & Key Results
 * Bridge from version 2.6 to version 3.0
   * Remove features deprecated in 2.6
+    * Extensions Atom, Guice, GWT, JAXB, OData and Servlet
     * Edition GWT
-    * Extensions Atom, GWT, JAXB, OData and Servlet
   * Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
     * Consider upgrade to Java 21 if this facilitates the transition to Java 25 planned for RF V3.0
   * Port changes on Qlik’s internal branch back to the OSS code base
