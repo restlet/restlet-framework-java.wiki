@@ -27,6 +27,7 @@
 * [ ] Deprecate GWT edition for removal in V2.7/3.0
 * [ ] Update version numbers in Engine class
 * [ ] Offer support for Multipart representations via Jetty
+* [ ] Fix Chunked*Test cases
 * [ ] Deliver 2.6 RC1 to Maven Central
 
 ## GA (end of February)
