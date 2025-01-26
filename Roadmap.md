@@ -20,7 +20,7 @@
 * [x] Remove deprecated Apache FileUpload, GAE, Apache HTTP Client, OSGi and RDF extensions
 * [x] Deprecate extensions for removal in V2.7/3.0 (Atom, Guice, GWT, JAXB, OData and Servlet)
 * [ ] Update version numbers in Engine class
-* [ ] Upgrade to GWT 2.12 (Jakarta Servlet)
+* [x] Upgrade to GWT 2.12 (Jakarta Servlet)
 * [ ] Deliver 2.6 M1 to Maven Central
 
 ## Release Candidate 1 (early February)
