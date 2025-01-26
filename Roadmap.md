@@ -26,7 +26,7 @@
 * [ ] Deprecate GWT edition for removal in V2.7/3.0
 * [ ] Update version numbers in Engine class
 * [ ] Offer support for Multipart representations via Jetty
-* [ ] Fix Connectors*Test cases
+* [ ] Fix test cases based on Jetty connectors
 * [ ] Deliver 2.6 RC1 to Maven Central
 
 ## GA (end of February)
@@ -41,6 +41,7 @@
   * Remove features deprecated in 2.6
     * Extensions Atom, Guice, GWT, JAXB, OData and Servlet
     * Edition GWT
+    * Internal HTTP client and server to rely only on Jetty
   * Consider upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html) only if this helps the transition to Java 25 LTS planned for RF V3.0
   * Port changes on Qlik’s internal branch back to the OSS code base
   * Retrofit as much as possible Restlet API changes from version 3.0
