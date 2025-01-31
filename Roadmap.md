@@ -22,6 +22,9 @@
 ## GA (end of February)
 * [ ] Update version numbers in Engine class
 * [ ] Upgrade documentation
+  * default version: 2.5
+  * /downloads/current references the 2.5/2.6 versions
+  * /downloads/others allows to access to the 2.4 and others
 * [ ] Deliver 2.6.0 to Maven Central
 
 # Version 2.7
