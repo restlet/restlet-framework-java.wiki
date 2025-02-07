@@ -9,7 +9,7 @@
   * [ ] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
 * Facilitate maintenance and community contributions
   * [ ] Move examples to dedicated repository easier to clone for users
-  * [ ] Refactoring unit tests to follow Maven organization (test in each module)
+  * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
 ## Release Candidate 1 (early February)
 * [ ] Deprecate GWT edition for removal in V2.7/3.0
