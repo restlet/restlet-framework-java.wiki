@@ -12,6 +12,7 @@
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
 ## Release Candidate 1 (mid February)
+* [x] Move examples to dedicated repository easier to clone for users
 * [ ] Deprecate GWT edition for removal in V2.7/3.0
 * [ ] Deprecate internal HTTP client and server for removal in V2.7/3.0
 * [ ] Update version numbers in Engine class
