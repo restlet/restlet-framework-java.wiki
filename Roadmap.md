@@ -8,19 +8,24 @@
   * [x] Support HTTP/2 and HTTP/3, server-side and client-side, via Jetty
   * [ ] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
 * Facilitate maintenance and community contributions
-  * [ ] Move examples to dedicated repository easier to clone for users
+  * [x] Move examples to dedicated repository easier to clone for users
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
-## Release Candidate 1 (mid February)
+## Milestone 2 (end of February)
 * [x] Move examples to dedicated repository easier to clone for users
 * [x] Deprecate GWT edition for removal in V2.7/3.0
 * [ ] Deprecate internal HTTP client and server for removal in V2.7/3.0
-* [ ] Offer support for Multipart representations via Jetty
 * [ ] Fix test cases based on Jetty connectors
+* [ ] Update version numbers in Engine class
+* [ ] Deliver 2.6 M2 to Maven Central
+
+## Release Candidate 1 (mid March)
+* [ ] Stabilize Jetty connectors
+* [ ] Offer support for Multipart representations via Jetty
 * [ ] Update version numbers in Engine class
 * [ ] Deliver 2.6 RC1 to Maven Central
 
-## GA (end of February)
+## GA (end of March)
 * [ ] Update version numbers in Engine class
 * [ ] Upgrade documentation
   * default version: 2.6
