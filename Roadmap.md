@@ -15,7 +15,7 @@
 * [x] Move examples to dedicated repository easier to clone for users
 * [x] Deprecate GWT edition for removal in V2.7/3.0
 * [ ] Deprecate internal HTTP client and server for removal in V2.7/3.0
-* [ ] Fix test cases based on Jetty connectors
+* [x] Fix test cases based on Jetty connectors
 * [ ] Update version numbers in Engine class
 * [ ] Deliver 2.6 M2 to Maven Central
 
