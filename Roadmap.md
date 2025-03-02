@@ -11,18 +11,12 @@
   * [x] Move examples to dedicated repository easier to clone for users
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
-## Milestone 2 (end of February)
-* [x] Move examples to dedicated repository easier to clone for users
-* [x] Deprecate GWT edition for removal in V2.7/3.0
-* [x] Deprecate internal HTTP client and server for removal in V2.7/3.0
-* [x] Fix test cases based on Jetty connectors
-* [ ] Update version numbers in Engine class
-* [ ] Deliver 2.6 M2 to Maven Central
-
 ## Release Candidate 1 (mid March)
 * [ ] Stabilize Jetty connectors
 * [ ] Offer support for Multipart representations via Jetty
-* [ ] Update version numbers in Engine class
+* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
+* [ ] Update change log (version + date)
+
 * [ ] Deliver 2.6 RC1 to Maven Central
 
 ## GA (end of March)
