@@ -16,11 +16,11 @@
 * [ ] Offer support for Multipart representations via Jetty
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
-
 * [ ] Deliver 2.6 RC1 to Maven Central
 
 ## GA (end of March)
-* [ ] Update version numbers in Engine class
+* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
+* [ ] Update change log (version + date)
 * [ ] Upgrade documentation
   * default version: 2.6
   * /downloads/current references the 2.5/2.6 versions
