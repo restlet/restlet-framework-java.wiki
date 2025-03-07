@@ -12,7 +12,7 @@
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
 ## Release Candidate 1 (mid March)
-* [ ] Stabilize Jetty connectors (server: http 1.1, http 2.0, http 3.0; client)
+* [ ] Stabilize Jetty connectors (server/client; http 1.1, http 2.0, http 3.0; http/https)
 * [ ] Offer support for Multipart representations via Jetty
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
