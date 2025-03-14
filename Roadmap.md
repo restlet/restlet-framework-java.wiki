@@ -44,6 +44,7 @@
     * Retrofit previous Swagger extension
   * Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
     * Organize OSS contribution
+* Support HTTP 2.0 and 3.0 for Jetty servers
 * Simplify user documentation
   * Remove notion of edition for navigation
 
@@ -60,5 +61,5 @@
   * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
 * Reboot web site and documentation
-  * Brand new website on https://restlet.org
+  * Brand new website and documentation
   * Further embrace GitHub for project management
