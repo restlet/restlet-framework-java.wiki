@@ -5,7 +5,7 @@
   * [x] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
   * [x] Upgrade to Jakarta EE 9, Jetty 12, Spring 6.2 and GWT 2.12
 * Embrace latest HTTP innovations
-  * [x] Support HTTP/2 and HTTP/3, server-side and client-side, via Jetty
+  * [x] Support HTTP/2 and HTTP/3 client-side, via Jetty
   * [ ] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
 * Facilitate maintenance and community contributions
   * [x] Move examples to dedicated repository easier to clone for users
