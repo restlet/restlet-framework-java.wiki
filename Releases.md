@@ -1,5 +1,9 @@
-| Version  | Requirements | Maven Group IDs | Repository | Build | 
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| 2.4  | Java 1.8, Java EE / Servlet 3.1, Jetty 9.4, GWT 2.11 | org.restlet, org.restlet.gwt  | Restlet Maven | Ant | 
-| 2.5  | Java 1.8, Java EE / Servlet 3.1, Jetty 9.4, GWT 2.11 | org.restlet, org.restlet.gwt  | Maven Central | Maven | 
-| 2.6  | Java 17, Jakarta / Servlet 5.0, Jetty 12.0, GWT 2.12 | org.restlet, org.restlet.gwt | Maven Central | Maven |
+| Version  | Requirements | EOL | Maven Group IDs | Repository | Build | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 2.4  | Java 1.8 LTS, Java EE / Servlet 3.1, Jetty 9.4, GWT 2.11 | March 2022 | org.restlet, org.restlet.gwt  | Restlet Maven | Ant | 
+| 2.5  | Java 1.8 LTS, Java EE / Servlet 3.1, Jetty 9.4, GWT 2.11 | March 2022 | org.restlet, org.restlet.gwt  | Maven Central | Maven | 
+| 2.6  | Java 17 LTS, JakartaEE / Servlet 5.0, Jetty 12.0, GWT 2.12 | September 2026 | org.restlet, org.restlet.gwt | Maven Central | Maven |
+| 2.7 * | Java 21 LTS, Jetty 12.0 | September 2028 | org.restlet | Maven Central | Maven |
+| 3.0 * | Java 25 LTS, Jetty 12.0 | September 2030 | org.restlet | Maven Central | Maven |
+
+\* Upcoming release
