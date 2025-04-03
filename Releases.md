@@ -6,4 +6,4 @@
 | 2.7 * | Java 21 LTS, GraalVM, Jetty 12.0 | September 2028 | org.restlet | Maven Central | Maven |
 | 3.0 * | Java 25 LTS, GraalVM, Jetty 12.0 | September 2030 | org.restlet | Maven Central | Maven |
 
-\* Upcoming release
+\* Future release
