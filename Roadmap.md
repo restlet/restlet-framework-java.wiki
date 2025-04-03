@@ -36,8 +36,9 @@
     * Extensions Atom, Guice, GWT, JAXB, OData and Servlet
     * Edition GWT
     * Internal HTTP client and server to rely only on Jetty
+  * Modernize the code base using latest Java language features
+  * Increase the unit test coverage
   * Consider upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html) only if this helps the transition to Java 25 LTS planned for RF V3.0
-  * Port changes on Qlik’s internal branch back to the OSS code base
   * Retrofit as much as possible Restlet API changes from version 3.0
 * Embrace latest OAS innovations
   * OAS 3.1 support with dynamic code-first descriptions
