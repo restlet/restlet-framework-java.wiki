@@ -11,7 +11,7 @@
   * [x] Move examples to dedicated repository easier to clone for users
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
-## Release Candidate 1 (end of March)
+## Release Candidate 1 (early April)
 * [x] Offer support for multipart form data via Jetty for HTML file uploads
 * [ ] Stabilize Jetty connectors (server/client; http 1.1, http 2.0, http 3.0; http/https)
 * [ ] Support HTTP 2.0 and 3.0 for Jetty servers
@@ -19,7 +19,7 @@
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.6 RC1 to Maven Central
 
-## GA (April)
+## GA (end of April)
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
 * [ ] Transition website from restlet.talend.com to restlet.org
