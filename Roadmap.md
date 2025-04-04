@@ -5,7 +5,7 @@
   * [x] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
   * [x] Upgrade to Jakarta EE 9, Jetty 12, Spring 6.2 and GWT 2.12
 * Embrace latest HTTP innovations
-  * [x] Support HTTP/2 and HTTP/3 client-side, via Jetty
+  * [x] Support HTTP/2 and HTTP/3 via Jetty
   * [x] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
 * Facilitate maintenance and community contributions
   * [x] Move examples to dedicated repository easier to clone for users
@@ -14,6 +14,7 @@
 ## Release Candidate 1 (end of March)
 * [x] Offer support for multipart form data via Jetty for HTML file uploads
 * [ ] Stabilize Jetty connectors (server/client; http 1.1, http 2.0, http 3.0; http/https)
+* [ ] Support HTTP 2.0 and 3.0 for Jetty servers
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.6 RC1 to Maven Central
@@ -45,7 +46,6 @@
     * Retrofit previous Swagger extension
   * Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
     * Organize OSS contribution
-* Support HTTP 2.0 and 3.0 for Jetty servers
 * Simplify user documentation
   * Remove notion of edition for navigation
 
