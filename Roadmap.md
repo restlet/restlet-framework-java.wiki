@@ -13,8 +13,9 @@
 
 ## Release Candidate 1 (early April)
 * [x] Offer support for multipart form data via Jetty for HTML file uploads
-* [ ] Stabilize Jetty connectors (server/client; http 1.1, http 2.0, http 3.0; http/https)
-* [ ] Support HTTP 2.0 and 3.0 for Jetty servers
+* [x] Support HTTP 2.0 for Jetty servers
+* [ ] Support HTTP 3.0 for Jetty servers
+* [ ] Stabilize Jetty connectors (server/client; HTTP 1.1, HTTP 2.0, HTTP 3.0; HTTP/HTTPS)
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.6 RC1 to Maven Central
