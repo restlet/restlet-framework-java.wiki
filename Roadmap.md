@@ -11,15 +11,7 @@
   * [x] Move examples to dedicated repository easier to clone for users
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
-## Release Candidate 1 (early April)
-* [x] Offer support for multipart form data via Jetty for HTML file uploads
-* [x] Support HTTP 2.0 for Jetty servers
-* [ ] Support HTTP 3.0 for Jetty servers
-* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
-* [ ] Update change log (version + date)
-* [ ] Deliver 2.6 RC1 to Maven Central
-
-## GA (end of April)
+## GA (end of May)
 * [ ] Stabilize Jetty connectors (server/client; HTTP 1.1, HTTP 2.0, HTTP 3.0, HTTP/HTTPS)
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
