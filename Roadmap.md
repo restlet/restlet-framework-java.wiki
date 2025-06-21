@@ -12,10 +12,9 @@
   * [x] Refactoring unit tests to follow Maven organization (test in each module)
 
 ## GA (end of June)
-* [ ] Stabilize Jetty connectors (server/client; HTTP 1.1, HTTP 2.0, HTTP 3.0, HTTP/HTTPS)
+* [x] Stabilize Jetty connectors (server/client; HTTP 1.1, HTTP 2.0, HTTP 3.0, HTTP/HTTPS)
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
-* [ ] Transition website from restlet.talend.com to restlet.org
 * [ ] Upgrade documentation
   * default version: 2.6
   * /downloads/current references the 2.5/2.6 versions
@@ -27,9 +26,9 @@
 ## Objectives & Key Results
 * Bridge from version 2.6 to version 3.0
   * Remove features deprecated in 2.6
-    * Extensions Atom, Guice, GWT, JAXB, OData and Servlet
-    * Edition GWT
-    * Internal HTTP client and server to rely only on Jetty
+    * [x] Extensions Atom, Guice, GWT, JAXB, OData and Servlet
+    * [x] Edition GWT
+    * [x] Internal HTTP client and server to rely only on Jetty
   * Modernize the code base using latest Java language features
   * Increase the unit test coverage
   * Consider upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html) only if this helps the transition to Java 25 LTS planned for RF V3.0
@@ -42,16 +41,9 @@
 * Simplify user documentation
   * Remove notion of edition for navigation
 
-## 2.7.0 Milestone 1 (June)
-* [x] Drop extensions Atom, Guice, GWT, JAXB, OData
-* [x] Drop edition GWT
-* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
-* [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0-m1 to Maven Central
-
 ## 2.7.0 Milestone 2 (June)
-* [ ] Drop extension Servlet (referenced in Spring extension)
-* [ ] Drop internal Client and Server
+* [x] Drop extension Servlet (referenced in Spring extension)
+* [x] Drop internal Client and Server
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m1 to Maven Central
@@ -69,5 +61,6 @@
   * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
 * Reboot web site and documentation
+  * Transition website from restlet.talend.com to restlet.org
   * Brand new website and documentation
   * Further embrace GitHub for project management
