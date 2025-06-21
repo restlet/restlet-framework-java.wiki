@@ -42,14 +42,19 @@
 * Simplify user documentation
   * Remove notion of edition for navigation
 
-## 2.7.0 Milestone 1 (end of June)
+## 2.7.0 Milestone 1 (June)
 * [x] Drop extensions Atom, Guice, GWT, JAXB, OData
 * [x] Drop edition GWT
-* [] Drop extension Servlet
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m1 to Maven Central
 
+## 2.7.0 Milestone 2 (June)
+* [ ] Drop extension Servlet (referenced in Spring extension)
+* [ ] Drop internal Client and Server
+* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
+* [ ] Update change log (version + date)
+* [ ] Deliver 2.7.0-m1 to Maven Central
 
 # Version 3.0
 
