@@ -46,7 +46,7 @@
 * [x] Drop internal Client and Server
 * [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
 * [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0-m1 to Maven Central
+* [ ] Deliver 2.7.0-m2 to Maven Central
 
 # Version 3.0
 
