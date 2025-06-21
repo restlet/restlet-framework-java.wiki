@@ -44,7 +44,7 @@
 ## 2.7.0 Milestone 2 (June)
 * [x] Drop extension Servlet (referenced in Spring extension)
 * [x] Drop internal Client and Server
-* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
+* [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m2 to Maven Central
 
