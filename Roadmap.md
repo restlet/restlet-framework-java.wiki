@@ -1,26 +1,3 @@
-# Version 2.6
-
-## Objectives & Key Results
-* Ensure Long Term Support including key dependencies
-  * [x] Upgrade to [Java 17 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-  * [x] Upgrade to Jakarta EE 9, Jetty 12, Spring 6.2 and GWT 2.12
-* Embrace latest HTTP innovations
-  * [x] Support HTTP/2 and HTTP/3 via Jetty
-  * [x] Support RFC 7578 for multipart representations, server-side and client-side, via Jetty
-* Facilitate maintenance and community contributions
-  * [x] Move examples to dedicated repository easier to clone for users
-  * [x] Refactoring unit tests to follow Maven organization (test in each module)
-
-## GA (end of June)
-* [x] Stabilize Jetty connectors (server/client; HTTP 1.1, HTTP 2.0, HTTP 3.0, HTTP/HTTPS)
-* [ ] Update version numbers in Engine class (org.restlet.java & org.restlet.gwt)
-* [ ] Update change log (version + date)
-* [ ] Upgrade documentation
-  * default version: 2.6
-  * /downloads/current references the 2.5/2.6 versions
-  * /downloads/others allows to access to the 2.4 and others
-* [ ] Deliver 2.6.0 to Maven Central
-
 # Version 2.7
 
 ## Objectives & Key Results
