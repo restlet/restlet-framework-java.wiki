@@ -2,7 +2,7 @@
 
 ## Objectives & Key Results
 * Bridge from version 2.6 to version 3.0
-  * Remove features deprecated in 2.6
+  * [x] Remove features deprecated in 2.6
     * [x] Extensions Atom, Guice, GWT, JAXB, OData and Servlet
     * [x] Edition GWT
     * [x] Internal HTTP client and server to rely only on Jetty
