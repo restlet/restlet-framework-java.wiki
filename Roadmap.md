@@ -18,12 +18,11 @@
 * Simplify user documentation
   * Remove notion of edition for navigation
 
-## 2.7.0 Milestone 2 (June)
-* [x] Drop extension Servlet (referenced in Spring extension)
-* [x] Drop internal Client and Server
+## 2.7.0 Milestone 3 (August)
+* [ ] TBD
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0-m2 to Maven Central
+* [ ] Deliver 2.7.0-m3 to Maven Central
 
 # Version 3.0
 
