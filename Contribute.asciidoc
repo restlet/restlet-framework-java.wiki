@@ -13,7 +13,7 @@ If you found a bug and fixed it locally, or if you developed an enhancement that
 * Verify that your local Git repository builds and passes all the JUnit tests
 * Consider writing additional unit tests covering your contribution
 * Create a pull request on GitHub based on http://help.github.com/send-pull-requests/[those instructions]
-* Once your patch is accepted, a signed https://restlet.talend.com/assets/contributions/Restlet-Joint_Copyright_Assignment-General.pdf[Joint Copyright Assignment (JCA)] will be required
+* Once your patch is accepted, a signed https://restlet.talend.com/contributions/Restlet-Joint_Copyright_Assignment-General.pdf[Joint Copyright Assignment (JCA)] will be required
 
 
 # Note
