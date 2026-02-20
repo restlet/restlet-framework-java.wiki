@@ -16,7 +16,7 @@
   * [ ] Remove notion of edition for navigation
 
 ## 2.7.0 Milestone 3 (March '26)
-* [ ] OAS 3 extension
+* [ ] OAS 3.1 extension
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m3 to Maven Central
