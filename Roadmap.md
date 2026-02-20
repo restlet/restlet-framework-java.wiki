@@ -1,28 +1,32 @@
 # Version 2.7
 
 ## Objectives & Key Results
-* Bridge from version 2.6 to version 3.0
+* Reduce and modernize scope towards 3.0
   * [x] Remove features deprecated in 2.6
     * [x] Extensions Atom, Guice, GWT, JAXB, OData and Servlet
     * [x] Edition GWT
     * [x] Internal HTTP client and server to rely only on Jetty
   * [ ] Modernize the code base using latest Java language features
-    * [ ] Increase the unit test coverage
     * [x] Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+    * [ ] Increase the unit test coverage
   * Retrofit as much as possible Restlet API changes from version 3.0
-* Embrace latest OAS innovations
+* [ ] Embrace latest OAS innovations
   * OAS 3.1 support with dynamic code-first descriptions
     * Retrofit previous Swagger extension
   * Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
     * Organize OSS contribution
-* Simplify user documentation
-  * Remove notion of edition for navigation
+* [ ] Simplify user documentation
+  * [ ] Remove notion of edition for navigation
 
-## 2.7.0 Milestone 3 (August)
-* [ ] TBD
+## 2.7.0 Milestone 3 (March '26)
+* [ ] OAS 3 extension
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m3 to Maven Central
+
+# Version 2.8
+* Bridge from version 2.7 to version 3.0
+* Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
 
 # Version 3.0
 
@@ -32,7 +36,6 @@
   * Support deployments to Kubernetes with Istio and Knative
   * REST & Protobuf converter as alternative to gRPC
 * Embrace latest Java innovations
-  * Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
   * GraalVM for reduced startup time
   * Virtual threads for improved scalability
   * HTTPS virtual hosting via SNI
