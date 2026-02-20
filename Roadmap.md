@@ -1,7 +1,7 @@
 # Version 2.7
 
 ## Objectives & Key Results
-* Reduce and modernize scope towards 3.0
+* Reduce scope and modernize towards version 3.0
   * [x] Remove features deprecated in 2.6
     * [x] Extensions Atom, Guice, GWT, JAXB, OData and Servlet
     * [x] Edition GWT
@@ -9,12 +9,9 @@
   * [ ] Modernize the code base using latest Java language features
     * [x] Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
     * [ ] Increase the unit test coverage
-  * Retrofit as much as possible Restlet API changes from version 3.0
 * [ ] Embrace latest OAS innovations
-  * OAS 3.1 support with dynamic code-first descriptions
-    * Retrofit previous Swagger extension
-  * Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
-    * Organize OSS contribution
+  * [ ] OAS 3.1 support with dynamic code-first descriptions
+  * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
 
@@ -24,17 +21,23 @@
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m3 to Maven Central
 
+## 2.7.0 Release Candidate 1 (June '26)
+* [ ] OAS 3 extension
+* [ ] Update version numbers in Engine class
+* [ ] Update change log (version + date)
+* [ ] Deliver 2.7.0-m3 to Maven Central
+
 # Version 2.8
 * Bridge from version 2.7 to version 3.0
+  * Retrofit as much as possible Restlet API changes from version 3.0
 * Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
 
 # Version 3.0
 
 ## Objectives & Key Results
-* Enable [MACH architecture](https://macharchitecture.com/)
-  * Embrace Microservices, API-first, Cloud-native, Headless
-  * Support deployments to Kubernetes with Istio and Knative
-  * REST & Protobuf converter as alternative to gRPC
+* Embrace latest API innovations
+  * Asynchronous APIs, incl. Webhooks
+  * Enable AI use cases via MCP, A2A, etc.
 * Embrace latest Java innovations
   * GraalVM for reduced startup time
   * Virtual threads for improved scalability
