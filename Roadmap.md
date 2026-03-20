@@ -22,7 +22,10 @@
 * [ ] Deliver 2.7.0-m3 to Maven Central
 
 ## 2.7.0 Release Candidate 1 (June '26)
-* [ ] OAS 3 extension
+* [ ] Simplify user documentation
+  * [ ] Remove notion of edition for navigation
+* [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
+* [ ] Increase the unit test coverage
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m3 to Maven Central
