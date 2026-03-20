@@ -28,7 +28,7 @@
 * [ ] Increase the unit test coverage
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0-m3 to Maven Central
+* [ ] Deliver 2.7.0-rc1 to Maven Central
 
 # Version 2.8
 * Bridge from version 2.7 to version 3.0
