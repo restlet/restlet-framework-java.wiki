@@ -10,13 +10,13 @@
     * [x] Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
     * [ ] Increase the unit test coverage
 * [ ] Embrace latest OAS innovations
-  * [ ] OAS 3.1 support with dynamic code-first descriptions
+  * [x] OAS 3.1 support with dynamic code-first descriptions
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
 
 ## 2.7.0 Milestone 3 (March '26)
-* [ ] OAS 3.1 extension
+* [x] OAS 3.1 extension
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-m3 to Maven Central
