@@ -15,7 +15,7 @@
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
 
-## 2.7.0 Milestone 3 (March '26)
+## 2.7.0 Milestone 3 (May '26)
 * [x] OAS 3.1 extension
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
