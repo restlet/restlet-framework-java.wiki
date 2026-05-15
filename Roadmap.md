@@ -24,16 +24,16 @@
 ## 2.7.0 Release Candidate 1 (June '26)
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
-* [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Increase the unit test coverage
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-rc1 to Maven Central
 
 # Version 2.8
-* Bridge from version 2.7 to version 3.0
+* [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
+* [ ] Bridge from version 2.7 to version 3.0
   * Retrofit as much as possible Restlet API changes from version 3.0
-* Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+* [ ] Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
 
 # Version 3.0
 
