@@ -41,6 +41,7 @@
 * Embrace latest API innovations
   * Asynchronous APIs, incl. Webhooks
   * Enable AI use cases via MCP, A2A, etc.
+  * Explore moving from Jetty to Netty
 * Embrace latest Java innovations
   * GraalVM for reduced startup time
   * Virtual threads for improved scalability
