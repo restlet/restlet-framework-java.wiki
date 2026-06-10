@@ -15,9 +15,9 @@
 
 ## 2.7.0 Milestone 3 (May '26)
 * [x] OAS 3.1 extension
-* [ ] Update version numbers in Engine class
-* [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0-m3 to Maven Central
+* [x] Update version numbers in Engine class
+* [x] Update change log (version + date)
+* [x] Deliver 2.7.0-m3 to Maven Central
 
 ## 2.7.0 Release Candidate 1 (June '26)
 * [ ] Simplify user documentation
