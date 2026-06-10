@@ -20,6 +20,7 @@
 * [x] Deliver 2.7.0-m3 to Maven Central
 
 ## 2.7.0 Release Candidate 1 (June '26)
+* [ ] Fix security alerts
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
 * [ ] Increase the unit test coverage
