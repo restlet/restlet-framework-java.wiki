@@ -23,7 +23,7 @@
 * [ ] Fix security alerts
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
-* [ ] Increase the unit test coverage
+* [ ] Increase the unit test coverage (60% minimum)
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-rc1 to Maven Central
