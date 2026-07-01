@@ -28,17 +28,20 @@
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0-rc1 to Maven Central
 
-# Version 2.8
-* [ ] Embrace latest API innovations
-  * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
+# Version 3.0
+* [ ] Embrace latest web API innovations
+  * [ ] Transition HTTP connectivity from Jetty to Netty
   * [ ] Asynchronous APIs, incl. Webhooks
   * [ ] Enable AI use cases via MCP, A2A, etc.
-  * [ ] Explore moving from Jetty to Netty
+  * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Embrace latest Java innovations
   * [ ] Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-  * [ ] GraalVM for reduced startup time
+  * [ ] GraalVM for reduced startup time (provide reflection configuration)
   * [ ] Virtual threads for improved scalability
   * [ ] HTTPS virtual hosting via SNI
+* [ ] Evolve Restlet API
+  * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
+  * [ ] Limit reliance on dynamic class loader to facilitate native compilation
 * [ ] Reboot web site and documentation
   * [ ] Transition website from restlet.talend.com to restlet.org
   * [ ] Brand new website and documentation
