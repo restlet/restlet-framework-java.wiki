@@ -31,6 +31,7 @@
 # Version 3.0
 * [ ] Embrace latest web API innovations
   * [ ] Transition HTTP connectivity from Jetty to Netty
+  * [ ] Add support for HTTP QUERY method and OAS 3.2
   * [ ] Asynchronous APIs, incl. Webhooks
   * [ ] Enable AI use cases via MCP, A2A, etc.
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
