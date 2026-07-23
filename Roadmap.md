@@ -19,14 +19,14 @@
 * [x] Update change log (version + date)
 * [x] Deliver 2.7.0-m3 to Maven Central
 
-## 2.7.0 Release Candidate 1 (June '26)
-* [ ] Fix security alerts
+## 2.7.0 Release Candidate 1 (July '26)
+* [x] Fix security alerts
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
-* [ ] Increase the unit test coverage (60% minimum)
-* [ ] Update version numbers in Engine class
-* [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0-rc1 to Maven Central
+* [x] Increase the unit test coverage (60% minimum  - 80%)
+* [x] Update version numbers in Engine class
+* [x] Update change log (version + date)
+* [x] Deliver 2.7.0-rc1 to Maven Central
 
 # Version 3.0
 * [ ] Embrace latest web API innovations
