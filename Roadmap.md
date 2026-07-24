@@ -5,19 +5,13 @@
   * [x] Extensions Atom, Guice, GWT, JAXB, OData and Servlet
   * [x] Edition GWT
   * [x] Internal HTTP client and server to rely only on Jetty
-* [ ] Modernize the code base using latest Java language features
+* [x] Modernize the code base using latest Java language features
   * [x] Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-  * [ ] Increase the unit test coverage
+  * [x] Increase the unit test coverage
 * [x] Embrace latest OAS innovations
   * [x] OAS 3.1 support with dynamic code-first descriptions
 * [ ] Simplify user documentation
   * [ ] Remove notion of edition for navigation
-
-## 2.7.0 Milestone 3 (May '26)
-* [x] OAS 3.1 extension
-* [x] Update version numbers in Engine class
-* [x] Update change log (version + date)
-* [x] Deliver 2.7.0-m3 to Maven Central
 
 ## 2.7.0 Release Candidate 1 (July '26)
 * [x] Fix security alerts
