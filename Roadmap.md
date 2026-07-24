@@ -15,12 +15,18 @@
 
 ## 2.7.0 Release Candidate 1 (July '26)
 * [x] Fix security alerts
-* [ ] Simplify user documentation
-  * [ ] Remove notion of edition for navigation
 * [x] Increase the unit test coverage (60% minimum  - 80%)
 * [x] Update version numbers in Engine class
 * [x] Update change log (version + date)
 * [x] Deliver 2.7.0-rc1 to Maven Central
+
+## 2.7.0 GA (August '26)
+* [ ] Simplify user documentation
+  * [ ] Purge pages for extensions removed
+  * [ ] Purge pages for editions removed
+* [ ] Update version numbers in Engine class
+* [ ] Update change log (version + date)
+* [ ] Deliver 2.7.0 to Maven Central
 
 # Version 3.0
 * [ ] Embrace latest web API innovations
