@@ -10,8 +10,8 @@
   * [x] Increase the unit test coverage
 * [x] Embrace latest OAS innovations
   * [x] OAS 3.1 support with dynamic code-first descriptions
-* [ ] Simplify user documentation
-  * [ ] Remove notion of edition for navigation
+* [x] Simplify user documentation
+  * [x] Remove notion of edition for navigation
 
 ## 2.7.0 Release Candidate 1 (July '26)
 * [x] Fix security alerts
@@ -21,9 +21,9 @@
 * [x] Deliver 2.7.0-rc1 to Maven Central
 
 ## 2.7.0 GA (August '26)
-* [ ] Simplify user documentation
-  * [ ] Purge pages for extensions removed
-  * [ ] Purge pages for editions removed
+* [x] Simplify user documentation
+  * [x] Purge pages for extensions removed
+  * [x] Purge pages for editions removed
 * [ ] Update version numbers in Engine class
 * [ ] Update change log (version + date)
 * [ ] Deliver 2.7.0 to Maven Central
