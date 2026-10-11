@@ -3,7 +3,6 @@
   * [ ] Transition HTTP connectivity from Jetty to Netty
   * [ ] Add support for HTTP QUERY method and OAS 3.2
   * [ ] Asynchronous APIs, incl. Webhooks
-  * [ ] Enable AI use cases via MCP
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Embrace latest Java innovations
   * [ ] Jackson 3.0 upgrade, aligned with Spring Framework
@@ -13,6 +12,7 @@
   * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
 * [ ] Optimize for AI and cloud native
+  * [ ] Enable AI use cases via MCP
   * [ ] Support OpenTelemetry
   * [ ] GraalVM for reduced startup time (provide reflection configuration)
 * [ ] Reboot web site and documentation
