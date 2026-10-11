@@ -1,26 +1,3 @@
-# Version 2.7
-
-## Objectives & Key Results
-* [x] Remove features deprecated in 2.6
-  * [x] Extensions Atom, Guice, GWT, JAXB, OData and Servlet
-  * [x] Edition GWT
-  * [x] Internal HTTP client and server to rely only on Jetty
-* [x] Modernize the code base using latest Java language features
-  * [x] Upgrade to [Java 21 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
-  * [x] Increase the unit test coverage
-* [x] Embrace latest OAS innovations
-  * [x] OAS 3.1 support with dynamic code-first descriptions
-* [x] Simplify user documentation
-  * [x] Remove notion of edition for navigation
-
-## 2.7.0 GA (August '26)
-* [x] Simplify user documentation
-  * [x] Purge pages for extensions removed
-  * [x] Purge pages for editions removed
-* [ ] Update version numbers in Engine class
-* [ ] Update change log (version + date)
-* [ ] Deliver 2.7.0 to Maven Central
-
 # Version 3.0
 * [ ] Embrace latest web API innovations
   * [ ] Transition HTTP connectivity from Jetty to Netty
@@ -40,3 +17,7 @@
   * [ ] Transition website from restlet.talend.com to restlet.org
   * [ ] Brand new website and documentation
   * [ ] Further embrace GitHub for project management
+
+## 3.0 Milestone 1
+* [ ] Upgrade Jackson to version 3.0
+* [ ] ...
