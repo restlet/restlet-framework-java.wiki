@@ -1,5 +1,5 @@
 | Version  | Requirements | Release | EOL | Java EOL | Maven Group IDs |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 2.6 | Java 17 LTS, Jakarta EE / Servlet 6.0, Jetty 12.0, GWT 2.12 | June 2025 | Dec. 2026 | Sept. 2026 | org.restlet, org.restlet.gwt |
 | 2.7 | Java 21 LTS, Jetty 12.1 | September 2026 | Dec. 2027 | Sept. 2028 | org.restlet |
 | 3.0 * | Java 21 LTS, Netty 4.2 | 2027 * | Dec. 2028 | Sept. 2028 | org.restlet |
