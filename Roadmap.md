@@ -6,8 +6,6 @@
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Embrace latest Java innovations
   * [ ] Jackson 3.0 upgrade, aligned with Spring Framework
-  * [ ] Virtual threads for improved scalability
-  * [ ] HTTPS virtual hosting via SNI
 * [ ] Evolve Restlet API
   * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
@@ -23,3 +21,8 @@
 ## 3.0 Milestone 1
 * [ ] Upgrade Jackson to version 3.0
 * [ ] ...
+
+# Version 3.1
+* [ ] Upgrade Java to version 25 LTS
+* [ ] Virtual threads for improved scalability
+* [ ] HTTPS virtual hosting via SNI
