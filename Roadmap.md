@@ -13,13 +13,6 @@
 * [x] Simplify user documentation
   * [x] Remove notion of edition for navigation
 
-## 2.7.0 Release Candidate 1 (July '26)
-* [x] Fix security alerts
-* [x] Increase the unit test coverage (60% minimum  - 80%)
-* [x] Update version numbers in Engine class
-* [x] Update change log (version + date)
-* [x] Deliver 2.7.0-rc1 to Maven Central
-
 ## 2.7.0 GA (August '26)
 * [x] Simplify user documentation
   * [x] Purge pages for extensions removed
