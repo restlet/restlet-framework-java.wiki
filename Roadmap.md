@@ -7,12 +7,14 @@
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Embrace latest Java innovations
   * [ ] Jackson 3.0 upgrade, aligned with Spring Framework
-  * [ ] GraalVM for reduced startup time (provide reflection configuration)
   * [ ] Virtual threads for improved scalability
   * [ ] HTTPS virtual hosting via SNI
 * [ ] Evolve Restlet API
   * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
+* [ ] Optimize for AI and cloud native
+  * [ ] Support OpenTelemetry
+  * [ ] GraalVM for reduced startup time (provide reflection configuration)
 * [ ] Reboot web site and documentation
   * [ ] Transition website from restlet.talend.com to restlet.org
   * [ ] Brand new website and documentation
