@@ -3,10 +3,10 @@
   * [ ] Transition HTTP connectivity from Jetty to Netty
   * [ ] Add support for HTTP QUERY method and OAS 3.2
   * [ ] Asynchronous APIs, incl. Webhooks
-  * [ ] Enable AI use cases via MCP, A2A, etc.
+  * [ ] Enable AI use cases via MCP
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Embrace latest Java innovations
-  * [ ] Upgrade to [Java 25 LTS](https://www.oracle.com/java/technologies/java-se-support-roadmap.html)
+  * [ ] Jackson 3.0
   * [ ] GraalVM for reduced startup time (provide reflection configuration)
   * [ ] Virtual threads for improved scalability
   * [ ] HTTPS virtual hosting via SNI
