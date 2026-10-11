@@ -8,5 +8,6 @@ Welcome to the Restlet Framework wiki!
 * [Contribute](wiki/Contribute)
 
 ### Misc
-* [ValidatorService](wiki/Specifications-of-ValidatorService)
+* [OpenAPI 3.1 retrofit](wiki/OAS-3.1-retrofit)
+* [Validator service](wiki/Specifications-of-ValidatorService)
 * [XEE security enhancements](wiki/XEE-security-enhancements)
