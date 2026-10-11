@@ -6,7 +6,7 @@
   * [ ] Enable AI use cases via MCP
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [ ] Embrace latest Java innovations
-  * [ ] Jackson 3.0
+  * [ ] Jackson 3.0 upgrade, aligned with Spring Framework
   * [ ] GraalVM for reduced startup time (provide reflection configuration)
   * [ ] Virtual threads for improved scalability
   * [ ] HTTPS virtual hosting via SNI
