@@ -1,11 +1,12 @@
 # Version 3.0
 * [ ] Embrace latest web API innovations
   * [x] Transition HTTP connectivity from Jetty to Netty
-  * [ ] Add support for HTTP QUERY method and OAS 3.2
+  * [ ] Add support for HTTP QUERY method
   * [ ] Add support for Server-Sent Events
   * [ ] Add support for WebSocket
   * [ ] Asynchronous APIs, incl. Webhooks
   * [ ] HTTPS virtual hosting via SNI
+  * [ ] Add support for OpenAPI Specc 3.2
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
 * [x] Embrace latest Java innovations
   * [x] Upgrade Java to version 25 LTS
