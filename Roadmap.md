@@ -23,11 +23,13 @@
   * [ ] Brand new website and documentation
   * [ ] Further embrace GitHub for project management
 
-## 3.0 Milestone 2
-* [ ] Upgrade Java to version 25 LTS
-* [ ] Virtual threads for improved scalability
-* [ ] Jackson 3.0 upgrade, aligned with Spring Framework
-* [ ] Transition HTTP connectivity from Jetty to Netty
-* [ ] Add support for Server-Sent Events
-* [ ] Add support for WebSocket
+## 3.0 Milestone 2 (in progress)
+* [x] Upgrade Java to version 25 LTS
+* [x] Virtual threads for improved scalability
+* [x] Jackson 3.0 upgrade, aligned with Spring Framework
+* [x] Transition HTTP connectivity from Jetty to Netty
+* [x] Add support for Server-Sent Events
+* [x] Add support for WebSocket
+* [ ] Add support for gRPC
+* [ ] Add support for Smithy
 * [ ] ...
