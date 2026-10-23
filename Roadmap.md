@@ -30,6 +30,7 @@
 * [x] Transition HTTP connectivity from Jetty to Netty
 * [x] Add support for Server-Sent Events
 * [x] Add support for WebSocket
+* [ ] Add support for MCP
 * [ ] Add support for gRPC
 * [ ] Add support for Smithy
 * [ ] ...
