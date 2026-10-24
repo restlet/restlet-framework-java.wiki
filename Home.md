@@ -11,3 +11,6 @@ Welcome to the Restlet Framework wiki!
 * [OpenAPI 3.1 retrofit](wiki/OAS-3.1-retrofit)
 * [Validator service](wiki/Specifications-of-ValidatorService)
 * [XEE security enhancements](wiki/XEE-security-enhancements)
+
+### thboileau
+* [Issue backlog analysis](wiki/thboileau-Index)
