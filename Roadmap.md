@@ -33,4 +33,5 @@
 * [ ] Add support for MCP
 * [ ] Add support for gRPC
 * [ ] Add support for Smithy
+* [ ] Add support for GraphQL
 * [ ] ...
