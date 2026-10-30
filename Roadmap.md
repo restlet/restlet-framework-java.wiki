@@ -1,8 +1,8 @@
 # Version 3.0
 * [ ] Embrace latest web API innovations
-  * [ ] Transition HTTP connectivity from Jetty to Netty
+  * [x] Transition HTTP connectivity from Jetty to Netty
   * [ ] Add support for Server-Sent Events
-  * [ ] Add support for WebSocket
+  * [ ] Add support for WebSocket, MCP, gRPC, Smithy, GraphQL
   * [ ] HTTPS virtual hosting via SNI
   * [ ] Add support for HTTP QUERY method
   * [ ] Add support for OpenAPI Specc 3.2
