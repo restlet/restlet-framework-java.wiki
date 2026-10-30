@@ -34,4 +34,7 @@
 * [ ] Add support for gRPC
 * [ ] Add support for Smithy
 * [ ] Add support for GraphQL
+* [ ] Support SOCKS5 proxies
+* [ ] Support proxy credentials with the CONNECT request of HTTPS tunnels
+* [ ] Add Template.MODE_STARTS_WITH_SEGMENT matching mode
 * [ ] ...
