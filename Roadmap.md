@@ -9,9 +9,9 @@
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
   * [ ] Improve HTTP client resiliency ([see post](https://blog.gaborkoos.com/posts/2026-10-04-I-Tested-11-Http-Resilience-Libraries/))
 * [ ] Embrace latest Java innovations
-  * [ ] Upgrade Java to version 25 LTS
-  * [ ] Virtual threads for improved scalability
-  * [ ] Jackson 3.0 upgrade, aligned with Spring Framework
+  * [x] Upgrade Java to version 25 LTS
+  * [x] Virtual threads for improved scalability
+  * [x] Jackson 3.0 upgrade, aligned with Spring Framework
 * [ ] Evolve Restlet API
   * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
