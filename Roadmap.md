@@ -5,7 +5,7 @@
   * [ ] Add support for WebSocket, MCP, gRPC, Smithy, GraphQL
   * [ ] HTTPS virtual hosting via SNI
   * [ ] Add support for HTTP QUERY method
-  * [ ] Add support for OpenAPI Specc 3.2
+  * [ ] Add support for OpenAPI Spec 3.2
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
   * [ ] Improve HTTP client resiliency ([see post](https://blog.gaborkoos.com/posts/2026-10-04-I-Tested-11-Http-Resilience-Libraries/))
 * [ ] Embrace latest Java innovations
@@ -15,6 +15,7 @@
 * [ ] Evolve Restlet API
   * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
+  * [ ] Enhance support of Cookie RFC 6265
 * [ ] Optimize for AI and cloud native
   * [ ] Enable AI use cases via MCP
   * [ ] Support OpenTelemetry
@@ -37,4 +38,5 @@
 * [ ] Support SOCKS5 proxies
 * [ ] Support proxy credentials with the CONNECT request of HTTPS tunnels
 * [ ] Add Template.MODE_STARTS_WITH_SEGMENT matching mode
+* [x] Enhance support of Cookie RFC 6265
 * [ ] ...
