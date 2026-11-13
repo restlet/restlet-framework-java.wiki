@@ -13,7 +13,7 @@
   * [x] Virtual threads for improved scalability
   * [x] Jackson 3.0 upgrade, aligned with Spring Framework
 * [ ] Evolve Restlet API
-  * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
+  * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration (bridge new api/old  api)
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
   * [x] Enhance support of Cookie RFC 6265
 * [ ] Optimize for AI and cloud native
