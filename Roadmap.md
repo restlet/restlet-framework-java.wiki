@@ -15,7 +15,7 @@
 * [ ] Evolve Restlet API
   * [ ] Remove reliance on configuration properties and service loader pattern for deterministic Java configuration
   * [ ] Limit reliance on dynamic class loader to facilitate native compilation
-  * [ ] Enhance support of Cookie RFC 6265
+  * [x] Enhance support of Cookie RFC 6265
 * [ ] Optimize for AI and cloud native
   * [x] Enable AI use cases via MCP
   * [ ] Support OpenTelemetry
