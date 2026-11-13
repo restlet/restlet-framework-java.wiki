@@ -5,7 +5,7 @@
   * [x] Add support for WebSocket, MCP, gRPC, Smithy, GraphQL
   * [ ] HTTPS virtual hosting via SNI
   * [ ] Add support for HTTP QUERY method
-  * [ ] Add support for OpenAPI Spec 3.2
+  * [ ] Add support for OpenAPI Spec 3.2 (with Jackson 3)
   * [ ] Integrate with [Swagger Codegen](https://swagger.io/tools/swagger-codegen/) to generate Restlet code
   * [ ] Improve HTTP client resiliency ([see post](https://blog.gaborkoos.com/posts/2026-10-04-I-Tested-11-Http-Resilience-Libraries/))
 * [ ] Embrace latest Java innovations
